@@ -1,0 +1,313 @@
+{
+  "pageTitle": "Personal",
+  "pageDescription": "Gestiona el personal del restaurante",
+  "table": {
+    "columns": {
+      "name": "Nombre",
+      "email": "Email",
+      "role": "Rol",
+      "permissions": "Permisos",
+      "status": "Estado",
+      "joinedDate": "Fecha de Incorporación",
+      "actions": "Acciones"
+    },
+    "empty": "No hay miembros del personal",
+    "loading": "Cargando personal..."
+  },
+  "roles": {
+    "restaurant_owner": "Propietario/a",
+    "manager": "Gerente",
+    "waiter": "Camarero",
+    "kitchen": "Cocina",
+    "cashier": "Cajero",
+    "host": "Anfitrión"
+  },
+  "permissions": {
+    "orders": "Pedidos",
+    "menu": "Menú",
+    "tables": "Mesas",
+    "analytics": "Análisis",
+    "staff": "Personal",
+    "settings": "Configuración",
+    "inventory": "Inventario"
+  },
+  "status": {
+    "active": "Activo",
+    "inactive": "Inactivo",
+    "pending": "Pendiente"
+  },
+  "actions": {
+    "addStaff": "Añadir Personal",
+    "inviteStaff": "Invitar Personal",
+    "editPermissions": "Editar Permisos",
+    "editRole": "Editar Rol",
+    "deactivate": "Desactivar",
+    "activate": "Activar",
+    "remove": "Eliminar"
+  },
+  "dialogs": {
+    "add": {
+      "title": "Añadir Personal",
+      "description": "Añade un nuevo miembro al personal",
+      "email": "Email",
+      "emailPlaceholder": "email@ejemplo.com",
+      "role": "Rol",
+      "selectRole": "Selecciona un rol",
+      "permissions": "Permisos",
+      "customizePermissions": "Personalizar permisos",
+      "submit": "Añadir",
+      "cancel": "Cancelar"
+    },
+    "invite": {
+      "title": "Invitar Personal",
+      "description": "Envía una invitación por correo electrónico",
+      "email": "Email",
+      "emailPlaceholder": "email@ejemplo.com",
+      "role": "Rol",
+      "message": "Mensaje (opcional)",
+      "messagePlaceholder": "Escribe un mensaje personalizado...",
+      "submit": "Enviar Invitación",
+      "cancel": "Cancelar"
+    },
+    "editPermissions": {
+      "title": "Editar Permisos",
+      "description": "Personaliza los permisos del miembro",
+      "selectAll": "Seleccionar Todos",
+      "deselectAll": "Deseleccionar Todos",
+      "submit": "Guardar",
+      "cancel": "Cancelar"
+    },
+    "editRole": {
+      "title": "Editar Rol",
+      "description": "Cambia el rol del miembro",
+      "currentRole": "Rol Actual",
+      "newRole": "Nuevo Rol",
+      "submit": "Guardar",
+      "cancel": "Cancelar"
+    },
+    "remove": {
+      "title": "¿Eliminar Miembro?",
+      "description": "Esta acción eliminará al miembro del personal. ¿Estás seguro?",
+      "confirm": "Eliminar",
+      "cancel": "Cancelar"
+    }
+  },
+  "invitations": {
+    "title": "Invitaciones Pendientes",
+    "description": "Invitaciones enviadas que aún no han sido aceptadas",
+    "email": "Email",
+    "role": "Rol",
+    "sentDate": "Enviado",
+    "expiresDate": "Expira",
+    "status": "Estado",
+    "actions": "Acciones",
+    "resend": "Reenviar",
+    "cancel": "Cancelar",
+    "empty": "No hay invitaciones pendientes"
+  },
+  "success": {
+    "staffAdded": "Personal añadido correctamente",
+    "invitationSent": "Invitación enviada correctamente",
+    "permissionsUpdated": "Permisos actualizados correctamente",
+    "roleUpdated": "Rol actualizado correctamente",
+    "staffRemoved": "Personal eliminado correctamente",
+    "statusUpdated": "Estado actualizado correctamente"
+  },
+  "errors": {
+    "loadFailed": "Error al cargar el personal",
+    "addFailed": "Error al añadir personal",
+    "inviteFailed": "Error al enviar la invitación",
+    "updateFailed": "Error al actualizar",
+    "removeFailed": "Error al eliminar",
+    "cannotModifyOwner": "No se puede modificar el propietario del restaurante",
+    "onlyOwnerCanModify": "Solo el propietario del restaurante puede modificar usuarios con rol de propietario"
+  },
+  "page": {
+    "description": "Gestiona el equipo del restaurante",
+    "loading": "Cargando personal...",
+    "errorLoading": "Error al cargar el personal",
+    "retry": "Reintentar",
+    "team": "Equipo",
+    "invitations": "Invitaciones",
+    "teamCount": "Equipo ({count})"
+  },
+  "table": {
+    "title": "Miembros del Equipo",
+    "membersFound": "{count} miembros encontrados",
+    "active": "activos",
+    "member": "Miembro",
+    "role": "Rol",
+    "status": "Estado",
+    "lastActivity": "Última Actividad",
+    "contact": "Contacto",
+    "actions": "Acciones",
+    "loading": "Cargando...",
+    "empty": "No hay personal registrado",
+    "unknown": "Desconocido",
+    "noEmail": "Sin email",
+    "cannotEditOwnerPermissions": "No se pueden editar los permisos del propietario",
+    "cannotEditOrDeleteOwner": "No se puede editar o eliminar al propietario",
+    "changeRole": "Cambiar rol",
+    "deactivate": "Desactivar",
+    "activate": "Activar",
+    "delete": "Eliminar"
+  },
+  "filters": {
+    "searchPlaceholder": "Buscar personal...",
+    "all": "Todos",
+    "admin": "Admin",
+    "owner": "Propietario/a",
+    "manager": "Gerente",
+    "employee": "Empleado/a"
+  },
+  "statistics": {
+    "totalStaff": "Total Personal",
+    "active": "Activos",
+    "activeCount": "{active} activos, {inactive} inactivos",
+    "percentOfTotal": "{percent}% del total",
+    "online": "En Línea",
+    "last30Minutes": "Últimos 30 minutos",
+    "roles": "Roles",
+    "differentRoles": "Diferentes roles"
+  },
+  "dialogs": {
+    "add": {
+      "button": "Añadir Personal",
+      "title": "Añadir Miembro del Personal",
+      "description": "Añade un miembro existente o envía una invitación por email.",
+      "sendInvitation": "Enviar Invitación",
+      "existingUser": "Usuario Existente",
+      "inviteInfo": "Se enviará un email con un enlace de invitación. El usuario creará su cuenta y será añadido automáticamente.",
+      "inviteInfoLink": "Obtendrás un enlace para compartir. La persona creará su cuenta con este email y se añadirá automáticamente.",
+      "descriptionLink": "Añade un miembro existente o invita a uno nuevo con un enlace.",
+      "existingInfo": "El usuario debe tener una cuenta registrada con este email.",
+      "emailLabel": "Email",
+      "emailPlaceholder": "usuario@ejemplo.com",
+      "inviteDescription": "Email donde se enviará la invitación.",
+      "inviteDescriptionLink": "Email con el que se registrará la nueva persona.",
+      "existingDescription": "Email del usuario existente.",
+      "roleLabel": "Rol",
+      "selectRole": "Selecciona un rol",
+      "permissionsLabel": "Permisos",
+      "permissions": {
+        "dashboard": "Dashboard",
+        "register": "Caja",
+        "orders": "Pedidos",
+        "menu": "Menú",
+        "tables": "Mesas",
+        "analytics": "Analíticas",
+        "staff": "Personal",
+        "settings": "Configuración",
+        "inventory": "Inventario"
+      },
+      "invalidEmail": "Email inválido",
+      "cancel": "Cancelar",
+      "sendInvitationButton": "Enviar Invitación",
+      "addStaffButton": "Añadir Personal"
+    },
+    "editRole": {
+      "title": "Cambiar Rol de Usuario",
+      "description": "Cambiar el rol de {name}. Rol actual: {currentRole}",
+      "newRole": "Nuevo Rol",
+      "selectRole": "Selecciona un rol",
+      "cancel": "Cancelar",
+      "saveChanges": "Guardar Cambios",
+      "cannotModifyOwner": "No se puede modificar el propietario del restaurante",
+      "onlyOwnerCanModify": "Solo el propietario del restaurante puede modificar usuarios con rol de propietario"
+    },
+    "editPermissions": {
+      "title": "Editar Permisos",
+      "description": "Gestionar permisos para {name}",
+      "accessPermissions": "Permisos de Acceso",
+      "selectPermissions": "Selecciona los permisos que este usuario debe tener",
+      "cancel": "Cancelar",
+      "saveChanges": "Guardar Cambios",
+      "editPermissionsTooltip": "Editar permisos"
+    }
+  },
+  "invitations": {
+    "title": "Invitaciones Pendientes",
+    "description": "{count} invitación{plural} pendiente{plural}",
+    "empty": "No hay invitaciones",
+    "email": "Email",
+    "role": "Rol",
+    "status": "Estado",
+    "expires": "Expira",
+    "sentBy": "Enviada por",
+    "actions": "Acciones",
+    "expired": "Expirada",
+    "timeLeft": "{days}d {hours}h restantes",
+    "hoursLeft": "{hours}h restantes",
+    "accepted": "Aceptada {time}",
+    "resend": "Reenviar",
+    "sending": "Enviando...",
+    "cancel": "Cancelar",
+    "cancelling": "Cancelando...",
+    "revoke": "Revocar",
+    "revoking": "Revocando...",
+    "resendSuccess": "Invitación reenviada",
+    "resendDescription": "Se ha reenviado la invitación a {email}",
+    "cancelSuccess": "Invitación cancelada",
+    "cancelDescription": "La invitación para {email} ha sido cancelada",
+    "revokeSuccess": "Invitación revocada",
+    "revokeDescription": "La invitación para {email} ha sido revocada y el usuario ha sido eliminado del personal",
+    "resendError": "Error al reenviar invitación",
+    "copyLink": "Copiar enlace",
+    "linkTitle": "Enlace de invitación",
+    "linkDescription": "Envía este enlace a la nueva persona. Debe registrarse con el email invitado.",
+    "linkCopied": "Copiado",
+    "linkError": "No se pudo obtener el enlace",
+    "cancelError": "Error al cancelar invitación",
+    "revokeError": "Error al revocar invitación",
+    "cancelConfirm": "¿Estás seguro de que quieres cancelar la invitación para {email}?",
+    "revokeConfirm": "¿Estás seguro de que quieres revocar la invitación aceptada para {email}? Esto eliminará al usuario del personal.",
+    "status": {
+      "label": "Estado",
+      "pending": "Pendiente",
+      "accepted": "Aceptada",
+      "expired": "Expirada",
+      "cancelled": "Cancelada"
+    },
+    "roles": {
+      "admin": "Administrador",
+      "restaurant_owner": "Propietario/a",
+      "manager": "Gerente",
+      "employee": "Empleado/a",
+      "waiter": "Camarero",
+      "kitchen": "Cocina",
+      "cashier": "Cajero",
+      "host": "Anfitrión"
+    }
+  },
+  "toasts": {
+    "staffAdded": "Personal añadido",
+    "staffAddedDescription": "El miembro del personal ha sido añadido exitosamente.",
+    "invitationSent": "Invitación enviada",
+    "invitationSentDescription": "Se ha enviado una invitación a {email}",
+    "invitationCreated": "Invitación creada",
+    "roleUpdated": "Rol actualizado",
+    "roleUpdatedDescription": "El rol de {name} ha sido actualizado exitosamente.",
+    "staffUpdated": "Personal actualizado",
+    "staffUpdatedDescription": "El miembro del personal ha sido actualizado exitosamente.",
+    "staffRemoved": "Personal eliminado",
+    "staffRemovedDescription": "El miembro del personal ha sido eliminado exitosamente.",
+    "permissionsUpdated": "Permisos actualizados",
+    "permissionsUpdatedDescription": "Los permisos se han actualizado correctamente.",
+    "error": "Error",
+    "addError": "Error al añadir personal",
+    "inviteError": "Error al enviar invitación",
+    "updateError": "Error al actualizar rol",
+    "updateStaffError": "Error al actualizar personal",
+    "removeError": "Error al eliminar personal",
+    "updatePermissionsError": "Error al actualizar permisos",
+    "cannotModifyOwnerStatus": "No se puede modificar el estado del propietario del restaurante",
+    "onlyOwnerCanModifyStatus": "Solo el propietario del restaurante puede modificar el estado de usuarios con rol de propietario",
+    "cannotRemoveOwner": "No se puede eliminar al propietario del restaurante",
+    "onlyOwnerCanRemove": "Solo el propietario del restaurante puede eliminar usuarios con rol de propietario",
+    "cannotModifyOwnerPermissions": "No se pueden modificar los permisos del propietario del restaurante",
+    "onlyOwnerCanModifyPermissions": "Solo el propietario del restaurante puede modificar los permisos de usuarios con rol de propietario"
+  },
+  "confirm": {
+    "removeStaff": "¿Estás seguro de que quieres eliminar a {name}?"
+  }
+}

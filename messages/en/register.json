@@ -1,0 +1,291 @@
+{
+  "kioskMode": {
+    "enter": "Kiosk mode",
+    "exit": "Exit kiosk",
+    "enterHint": "Full screen without the sidebar, ideal for the till",
+    "exitHint": "Back to the view with the sidebar"
+  },
+  "pageTitle": "Register",
+  "pageDescription": "Real-time order management",
+  "tabs": {
+    "tables": "Tables",
+    "orders": "Orders",
+    "newSale": "New Sale"
+  },
+  "noRestaurant": {
+    "title": "No restaurant selected",
+    "description": "Select a restaurant to access the register"
+  },
+  "table": {
+    "number": "Table",
+    "guests": "Guests",
+    "selectTable": "Select a table",
+    "label": "Table {number}",
+    "guestCount": "{count, plural, one {# guest} other {# guests}}",
+    "capacity": "{count} max"
+  },
+  "cart": {
+    "title": "Order",
+    "empty": "Cart is empty",
+    "items": "items",
+    "item": "item",
+    "viewOrder": "View Order",
+    "subtotal": "Subtotal",
+    "tax": "Tax",
+    "total": "Total",
+    "addItems": "Add items to order",
+    "start": "Select items to start",
+    "itemCount": "{count, plural, one {# item} other {# items}}",
+    "autoSend": "Auto-send is on"
+  },
+  "categories": {
+    "title": "Categories",
+    "selectCategory": "Select a category",
+    "recent": "Recent"
+  },
+  "items": {
+    "title": "Items",
+    "search": "Search items...",
+    "noResults": "No items found"
+  },
+  "itemConfig": {
+    "title": "Configure item",
+    "quantity": "Quantity",
+    "notes": "Notes",
+    "notesPlaceholder": "No onion, extra sauce...",
+    "options": "Options",
+    "required": "Required",
+    "selectOption": "Select an option",
+    "addToCart": "Add to order",
+    "addNote": "Add note"
+  },
+  "guestModal": {
+    "title": "Number of Guests",
+    "description": "Select the number of guests for the table",
+    "guests": "guests",
+    "moreThan": "More than {count} guests",
+    "placeholder": "Number of guests",
+    "apply": "Apply",
+    "none": "No guests"
+  },
+  "payment": {
+    "title": "Complete Order",
+    "orderType": "Order Type",
+    "dineIn": "Dine in",
+    "takeaway": "Takeaway",
+    "delivery": "Delivery",
+    "customerInfo": "Customer Information",
+    "customerName": "Name",
+    "customerNamePlaceholder": "Customer name",
+    "customerPhone": "Phone",
+    "customerPhonePlaceholder": "Customer phone",
+    "paymentMethod": "Payment Method",
+    "cash": "Cash",
+    "card": "Card",
+    "digital": "Pay at Table",
+    "cashReceived": "Cash Received",
+    "change": "Change",
+    "total": "Total Amount",
+    "confirm": "Confirm Order",
+    "processing": "Processing..."
+  },
+  "actions": {
+    "back": "Back",
+    "sendOrder": "Send Order",
+    "checkout": "Complete Order",
+    "clear": "Clear",
+    "cancel": "Cancel",
+    "cancelling": "Cancelling...",
+    "edit": "Edit",
+    "remove": "Remove",
+    "saving": "Saving...",
+    "confirm": "Confirm",
+    "sending": "Sending...",
+    "pay": "Pay",
+    "creating": "Creating..."
+  },
+  "activeOrders": {
+    "title": "Active Orders",
+    "code": "Order",
+    "total": "Total",
+    "viewDetails": "View details",
+    "totalActive": "Active total:"
+  },
+  "errors": {
+    "emptyCart": "Cart is empty",
+    "noRestaurant": "No restaurant selected",
+    "noTable": "Must select a table",
+    "createOrderFailed": "Failed to create order"
+  },
+  "success": {
+    "orderCreated": "Order created successfully"
+  },
+  "partialPayment": {
+    "button": "Partial Payment",
+    "title": "Partial Payment",
+    "subtitle": "Select items to pay",
+    "selectAll": "Select all",
+    "clearSelection": "Clear selection",
+    "selectedTotal": "Selected Total",
+    "items": "item(s)",
+    "noItems": "No items pending payment",
+    "orderCode": "Order",
+    "paymentMethod": "Payment Method",
+    "cash": "Cash",
+    "card": "Card",
+    "digital": "Digital",
+    "cashReceived": "Cash Received",
+    "total": "Total",
+    "received": "Received",
+    "change": "Change",
+    "cancel": "Cancel",
+    "confirm": "Confirm Payment",
+    "processing": "Processing...",
+    "success": "{count} item(s) paid - {amount}",
+    "successWithInvoice": "{count} item(s) paid - {amount} - Invoice: {invoiceNumber}",
+    "successNoInvoiceFiscal": "{count} item(s) paid - {amount} (no invoice - configure fiscal data)",
+    "error": "Error processing payment",
+    "unknownError": "Unknown error",
+    "note": "Note",
+    "selected": "Selected",
+    "select": "Select",
+    "perUnit": "/ unit",
+    "paidCount": "{count} paid",
+    "discount": {
+      "label": "Discount",
+      "fixed": "Amount",
+      "percent": "Percentage",
+      "applied": "Discount applied",
+      "clear": "Remove",
+      "other": "Other"
+    },
+    "tip": {
+      "label": "Tip",
+      "optional": "optional",
+      "none": "No tip",
+      "included": "Includes tip of {amount}"
+    }
+  },
+  "joinTables": {
+    "button": "Join Tables",
+    "modalTitle": "Join Tables",
+    "selectTables": "Select the tables you want to join to this session",
+    "noTablesAvailable": "No tables available",
+    "allOccupied": "All tables are occupied",
+    "capacity": "{count, plural, one {# person} other {# people}}",
+    "confirm": "Join",
+    "cancel": "Cancel",
+    "joining": "Joining...",
+    "success": "Table(s) {tables} joined to session",
+    "selectAtLeastOne": "Select at least one table",
+    "error": "Failed to join tables"
+  },
+  "separateTable": {
+    "button": "Separate",
+    "title": "Separate Table {table}",
+    "description": "What would you like to do with the table after separating?",
+    "releaseTable": "Release table",
+    "releaseDescription": "The table will become available for new customers",
+    "createSession": "Create new session",
+    "createDescription": "The table will remain occupied with a new session",
+    "confirm": "Separate Table",
+    "cancel": "Cancel",
+    "separating": "Separating...",
+    "successRelease": "Table {table} separated and released",
+    "successNewSession": "Table {table} separated with new session",
+    "error": "Failed to separate table"
+  },
+  "linkedTables": {
+    "label": "Linked tables",
+    "linkedTo": "Linked to Table {table}",
+    "andMore": "+{count} more",
+    "count": "{count, plural, one {+# linked table} other {+# linked tables}}"
+  },
+  "cashRegister": {
+    "totalDue": "Total Due",
+    "received": "Received",
+    "change": "Change",
+    "clear": "Clear",
+    "exact": "Exact",
+    "bills": "Bills",
+    "coins": "Coins",
+    "tapToAddHoldToSubtract": "Tap to add, hold to subtract",
+    "roundUpTo": "Round up to {amount}"
+  },
+  "stockWarning": {
+    "title": "Insufficient Stock",
+    "description": "There is not enough stock to add \"{itemName}\" to the order.",
+    "available": "Available",
+    "required": "Required",
+    "shortage": "Shortage",
+    "cancel": "Cancel",
+    "addAnyway": "Add Anyway"
+  },
+  "setMenus": {
+    "title": "Set menus",
+    "required": "Required",
+    "optional": "Optional",
+    "soldOut": "sold out",
+    "notes": "Notes for the kitchen",
+    "missing": "{count} missing in {name}",
+    "empty": "Choose at least one dish",
+    "loading": "Loading options…",
+    "ready": "Ready to add",
+    "add": "Add to order",
+    "save": "Save changes",
+    "less": "Remove one",
+    "more": "Add one",
+    "partOf": "{menu} · {course}"
+  },
+  "wildcard": {
+    "title": "Custom item",
+    "button": "Custom",
+    "name": "Name",
+    "namePlaceholder": "E.g. Coca-Cola, special dessert...",
+    "quickNamePlaceholder": "E.g. extra sauce, supplier product...",
+    "price": "Price (€)",
+    "zone": "Preparation zone",
+    "total": "Total: {amount}",
+    "add": "Add"
+  },
+  "ordersList": {
+    "all": "All",
+    "allTables": "All",
+    "otherTables": "Other",
+    "search": "Search...",
+    "noItems": "No items",
+    "moreItems": "+{count} more...",
+    "prepare": "Prepare",
+    "preparing": "Preparing...",
+    "markReady": "Mark ready",
+    "waitingZones": "Waiting for zones...",
+    "complete": "Complete",
+    "completeOrder": "Complete order",
+    "markDelivered": "Mark delivered",
+    "processPayment": "Take payment",
+    "paymentPending": "Payment pending",
+    "internalConsumption": "Internal consumption",
+    "removeLine": "Remove line",
+    "removeMenu": "Remove set menu",
+    "menu": "Set menu",
+    "cancelOrder": "Cancel order",
+    "cancelDescription": "Are you sure you want to cancel this order?",
+    "zoneStatus": {
+      "pending": "pending",
+      "preparing": "preparing",
+      "ready": "ready"
+    }
+  },
+  "orderDetail": {
+    "paymentStatus": "Payment status",
+    "noItems": "No items in this order",
+    "noZoneItems": "No {zone} items in this order",
+    "kitchen": "Kitchen",
+    "markZoneReady": "Mark {zone} ready",
+    "refundedHint": "This order has been refunded. You can mark the payment as pending (to charge again) or cancel the order.",
+    "markUnpaid": "Mark as unpaid",
+    "discountTitle": "Discount for order #{code}",
+    "discountDescription": "Apply or update the discount before charging this order.",
+    "cancelRefunded": "Are you sure you want to cancel order #{code}? The order has already been refunded."
+  }
+}

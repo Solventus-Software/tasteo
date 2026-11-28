@@ -1,0 +1,84 @@
+{
+  "resources": {
+    "products": "products",
+    "staff": "staff members",
+    "tables": "tables",
+    "menus": "menus",
+    "ingredients": "ingredients"
+  },
+  "limitReached": {
+    "title": "You've reached your limit",
+    "description": "Upgrade to Pro to add more {resource} to your restaurant."
+  },
+  "approachingLimit": {
+    "title": "You're running low",
+    "description": "You're almost at the limit for {resource}. Upgrade to Pro for unlimited access."
+  },
+  "usage": {
+    "current": "Current usage",
+    "remaining": "{count} remaining"
+  },
+  "proBenefits": {
+    "title": "Pro Plan Benefits",
+    "unlimitedProducts": "Unlimited products",
+    "unlimitedStaff": "Unlimited staff members",
+    "advancedAnalytics": "Advanced analytics",
+    "prioritySupport": "Priority support"
+  },
+  "actions": {
+    "maybeLater": "Maybe later",
+    "upgradeToPro": "Upgrade to Pro"
+  },
+  "warning": {
+    "productsRemaining": "{current}/{limit} products",
+    "lowProducts": "Only {count} products remaining"
+  },
+  "earlyAccess": {
+    "badge": "Early access",
+    "freePlan": "Your free plan includes the digital menu. We are opening the rest to restaurants on the waiting list.",
+    "join": "Join the waiting list and we will let you know.",
+    "joinButton": "Join the waiting list",
+    "onList": "You are on the waiting list.",
+    "question": "What do you use today to take orders? (optional)",
+    "questionPlaceholder": "e.g. paper, another POS, WhatsApp",
+    "saveAnswer": "Save answer",
+    "joined": "Thanks, you are on the list.",
+    "error": "Could not save. Try again.",
+    "locked": "Early access",
+    "features": {
+      "ordering": {
+        "title": "Register and orders",
+        "description": "Take orders at the counter and at the table, charge them and close the till."
+      },
+      "tables": {
+        "title": "Tables and QR ordering",
+        "description": "Lay out your floor and let guests order from a QR code at the table."
+      },
+      "kitchen": {
+        "title": "Kitchen display",
+        "description": "Send each dish to the right station and follow it until it is served."
+      },
+      "payments": {
+        "title": "Online payments",
+        "description": "Let guests pay by card from their phone."
+      },
+      "invoicing": {
+        "title": "Invoices",
+        "description": "Issue simplified and full invoices with your restaurant's fiscal data."
+      },
+      "staff": {
+        "title": "Staff",
+        "description": "Invite your team and choose what each person can do."
+      },
+      "inventory": {
+        "title": "Inventory",
+        "description": "Track stock, recipes and suppliers, and see what each dish costs."
+      },
+      "analytics": {
+        "title": "Sales and analytics",
+        "description": "See what sells, when, and how the day is going."
+      }
+    },
+    "backToMenu": "Back to my menu"
+  }
+}

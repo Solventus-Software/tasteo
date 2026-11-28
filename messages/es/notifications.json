@@ -1,0 +1,46 @@
+{
+  "title": "Notificaciones",
+  "titleWithCount": "Notificaciones ({count})",
+  "description": "Gestiona todas las notificaciones de tu restaurante",
+  "refresh": "Actualizar",
+  "markAll": "Marcar todo",
+  "markAllAsRead": "Marcar todo como leído",
+  "mark": "Marcar",
+  "viewAll": "Ver todas las notificaciones",
+  "loading": "Cargando notificaciones...",
+  "listDescription": "Lista de todas las notificaciones",
+  "empty": "No hay notificaciones",
+  "emptyFiltered": "No se encontraron notificaciones con los filtros aplicados",
+  "emptyDescription": "No tienes notificaciones aún",
+  "stats": {
+    "total": "Total",
+    "unread": "No leídas",
+    "orders": "Pedidos",
+    "urgent": "Urgentes"
+  },
+  "filters": {
+    "title": "Filtros",
+    "search": "Buscar notificaciones...",
+    "type": "Tipo",
+    "priority": "Prioridad",
+    "status": "Estado",
+    "allTypes": "Todos los tipos",
+    "allPriorities": "Todas las prioridades",
+    "allStatuses": "Todos",
+    "order": "Pedidos",
+    "warning": "Advertencias",
+    "error": "Errores",
+    "unread": "No leídas",
+    "read": "Leídas"
+  },
+  "time": {
+    "now": "Ahora",
+    "minutesShort": "{count}m",
+    "hoursShort": "{count}h",
+    "daysShort": "{count}d",
+    "justNow": "Hace un momento",
+    "minutesAgo": "Hace {count, plural, one {# minuto} other {# minutos}}",
+    "hoursAgo": "Hace {count, plural, one {# hora} other {# horas}}",
+    "daysAgo": "Hace {count, plural, one {# día} other {# días}}"
+  }
+}

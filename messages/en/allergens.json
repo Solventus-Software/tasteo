@@ -1,0 +1,69 @@
+{
+  "title": "Allergens",
+  "viewInfo": "View allergen information",
+  "modal": {
+    "title": "Allergen Information",
+    "description": "14 main allergens regulated by European legislation",
+    "disclaimer": "Information: Allergens regulated by European legislation (Regulation EU 1169/2011). Please consult with our staff if you have any allergies or food intolerances.",
+    "regulation": "Regulation EU 1169/2011"
+  },
+  "items": {
+    "gluten": {
+      "name": "Gluten",
+      "description": "Gluten (wheat, rye, barley, oats, spelt, kamut or their hybridized strains) and derived products."
+    },
+    "crustaceans": {
+      "name": "Crustaceans",
+      "description": "Crustaceans and crustacean-based products."
+    },
+    "eggs": {
+      "name": "Eggs",
+      "description": "Eggs and egg-based products."
+    },
+    "fish": {
+      "name": "Fish",
+      "description": "Fish and fish-based products."
+    },
+    "peanuts": {
+      "name": "Peanuts",
+      "description": "Peanuts and peanut-based products."
+    },
+    "soy": {
+      "name": "Soy",
+      "description": "Soy and soy-based products."
+    },
+    "milk": {
+      "name": "Milk",
+      "description": "Milk and milk derivatives (including lactose)."
+    },
+    "nuts": {
+      "name": "Tree nuts",
+      "description": "Tree nuts: almonds, hazelnuts, walnuts, cashews, pecans, Brazil nuts, pistachios, macadamia nuts."
+    },
+    "celery": {
+      "name": "Celery",
+      "description": "Celery and celery-based products."
+    },
+    "mustard": {
+      "name": "Mustard",
+      "description": "Mustard and mustard-based products."
+    },
+    "sesame": {
+      "name": "Sesame",
+      "description": "Sesame seeds and sesame-based products."
+    },
+    "sulphites": {
+      "name": "Sulphites",
+      "description": "Sulphur dioxide and sulphites in concentrations above 10 mg/kg or 10 mg/l."
+    },
+    "lupin": {
+      "name": "Lupin",
+      "description": "Lupin and lupin-based products."
+    },
+    "molluscs": {
+      "name": "Molluscs",
+      "description": "Molluscs and mollusc-based products."
+    }
+  }
+}
+

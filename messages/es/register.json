@@ -1,0 +1,291 @@
+{
+  "kioskMode": {
+    "enter": "Modo kiosco",
+    "exit": "Salir de kiosco",
+    "enterHint": "Pantalla completa sin menu lateral, ideal para el terminal de caja",
+    "exitHint": "Volver a la vista con menu lateral"
+  },
+  "pageTitle": "Caja",
+  "pageDescription": "Gestión de pedidos en tiempo real",
+  "tabs": {
+    "tables": "Mesas",
+    "orders": "Pedidos",
+    "newSale": "Nueva Venta"
+  },
+  "noRestaurant": {
+    "title": "No hay restaurante seleccionado",
+    "description": "Selecciona un restaurante para acceder a la caja"
+  },
+  "table": {
+    "number": "Mesa",
+    "guests": "Comensales",
+    "selectTable": "Selecciona una mesa",
+    "label": "Mesa {number}",
+    "guestCount": "{count, plural, one {# comensal} other {# comensales}}",
+    "capacity": "{count} máx."
+  },
+  "cart": {
+    "title": "Pedido",
+    "empty": "Carrito vacío",
+    "items": "artículos",
+    "item": "artículo",
+    "viewOrder": "Ver Pedido",
+    "subtotal": "Subtotal",
+    "tax": "IVA",
+    "total": "Total",
+    "addItems": "Añade productos al pedido",
+    "start": "Selecciona productos para comenzar",
+    "itemCount": "{count, plural, one {# artículo} other {# artículos}}",
+    "autoSend": "Envío automático activo"
+  },
+  "categories": {
+    "title": "Categorías",
+    "selectCategory": "Selecciona una categoría",
+    "recent": "Recientes"
+  },
+  "items": {
+    "title": "Artículos",
+    "search": "Buscar artículos...",
+    "noResults": "No se encontraron productos"
+  },
+  "itemConfig": {
+    "title": "Configurar artículo",
+    "quantity": "Cantidad",
+    "notes": "Notas",
+    "notesPlaceholder": "Sin cebolla, extra salsa...",
+    "options": "Opciones",
+    "required": "Requerido",
+    "selectOption": "Selecciona una opción",
+    "addToCart": "Añadir al pedido",
+    "addNote": "Añadir nota"
+  },
+  "guestModal": {
+    "title": "Número de Comensales",
+    "description": "Selecciona el número de comensales para la mesa",
+    "guests": "comensales",
+    "moreThan": "Más de {count} comensales",
+    "placeholder": "Número de comensales",
+    "apply": "Aplicar",
+    "none": "Sin Comensales"
+  },
+  "payment": {
+    "title": "Finalizar Pedido",
+    "orderType": "Tipo de Pedido",
+    "dineIn": "Comer aquí",
+    "takeaway": "Para llevar",
+    "delivery": "Delivery",
+    "customerInfo": "Información del Cliente",
+    "customerName": "Nombre",
+    "customerNamePlaceholder": "Nombre del cliente",
+    "customerPhone": "Teléfono",
+    "customerPhonePlaceholder": "Teléfono del cliente",
+    "paymentMethod": "Método de Pago",
+    "cash": "Efectivo",
+    "card": "Tarjeta",
+    "digital": "Pago en Mesa",
+    "cashReceived": "Efectivo Recibido",
+    "change": "Cambio",
+    "total": "Total a Pagar",
+    "confirm": "Confirmar Pedido",
+    "processing": "Procesando..."
+  },
+  "actions": {
+    "back": "Volver",
+    "sendOrder": "Enviar Pedido",
+    "checkout": "Finalizar Pedido",
+    "clear": "Limpiar",
+    "cancel": "Cancelar",
+    "cancelling": "Cancelando...",
+    "edit": "Editar",
+    "remove": "Eliminar",
+    "saving": "Guardando...",
+    "confirm": "Confirmar",
+    "sending": "Enviando...",
+    "pay": "Pagar",
+    "creating": "Creando..."
+  },
+  "activeOrders": {
+    "title": "Pedidos Activos",
+    "code": "Pedido",
+    "total": "Total",
+    "viewDetails": "Ver detalles",
+    "totalActive": "Total Activos:"
+  },
+  "errors": {
+    "emptyCart": "El carrito está vacío",
+    "noRestaurant": "No hay restaurante seleccionado",
+    "noTable": "Debe seleccionar una mesa",
+    "createOrderFailed": "Error al crear pedido"
+  },
+  "success": {
+    "orderCreated": "Pedido creado exitosamente"
+  },
+  "partialPayment": {
+    "button": "Pago Parcial",
+    "title": "Pago Parcial",
+    "subtitle": "Selecciona los artículos a pagar",
+    "selectAll": "Seleccionar todo",
+    "clearSelection": "Limpiar selección",
+    "selectedTotal": "Total Seleccionado",
+    "items": "artículo(s)",
+    "noItems": "No hay artículos pendientes de pago",
+    "orderCode": "Pedido",
+    "paymentMethod": "Método de Pago",
+    "cash": "Efectivo",
+    "card": "Tarjeta",
+    "digital": "Digital",
+    "cashReceived": "Efectivo Recibido",
+    "total": "Total",
+    "received": "Recibido",
+    "change": "Cambio",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar Pago",
+    "processing": "Procesando...",
+    "success": "{count} artículo(s) pagado(s) - {amount}",
+    "successWithInvoice": "{count} artículo(s) pagado(s) - {amount} - Factura: {invoiceNumber}",
+    "successNoInvoiceFiscal": "{count} artículo(s) pagado(s) - {amount} (sin factura - configure datos fiscales)",
+    "error": "Error al procesar pago",
+    "unknownError": "Error desconocido",
+    "note": "Nota",
+    "selected": "Seleccionado",
+    "select": "Seleccionar",
+    "perUnit": "/ unidad",
+    "paidCount": "{count} pagado(s)",
+    "discount": {
+      "label": "Descuento",
+      "fixed": "Importe",
+      "percent": "Porcentaje",
+      "applied": "Descuento aplicado",
+      "clear": "Quitar",
+      "other": "Otro"
+    },
+    "tip": {
+      "label": "Propina",
+      "optional": "opcional",
+      "none": "Sin propina",
+      "included": "Incluye propina de {amount}"
+    }
+  },
+  "joinTables": {
+    "button": "Unir Mesas",
+    "modalTitle": "Unir Mesas",
+    "selectTables": "Selecciona las mesas que deseas unir a esta sesión",
+    "noTablesAvailable": "No hay mesas disponibles",
+    "allOccupied": "Todas las mesas están ocupadas",
+    "capacity": "{count, plural, one {# persona} other {# personas}}",
+    "confirm": "Unir",
+    "cancel": "Cancelar",
+    "joining": "Uniendo...",
+    "success": "Mesa(s) {tables} unidas a la sesión",
+    "selectAtLeastOne": "Selecciona al menos una mesa",
+    "error": "Error al unir mesas"
+  },
+  "separateTable": {
+    "button": "Separar",
+    "title": "Separar Mesa {table}",
+    "description": "¿Qué deseas hacer con la mesa después de separarla?",
+    "releaseTable": "Liberar mesa",
+    "releaseDescription": "La mesa quedará disponible para nuevos clientes",
+    "createSession": "Crear nueva sesión",
+    "createDescription": "La mesa continuará ocupada con una nueva sesión",
+    "confirm": "Separar Mesa",
+    "cancel": "Cancelar",
+    "separating": "Separando...",
+    "successRelease": "Mesa {table} separada y liberada",
+    "successNewSession": "Mesa {table} separada con nueva sesión",
+    "error": "Error al separar mesa"
+  },
+  "linkedTables": {
+    "label": "Mesas unidas",
+    "linkedTo": "Unida a Mesa {table}",
+    "andMore": "+{count} más",
+    "count": "{count, plural, one {+# mesa unida} other {+# mesas unidas}}"
+  },
+  "cashRegister": {
+    "totalDue": "A pagar",
+    "received": "Recibido",
+    "change": "Cambio",
+    "clear": "Limpiar",
+    "exact": "Exacto",
+    "bills": "Billetes",
+    "coins": "Monedas",
+    "tapToAddHoldToSubtract": "Toca para sumar, mantén pulsado para restar",
+    "roundUpTo": "Redondear a {amount}"
+  },
+  "stockWarning": {
+    "title": "Stock Insuficiente",
+    "description": "No hay suficiente stock para agregar \"{itemName}\" al pedido.",
+    "available": "Disponible",
+    "required": "Necesario",
+    "shortage": "Faltante",
+    "cancel": "Cancelar",
+    "addAnyway": "Agregar de todas formas"
+  },
+  "setMenus": {
+    "title": "Menús",
+    "required": "Obligatorio",
+    "optional": "Opcional",
+    "soldOut": "agotado",
+    "notes": "Notas para cocina",
+    "missing": "{count, plural, one {Falta # en {name}} other {Faltan # en {name}}}",
+    "empty": "Elige al menos un plato",
+    "loading": "Cargando opciones…",
+    "ready": "Listo para añadir",
+    "add": "Añadir al pedido",
+    "save": "Guardar cambios",
+    "less": "Quitar uno",
+    "more": "Añadir uno",
+    "partOf": "{menu} · {course}"
+  },
+  "wildcard": {
+    "title": "Artículo personalizado",
+    "button": "Personalizado",
+    "name": "Nombre",
+    "namePlaceholder": "Ej: Coca Cola, Postre especial...",
+    "quickNamePlaceholder": "Ej: Extra salsa, Producto proveedor...",
+    "price": "Precio (€)",
+    "zone": "Zona de preparación",
+    "total": "Total: {amount}",
+    "add": "Añadir"
+  },
+  "ordersList": {
+    "all": "Todos",
+    "allTables": "Todas",
+    "otherTables": "Otro",
+    "search": "Buscar...",
+    "noItems": "No hay artículos",
+    "moreItems": "+{count} más...",
+    "prepare": "Preparar",
+    "preparing": "Preparando...",
+    "markReady": "Marcar Listo",
+    "waitingZones": "Esperando zonas...",
+    "complete": "Completar",
+    "completeOrder": "Completar Pedido",
+    "markDelivered": "Marcar Entregado",
+    "processPayment": "Procesar Pago",
+    "paymentPending": "Pago Pendiente",
+    "internalConsumption": "Consumo interno",
+    "removeLine": "Eliminar línea",
+    "removeMenu": "Eliminar menú",
+    "menu": "Menú",
+    "cancelOrder": "Cancelar Pedido",
+    "cancelDescription": "¿Estás seguro de que deseas cancelar este pedido?",
+    "zoneStatus": {
+      "pending": "pendiente",
+      "preparing": "preparando",
+      "ready": "listo"
+    }
+  },
+  "orderDetail": {
+    "paymentStatus": "Estado de Pago",
+    "noItems": "No hay artículos en este pedido",
+    "noZoneItems": "No hay artículos de {zone} en este pedido",
+    "kitchen": "Cocina",
+    "markZoneReady": "Marcar {zone} como Listo",
+    "refundedHint": "Este pedido ha sido reembolsado. Puedes marcar el pago como pendiente (para cobrar de nuevo) o cancelar el pedido.",
+    "markUnpaid": "Marcar como No Pagado",
+    "discountTitle": "Descuento pedido #{code}",
+    "discountDescription": "Aplica o actualiza el descuento antes de cobrar este pedido.",
+    "cancelRefunded": "¿Estás seguro de que deseas cancelar el pedido #{code}? El pedido ya ha sido reembolsado."
+  }
+}

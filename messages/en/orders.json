@@ -1,0 +1,256 @@
+{
+  "pageTitle": "Orders",
+  "pageDescription": "Manage all restaurant orders",
+  "noRestaurant": "No restaurant selected",
+  "filters": {
+    "title": "Filters:",
+    "customerSearch": "Search by code, table, customer or phone...",
+    "paymentStatus": "Payment status",
+    "orderType": "Order type",
+    "dateRange": "Date range",
+    "clearFilters": "Clear",
+    "paymentStatuses": {
+      "all": "All statuses",
+      "pending": "Pending",
+      "paid": "Paid",
+      "refunded": "Refunded",
+      "cancelled": "Cancelled"
+    },
+    "orderTypes": {
+      "all": "All types",
+      "dine_in": "Dine in",
+      "takeaway": "Takeaway",
+      "delivery": "Delivery"
+    },
+    "dateRanges": {
+      "all": "All dates",
+      "today": "Today",
+      "yesterday": "Yesterday",
+      "last7days": "Last 7 days",
+      "last30days": "Last 30 days"
+    },
+    "paymentType": "Payment type",
+    "customDateRange": "Custom range",
+    "paymentTypes": {
+      "all": "All types",
+      "card": "Card",
+      "cash": "Cash"
+    }
+  },
+  "table": {
+    "columns": {
+      "order": "Order",
+      "customer": "Customer",
+      "type": "Type",
+      "items": "Items",
+      "status": "Status",
+      "paymentStatus": "Payment",
+      "time": "Time",
+      "total": "Total",
+      "date": "Date",
+      "paymentType": "Payment type",
+      "actions": "Actions",
+      "unifiedAccount": "Combined bill",
+      "orders": "Orders",
+      "lastOrder": "Last order",
+      "pending": "Due"
+    },
+    "empty": "No orders found",
+    "loading": "Loading orders...",
+    "emptyUnified": "No combined bills found for the selected filters",
+    "noName": "No name",
+    "noTable": "No table",
+    "tables": "{count, plural, one {Table {numbers}} other {Tables {numbers}}}",
+    "session": "Session #{id}"
+  },
+  "orderTypes": {
+    "dine_in": "Dine In",
+    "takeaway": "Takeaway",
+    "delivery": "Delivery"
+  },
+  "paymentStatuses": {
+    "pending": "Pending",
+    "paid": "Paid",
+    "refunded": "Refunded",
+    "cancelled": "Cancelled",
+    "partial": "Partial"
+  },
+  "pagination": {
+    "showing": "Showing",
+    "of": "of",
+    "orders": "orders",
+    "page": "Page",
+    "previous": "Previous",
+    "next": "Next",
+    "range": "Showing {start} to {end} of {total, plural, one {# order} other {# orders}}",
+    "perPage": "Per page:"
+  },
+  "actions": {
+    "viewDetails": "View Details",
+    "export": "Export"
+  },
+  "detail": {
+    "back": "Back",
+    "orderTitle": "Order #{code}",
+    "print": "Print",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "itemSingular": "item",
+    "itemPlural": "items",
+    "loading": "Loading order...",
+    "deleting": "Deleting order...",
+    "loadError": "Error loading order",
+    "backToOrders": "Back to orders",
+    "paymentRequiredHint": "To complete the order, you must first register the payment.",
+    "partialPaymentEditHint": "Quantities cannot be edited when there are partial payments on the order.",
+    "editPermissionHint": "Only managers, admins, or owners can edit quantities from this view.",
+    "customer": "Customer",
+    "defaultCustomer": "Guest",
+    "table": "Table {number}",
+    "summary": "Summary",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "tax": "Tax",
+    "serviceFee": "Service fee",
+    "discount": "Discount",
+    "pendingPayment": "Payment pending",
+    "refunded": "Refunded",
+    "refund": "Refund",
+    "refundProcessing": "Processing...",
+    "notes": "Notes",
+    "orderItems": "Order Items",
+    "noItems": "No items in this order",
+    "showMore": "Show more ({count} items)",
+    "showLess": "Show less",
+    "paid": "Paid",
+    "partial": "Partial ({paid}/{total})",
+    "perUnit": "{price} ea.",
+    "printSuccess": "Receipt printed successfully",
+    "printError": "Print error: {message}",
+    "invoicePrintSoon": "Invoice printing will be available soon",
+    "invoiceLoading": "Loading invoice...",
+    "deleteDialog": {
+      "title": "Delete order?",
+      "description": "This action cannot be undone. The order will be permanently deleted.",
+      "confirm": "Delete",
+      "cancel": "Cancel"
+    },
+    "cancelDialog": {
+      "title": "Cancel order?",
+      "descriptionWithRefund": "Are you sure you want to cancel order #{code}? An automatic refund will be processed if the order was paid by card.",
+      "description": "Are you sure you want to cancel order #{code}?",
+      "confirm": "Cancel order",
+      "cancel": "Don't cancel"
+    },
+    "refundDialog": {
+      "title": "Refund order?",
+      "descriptionStripe": "Are you sure you want to refund order #{code}? An automatic refund will be processed through Stripe.",
+      "description": "Are you sure you want to mark order #{code} as refunded?",
+      "confirm": "Refund",
+      "cancel": "Cancel"
+    },
+    "statuses": {
+      "pending": "Pending",
+      "accepted": "Accepted",
+      "preparing": "Preparing",
+      "ready": "Ready",
+      "delivered": "Delivered",
+      "cancelled": "Cancelled",
+      "completed": "Completed"
+    },
+    "orderTypes": {
+      "dine_in": "Dine in",
+      "takeaway": "Takeaway",
+      "delivery": "Delivery"
+    },
+    "statusActions": {
+      "accept": "Accept",
+      "acceptAndPrepare": "Accept & prepare",
+      "markPreparing": "Mark preparing",
+      "markReady": "Mark ready",
+      "complete": "Complete order"
+    },
+    "defaultItem": "Item",
+    "defaultMenu": "Set menu"
+  },
+  "invoice": {
+    "title": "Invoice",
+    "number": "Invoice No.",
+    "date": "Date",
+    "total": "Total",
+    "viewInvoice": "View Invoice",
+    "printInvoice": "Print",
+    "addCustomerData": "Add Customer Data",
+    "customer": "Customer",
+    "noInvoice": "No invoice generated",
+    "noInvoiceDescription": "No invoice was generated for this order",
+    "dialog": {
+      "title": "Add Customer Data",
+      "description": "Add customer billing information to this invoice for tax purposes.",
+      "nif": "Tax ID (NIF/CIF)",
+      "nifPlaceholder": "12345678A",
+      "nifHelper": "DNI, NIE or CIF",
+      "name": "Customer Name",
+      "namePlaceholder": "Full name or company name",
+      "address": "Address",
+      "addressPlaceholder": "Full billing address",
+      "cancel": "Cancel",
+      "confirm": "Add Data",
+      "processing": "Processing...",
+      "success": "Customer details added to invoice {number}",
+      "error": "Could not add the customer details"
+    },
+    "validation": {
+      "nifRequired": "Tax ID is required",
+      "nifInvalid": "Invalid Tax ID format",
+      "nameRequired": "Name is required",
+      "addressRequired": "Address is required"
+    }
+  },
+  "view": {
+    "label": "View",
+    "orders": "Orders",
+    "unifiedAccounts": "Combined bills"
+  },
+  "paymentMethods": {
+    "cash": "Cash",
+    "card": "Card",
+    "digital": "Digital",
+    "split": "Split",
+    "none": "Not set"
+  },
+  "paymentDetails": {
+    "title": "Payment Details",
+    "method": "Payment method",
+    "splitPayment": "Split payment",
+    "total": "Total: {amount}",
+    "splitMismatch": "Amounts must add up to {total} (currently {current})",
+    "status": "Status",
+    "manual": "Manual POS",
+    "date": "Payment date",
+    "stripePayment": "Stripe payment",
+    "viewDetails": "View details",
+    "stripeRefund": "Stripe refund",
+    "viewRefund": "View refund",
+    "pendingNotice": "Payment is pending. Take payment to complete the order."
+  },
+  "timeline": {
+    "title": "Order History",
+    "loading": "Loading history...",
+    "empty": "No history available",
+    "events": {
+      "created": "Order created",
+      "payment_received": "Payment received",
+      "payment_refunded": "Order refunded"
+    },
+    "statuses": {
+      "pending": "Order received",
+      "accepted": "Order accepted",
+      "preparing": "Preparing",
+      "ready": "Ready to serve",
+      "delivered": "Delivered",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    }
+  }
+}

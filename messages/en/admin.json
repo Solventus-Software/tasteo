@@ -1,0 +1,12 @@
+{
+  "title": "Platform Admin",
+  "overview": "Overview",
+  "restaurants": "Restaurants",
+  "users": "Users",
+  "invites": "Client Invites",
+  "admins": "Admins",
+  "goToDashboard": "Go to Dashboard",
+  "signOut": "Sign out",
+  "accessDenied": "You do not have access to this section.",
+  "loading": "Loading admin workspace..."
+}

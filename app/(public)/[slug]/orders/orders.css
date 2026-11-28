@@ -1,0 +1,308 @@
+/* Orders Page Specific CSS Variables */
+.orders-page {
+  /* 1. Typography */
+  --orders-font-size-hero: 28px;      /* Grand Total */
+  --orders-font-size-price: 20px;     /* Card Price */
+  --orders-font-size-h3: 18px;        /* Order ID */
+  --orders-font-size-body: 14px;      /* Standard text */
+  --orders-font-size-meta: 12px;      /* Meta details (time, payment method) */
+  --orders-font-weight-bold: 700;
+  --orders-font-weight-semi: 600;
+  --orders-font-weight-med: 500;
+
+  /* 2. Semantic Colors (Text/Icons Only) */
+  --orders-color-success: #2E7D32;    /* Dark Green (Delivered/Paid text) */
+  --orders-color-process: #1565C0;    /* Blue (Ready/Confirmed text) */
+  --orders-color-neutral: #757575;    /* Gray (Pending text, Icons) */
+  --orders-color-alert: #D32F2F;      /* Red/Orange (Amount Due text) */
+
+  /* 3. Background Tints (Card States) */
+  --orders-bg-paid: #E8F5E9;          /* Light Green Tint (Paid Orders) */
+  --orders-bg-unpaid: #FFFFFF;        /* Pure White (Unpaid Orders) */
+  --orders-border-unpaid: #E0E0E0;    /* Subtle border for unpaid cards */
+
+  /* 4. Spacing */
+  --orders-spacing-card-gap: 24px;    /* Vertical margin between cards */
+  --orders-touch-target: 44px;        /* Minimum clickable area */
+}
+
+/* Order Card Styles */
+.order-card {
+  margin-bottom: var(--orders-spacing-card-gap);
+  border-radius: 12px;
+  transition: all 0.2s ease;
+}
+
+/* THE UNPAID STATE (Default) */
+.order-card.unpaid {
+  background-color: var(--orders-bg-unpaid);
+  border: 1px solid var(--orders-border-unpaid);
+}
+
+/* THE PAID STATE (Success) */
+.order-card.paid {
+  background-color: var(--orders-bg-paid);
+  border: none;
+}
+
+/* Order Card Content */
+.order-card-content {
+  padding: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.order-card-content:hover {
+  background-color: rgba(0, 0, 0, 0.02);
+}
+
+.order-card.paid .order-card-content:hover {
+  background-color: rgba(46, 125, 50, 0.05);
+}
+
+/* Order ID */
+.order-id {
+  font-size: var(--orders-font-size-h3);
+  font-weight: var(--orders-font-weight-bold);
+  color: #000;
+}
+
+/* Order Meta (Time • Payment Method) */
+.order-meta {
+  font-size: var(--orders-font-size-meta);
+  color: var(--orders-color-neutral);
+  margin-top: 2px;
+}
+
+/* Order Price */
+.order-price {
+  font-size: var(--orders-font-size-price);
+  font-weight: var(--orders-font-weight-bold);
+  color: #000;
+}
+
+/* Fulfillment Status Badge (Transparent) */
+.fulfillment-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--orders-font-size-body);
+  font-weight: var(--orders-font-weight-med);
+  background: transparent;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.fulfillment-status.delivered {
+  color: var(--orders-color-success);
+}
+
+.fulfillment-status.ready,
+.fulfillment-status.confirmed {
+  color: var(--orders-color-process);
+}
+
+.fulfillment-status.pending {
+  color: #616161; /* Darker gray for better readability, especially on green background */
+}
+
+.fulfillment-status-icon {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0; /* Prevent icon from shrinking */
+}
+
+/* Header Summary */
+.orders-header-summary {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.grand-total {
+  font-size: var(--orders-font-size-hero);
+  font-weight: var(--orders-font-weight-bold);
+  color: #000;
+}
+
+.amount-due {
+  font-size: 16px;
+  font-weight: var(--orders-font-weight-semi);
+  color: var(--orders-color-alert);
+}
+
+.amount-due.paid-full {
+  color: var(--orders-color-success);
+}
+
+/* Expanded View */
+.order-expanded {
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  padding-top: 16px;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-bottom: 16px;
+}
+
+/* Stronger separator on paid (green) cards */
+.order-card.paid .order-expanded {
+  border-top-color: rgba(0, 0, 0, 0.12);
+}
+
+.ordered-items {
+  box-shadow: none;
+  background: transparent;
+  padding-top: 16px;
+}
+
+.order-item-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+}
+
+.order-item-name {
+  font-size: var(--orders-font-size-body);
+  color: #000;
+}
+
+.order-item-modifier {
+  font-size: var(--orders-font-size-body);
+  color: var(--orders-color-neutral);
+  margin-left: 12px;
+  font-style: italic;
+}
+
+.order-item-price {
+  font-size: var(--orders-font-size-body);
+  font-weight: var(--orders-font-weight-med);
+  color: #000;
+}
+
+/* Breakdown Section */
+.breakdown-section {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.breakdown-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--orders-font-size-body);
+  color: var(--orders-color-neutral);
+  margin-bottom: 8px;
+}
+
+.breakdown-total {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--orders-font-size-body);
+  font-weight: var(--orders-font-weight-semi);
+  color: #000;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+/* Checkbox Styles */
+.order-checkbox {
+  width: var(--orders-touch-target);
+  height: var(--orders-touch-target);
+  min-width: var(--orders-touch-target);
+  min-height: var(--orders-touch-target);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.order-checkbox-unselected {
+  width: 24px;
+  height: 24px;
+  border: 2px solid #9CA3AF;
+  border-radius: 50%;
+  background: transparent;
+  transition: all 0.2s ease;
+}
+
+.order-checkbox:hover .order-checkbox-unselected {
+  border-color: #6B7280;
+  transform: scale(1.1);
+}
+
+.order-checkbox-selected {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.order-checkbox:hover .order-checkbox-selected {
+  background: #374151;
+  transform: scale(1.1);
+}
+
+/* Sticky Footer */
+.orders-pay-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #FFFFFF;
+  border-top: 1px solid #E5E7EB;
+  padding: 16px;
+  padding-bottom: max(16px, env(safe-area-inset-bottom) + 16px);
+  z-index: 50;
+  box-shadow: 0 -4px 6px -1px rgba(0, 0, 0, 0.1), 0 -2px 4px -1px rgba(0, 0, 0, 0.06);
+  /* iOS Safari fixed positioning fix - force GPU acceleration to prevent shifting */
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+  will-change: transform;
+  /* Ensure proper positioning on iOS Safari */
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.orders-pay-button {
+  width: 100%;
+  background: #000;
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: var(--orders-font-weight-semi);
+  padding: 16px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-height: var(--orders-touch-target);
+}
+
+.orders-pay-button:hover {
+  background: #374151;
+}
+
+.orders-pay-button:active {
+  background: #1F2937;
+  transform: scale(0.98);
+}
+
+/* iOS Safari specific fixes for fixed bottom elements */
+@supports (-webkit-touch-callout: none) {
+  .orders-pay-footer {
+    /* Force bottom positioning on iOS Safari */
+    bottom: 0 !important;
+    /* Use viewport units that account for dynamic toolbar */
+    min-height: calc(env(safe-area-inset-bottom) + 60px);
+  }
+}
+

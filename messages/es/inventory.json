@@ -1,0 +1,737 @@
+{
+  "dashboard": {
+    "pageTitle": "Resumen de Inventario",
+    "pageDescription": "Monitorea la salud de tu inventario y métricas clave",
+    "noRestaurant": "Selecciona un restaurante para ver el inventario",
+    "loading": "Cargando datos de inventario...",
+    "valuation": {
+      "title": "Valor Total del Inventario",
+      "ingredients": "ingredientes",
+      "byCategory": "Por Categoría"
+    },
+    "lowStock": {
+      "title": "Alertas de Stock Bajo",
+      "viewAll": "Ver todo",
+      "noAlerts": "Sin alertas de stock bajo",
+      "noAlertsDescription": "Todos los ingredientes tienen niveles de stock adecuados",
+      "critical": "Crítico",
+      "needsAttention": "{count} artículos necesitan atención"
+    },
+    "recentAdjustments": {
+      "title": "Ajustes Recientes",
+      "viewAll": "Ver todo",
+      "noAdjustments": "No hay ajustes recientes",
+      "today": "Hoy",
+      "yesterday": "Ayer"
+    },
+    "pourCost": {
+      "title": "Análisis de Coste de Servicio",
+      "viewAll": "Ver todo",
+      "noRecipes": "No hay escandallos configurados",
+      "noRecipesDescription": "Añade escandallos a los productos del menú para ver el análisis de coste",
+      "averagePourCost": "Coste Promedio",
+      "itemsWithRecipes": "productos con escandallo"
+    },
+    "topCostItems": {
+      "title": "Artículos de Mayor Coste",
+      "description": "Ingredientes de mayor valor en inventario"
+    },
+    "notEnabled": {
+      "title": "Inventario No Habilitado",
+      "description": "Habilita el módulo de inventario en la configuración de tu restaurante para comenzar a gestionar ingredientes, proveedores y niveles de stock.",
+      "enableButton": "Ir a Configuración"
+    },
+    "quickLinks": {
+      "title": "Acciones Rápidas",
+      "ingredients": "Gestionar Ingredientes",
+      "ingredientsDescription": "Añadir, editar y gestionar el inventario de ingredientes",
+      "suppliers": "Gestionar Proveedores",
+      "suppliersDescription": "Ver y gestionar información de proveedores",
+      "adjustments": "Ajustes de Stock",
+      "adjustmentsDescription": "Ver historial de ajustes y hacer correcciones",
+      "reports": "Analíticas e Informes",
+      "reportsDescription": "Ver analíticas detalladas de inventario"
+    }
+  },
+  "ingredientsList": {
+    "pageTitle": "Ingredientes",
+    "pageDescription": "Gestiona el inventario de ingredientes de tu restaurante",
+    "noRestaurant": "Selecciona un restaurante para ver los ingredientes",
+    "addIngredient": "Añadir Ingrediente",
+    "searchPlaceholder": "Buscar por nombre o SKU...",
+    "filterByCategory": "Filtrar por categoría",
+    "allCategories": "Todas las categorías",
+    "lowStockOnly": "Stock bajo",
+    "clearFilters": "Limpiar filtros",
+    "loading": "Cargando ingredientes...",
+    "noResults": "No se encontraron ingredientes con los filtros aplicados",
+    "emptyState": "No hay ingredientes en el inventario",
+    "addFirstIngredient": "Añadir el primer ingrediente",
+    "table": {
+      "name": "Nombre",
+      "category": "Categoría",
+      "unit": "Unidad",
+      "cost": "Coste",
+      "currentStock": "Stock Actual",
+      "minStock": "Stock Mín.",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
+    "stockStatus": {
+      "inStock": "En stock",
+      "lowStock": "Stock bajo",
+      "outOfStock": "Sin stock"
+    },
+    "deleteDialog": {
+      "title": "¿Eliminar ingrediente?",
+      "description": "¿Estás seguro de que deseas eliminar \"{name}\"? Esta acción no se puede deshacer.",
+      "confirm": "Eliminar",
+      "cancel": "Cancelar"
+    },
+    "quickAddStock": "Añadir stock"
+  },
+  "lowStock": {
+    "title": "Alertas de Stock Bajo",
+    "description": "Ingredientes por debajo del nivel mínimo de stock",
+    "item": "ingrediente",
+    "items": "ingredientes",
+    "emptyState": "Sin alertas de stock bajo",
+    "emptyStateDescription": "Todos los ingredientes tienen niveles de stock adecuados",
+    "currentVsMinimum": "{current} / {minimum} {unit}",
+    "shortage": "Faltante: {amount} {unit}",
+    "suggestedReorder": "Pedir: {amount} {unit}",
+    "viewAll": "Ver {count} más",
+    "edit": "Editar ingrediente",
+    "severity": {
+      "critical": "Sin stock",
+      "high": "Muy bajo",
+      "medium": "Bajo",
+      "low": "Por debajo"
+    }
+  },
+  "units": {
+    "g": "g",
+    "kg": "kg",
+    "ml": "ml",
+    "l": "l",
+    "unit": "uds",
+    "portion": "porc",
+    "oz": "oz",
+    "lb": "lb",
+    "fl_oz": "fl oz"
+  },
+  "ingredientForm": {
+    "header": {
+      "editTitle": "Editar Ingrediente",
+      "createTitle": "Crear Nuevo Ingrediente",
+      "editDescription": "Modifica los detalles del ingrediente seleccionado",
+      "createDescription": "Añade un nuevo ingrediente al inventario",
+      "cancel": "Cancelar",
+      "saving": "Guardando...",
+      "saveChanges": "Guardar Cambios",
+      "createIngredient": "Crear Ingrediente"
+    },
+    "fields": {
+      "name": {
+        "label": "Nombre",
+        "placeholder": "Ej: Tomates, Aceite de oliva..."
+      },
+      "description": {
+        "label": "Descripción",
+        "placeholder": "Descripción opcional del ingrediente"
+      },
+      "category": {
+        "label": "Categoría",
+        "placeholder": "Seleccionar categoría"
+      },
+      "baseUnit": {
+        "label": "Unidad base",
+        "placeholder": "Seleccionar unidad"
+      },
+      "currentCostPerUnit": {
+        "label": "Coste por unidad (€)",
+        "placeholder": "0.00",
+        "helpText": "Precio por unidad base (por ejemplo, 0,008 € por gramo)"
+      },
+      "currentStockQuantity": {
+        "label": "Stock actual",
+        "placeholder": "0",
+        "editModeHelpText": "Usa ajustes de stock para modificar el inventario",
+        "addStockButton": "Añadir"
+      },
+      "minimumStockQuantity": {
+        "label": "Stock mínimo",
+        "placeholder": "0",
+        "helpText": "Nivel de alerta para reponer inventario"
+      },
+      "defaultShrinkageRate": {
+        "label": "Merma por defecto (%)",
+        "placeholder": "0",
+        "helpText": "Porcentaje de pérdida esperada (0-100)"
+      },
+      "sku": {
+        "label": "SKU (opcional)",
+        "placeholder": "Código de producto"
+      }
+    },
+    "categories": {
+      "alcohol": "Alcohol",
+      "mixer": "Mezcladores",
+      "garnish": "Guarniciones",
+      "produce": "Productos frescos",
+      "meat": "Carnes",
+      "seafood": "Mariscos",
+      "dairy": "Lácteos",
+      "bread": "Panadería",
+      "dry_goods": "Productos secos",
+      "spices": "Especias",
+      "sauces": "Salsas",
+      "frozen": "Congelados",
+      "other": "Otros"
+    },
+    "validation": {
+      "nameRequired": "El nombre es requerido",
+      "categoryRequired": "Debe seleccionar una categoría",
+      "baseUnitRequired": "Debe seleccionar una unidad base",
+      "costMin": "El coste debe ser mayor o igual a 0",
+      "stockQuantityMin": "La cantidad de stock debe ser mayor o igual a 0",
+      "minimumStockQuantityMin": "El stock mínimo debe ser mayor o igual a 0",
+      "shrinkageRateMin": "La merma debe ser mayor o igual a 0",
+      "shrinkageRateMax": "La merma no puede ser mayor a 100"
+    },
+    "toast": {
+      "createSuccess": "Ingrediente creado exitosamente",
+      "updateSuccess": "Ingrediente actualizado exitosamente",
+      "createError": "Error al crear el ingrediente",
+      "updateError": "Error al actualizar el ingrediente"
+    }
+  },
+  "recipeBuilder": {
+    "header": {
+      "editTitle": "Editar Escandallo",
+      "createTitle": "Crear Escandallo",
+      "cancel": "Cancelar",
+      "saving": "Guardando...",
+      "save": "Guardar"
+    },
+    "ingredients": {
+      "title": "Ingredientes",
+      "add": "Añadir Ingrediente",
+      "empty": "No hay ingredientes en el escandallo",
+      "addFirst": "Añadir el primer ingrediente"
+    },
+    "ingredientRow": {
+      "quantity": "Cantidad",
+      "shrinkage": "Merma",
+      "override": "Personalizar",
+      "default": "por defecto",
+      "baseCost": "Base",
+      "shrinkageCost": "Merma"
+    },
+    "addIngredientDialog": {
+      "title": "Añadir Ingrediente",
+      "description": "Selecciona un ingrediente y establece la cantidad necesaria para el escandallo.",
+      "selectIngredient": "Ingrediente",
+      "searchPlaceholder": "Buscar ingrediente...",
+      "noIngredients": "No hay ingredientes disponibles",
+      "noResults": "No se encontraron ingredientes",
+      "quantity": "Cantidad",
+      "invalidQuantity": "La cantidad debe ser mayor a 0",
+      "cancel": "Cancelar",
+      "add": "Añadir"
+    },
+    "costSummary": {
+      "title": "Resumen de Costes",
+      "baseCost": "Coste base",
+      "shrinkageCost": "Coste merma",
+      "totalCost": "Coste total",
+      "costPerUnit": "Coste por unidad",
+      "salePrice": "Precio de venta",
+      "margin": "Margen",
+      "lowMarginWarning": "El margen es inferior al 30%. Considera ajustar el precio o revisar los costes de ingredientes."
+    },
+    "validation": {
+      "noIngredients": "Añade al menos un ingrediente al escandallo"
+    },
+    "toast": {
+      "createSuccess": "Escandallo creado exitosamente",
+      "updateSuccess": "Escandallo actualizado exitosamente",
+      "createError": "Error al crear el escandallo",
+      "updateError": "Error al actualizar el escandallo"
+    }
+  },
+  "adjustments": {
+    "pageTitle": "Movimientos de Stock",
+    "pageDescription": "Visualiza el historial de todos los ajustes de inventario",
+    "noRestaurant": "Selecciona un restaurante para ver los movimientos de stock",
+    "filters": "Filtros",
+    "clearFilters": "Limpiar",
+    "filterDateRange": "Rango de fechas",
+    "filterIngredient": "Ingrediente",
+    "filterAdjustmentType": "Tipo de ajuste",
+    "filterReferenceType": "Tipo de referencia",
+    "allDates": "Todas las fechas",
+    "allIngredients": "Todos los ingredientes",
+    "allAdjustmentTypes": "Todos los tipos",
+    "allReferenceTypes": "Todas las referencias",
+    "dateRangeToday": "Hoy",
+    "dateRangeYesterday": "Ayer",
+    "dateRangeLast7Days": "Últimos 7 días",
+    "dateRangeLast30Days": "Últimos 30 días",
+    "searchPlaceholder": "Buscar por ingrediente o nota...",
+    "filterByIngredient": "Filtrar por ingrediente",
+    "filterByType": "Filtrar por tipo",
+    "allTypes": "Todos los tipos",
+    "clearDateRange": "Limpiar fechas",
+    "showingEntries": "Mostrando {count} entradas",
+    "showingLimited": "Mostrando las primeras {limit} entradas. Usa filtros para ver ajustes específicos.",
+    "adjustmentTypes": {
+      "stock_in": "Entrada de stock",
+      "order_deduction": "Deducción de pedido",
+      "order_cancellation": "Devolución por cancelación",
+      "internal_consumption": "Consumo interno",
+      "waste": "Merma",
+      "correction": "Corrección",
+      "transfer": "Transferencia",
+      "return": "Devolución"
+    },
+    "referenceTypes": {
+      "order": "Pedido",
+      "internal_consumption": "Consumo interno",
+      "manual": "Manual",
+      "supplier_delivery": "Entrega proveedor",
+      "stocktake": "Inventario",
+      "system": "Sistema"
+    },
+    "table": {
+      "date": "Fecha",
+      "ingredient": "Ingrediente",
+      "adjustmentType": "Tipo",
+      "type": "Tipo",
+      "quantityChange": "Cambio",
+      "change": "Cambio",
+      "previousQty": "Anterior",
+      "previous": "Anterior",
+      "newQty": "Nuevo",
+      "new": "Nuevo",
+      "reference": "Referencia",
+      "performedBy": "Realizado por",
+      "notes": "Notas"
+    },
+    "loading": "Cargando movimientos...",
+    "noResults": "No se encontraron movimientos con los filtros aplicados",
+    "emptyState": "No hay movimientos de stock registrados",
+    "unknownIngredient": "Ingrediente desconocido",
+    "viewOrder": "Ver pedido",
+    "system": "Sistema",
+    "showing": "Mostrando {start} a {end} de {total} movimientos",
+    "previous": "Anterior",
+    "next": "Siguiente"
+  },
+  "stockAdjustment": {
+    "header": {
+      "title": "Ajuste de Stock",
+      "description": "Ajustar manualmente los niveles de inventario",
+      "cancel": "Cancelar",
+      "saving": "Guardando...",
+      "submit": "Guardar Ajuste"
+    },
+    "fields": {
+      "ingredient": {
+        "label": "Ingrediente",
+        "placeholder": "Seleccionar ingrediente"
+      },
+      "adjustmentType": {
+        "label": "Tipo de Ajuste",
+        "placeholder": "Seleccionar tipo"
+      },
+      "quantity": {
+        "label": "Cambio de Cantidad",
+        "labelRecount": "Nueva Cantidad de Stock",
+        "labelWaste": "Cantidad Perdida",
+        "labelStockIn": "Cantidad Recibida",
+        "labelReturn": "Cantidad Devuelta",
+        "placeholder": "0",
+        "placeholderRecount": "Introducir nuevo nivel de stock",
+        "current": "Actual",
+        "unit": "Unidad: {unit}"
+      },
+      "notes": {
+        "label": "Notas",
+        "placeholder": "Opcional: Añade detalles sobre este ajuste...",
+        "helpText": "Documenta el motivo de este ajuste"
+      }
+    },
+    "adjustmentTypes": {
+      "stock_in": "Entrada de Stock (Recepción)",
+      "waste": "Merma / Deterioro",
+      "correction": "Corrección Manual",
+      "return": "Devolución a Stock",
+      "recount": "Recuento Físico"
+    },
+    "adjustmentTypeDescriptions": {
+      "stock_in": "Registrar nuevo stock recibido de proveedores",
+      "waste": "Registrar inventario perdido o estropeado",
+      "correction": "Corregir discrepancias de inventario (puede ser + o -)",
+      "return": "Devolver artículos al inventario",
+      "recount": "Establecer stock a la cantidad exacta contada"
+    },
+    "preview": {
+      "title": "Vista Previa del Stock",
+      "current": "Stock Actual",
+      "change": "Cambio",
+      "new": "Nuevo Stock",
+      "lowStockWarning": "Aviso: El nuevo stock estará por debajo del mínimo ({minimum})",
+      "negativeStockWarning": "No se puede reducir el stock por debajo de cero"
+    },
+    "validation": {
+      "ingredientRequired": "Por favor selecciona un ingrediente",
+      "quantityRequired": "Por favor introduce una cantidad"
+    },
+    "toast": {
+      "success": "Stock ajustado correctamente",
+      "noRestaurant": "No hay restaurante seleccionado",
+      "noChange": "No hay cambios que guardar"
+    }
+  },
+  "suppliersList": {
+    "pageTitle": "Proveedores",
+    "pageDescription": "Gestiona los proveedores de tu restaurante",
+    "noRestaurant": "Selecciona un restaurante para ver los proveedores",
+    "addSupplier": "Añadir Proveedor",
+    "searchPlaceholder": "Buscar por nombre, contacto o email...",
+    "filterByStatus": "Filtrar por estado",
+    "allStatuses": "Todos los estados",
+    "activeOnly": "Activos",
+    "inactiveOnly": "Inactivos",
+    "filterByPreferred": "Filtrar por preferido",
+    "allPreferred": "Todos los proveedores",
+    "preferredOnly": "Preferidos",
+    "notPreferred": "No preferidos",
+    "clearFilters": "Limpiar filtros",
+    "loading": "Cargando proveedores...",
+    "noResults": "No se encontraron proveedores con los filtros aplicados",
+    "emptyState": "No hay proveedores añadidos",
+    "addFirstSupplier": "Añade tu primer proveedor",
+    "table": {
+      "name": "Proveedor",
+      "contact": "Contacto",
+      "email": "Email",
+      "phone": "Teléfono",
+      "status": "Estado",
+      "linkedIngredients": "Ingredientes",
+      "actions": "Acciones"
+    },
+    "status": {
+      "active": "Activo",
+      "inactive": "Inactivo"
+    },
+    "deleteDialog": {
+      "title": "¿Eliminar proveedor?",
+      "description": "¿Estás seguro de que deseas eliminar \"{name}\"? El proveedor será desactivado y todos los enlaces con ingredientes serán marcados como no disponibles.",
+      "confirm": "Eliminar",
+      "cancel": "Cancelar"
+    },
+    "linkedCount": "{count} ingredientes"
+  },
+  "supplierForm": {
+    "header": {
+      "editTitle": "Editar Proveedor",
+      "createTitle": "Crear Nuevo Proveedor",
+      "editDescription": "Modifica los detalles del proveedor seleccionado",
+      "createDescription": "Añade un nuevo proveedor a tu sistema de inventario",
+      "cancel": "Cancelar",
+      "saving": "Guardando...",
+      "saveChanges": "Guardar Cambios",
+      "createSupplier": "Crear Proveedor"
+    },
+    "fields": {
+      "name": {
+        "label": "Nombre de la Empresa",
+        "placeholder": "Ej: Acme Foods, Fresh Produce Co."
+      },
+      "contactName": {
+        "label": "Persona de Contacto",
+        "placeholder": "Nombre del contacto principal"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "contacto@proveedor.com"
+      },
+      "phone": {
+        "label": "Teléfono",
+        "placeholder": "+34 612 345 678"
+      },
+      "address": {
+        "label": "Dirección",
+        "placeholder": "Dirección completa"
+      },
+      "taxId": {
+        "label": "CIF / NIF",
+        "placeholder": "Número de identificación fiscal"
+      },
+      "paymentTerms": {
+        "label": "Condiciones de Pago",
+        "placeholder": "Ej: 30 días, Contado"
+      },
+      "accountNumber": {
+        "label": "Número de Cuenta",
+        "placeholder": "Tu cuenta con este proveedor"
+      },
+      "website": {
+        "label": "Sitio Web",
+        "placeholder": "https://www.proveedor.com"
+      },
+      "notes": {
+        "label": "Notas",
+        "placeholder": "Notas adicionales sobre este proveedor"
+      }
+    },
+    "validation": {
+      "nameRequired": "El nombre de la empresa es requerido",
+      "emailInvalid": "Por favor ingresa un email válido",
+      "websiteInvalid": "Por favor ingresa una URL válida"
+    },
+    "toast": {
+      "createSuccess": "Proveedor creado exitosamente",
+      "updateSuccess": "Proveedor actualizado exitosamente",
+      "createError": "Error al crear el proveedor",
+      "updateError": "Error al actualizar el proveedor"
+    }
+  },
+  "optionRecipeEditor": {
+    "header": {
+      "title": "Escandallo de Opción",
+      "priceAdjustment": "Ajuste de precio",
+      "cancel": "Cancelar",
+      "saving": "Guardando...",
+      "save": "Guardar"
+    },
+    "operations": {
+      "add": "Añadir",
+      "replace": "Reemplazar",
+      "remove": "Quitar"
+    },
+    "operationDescriptions": {
+      "add": "Añade ingredientes extra",
+      "replace": "Intercambia un ingrediente por otro",
+      "remove": "Elimina del escandallo base"
+    },
+    "ingredients": {
+      "title": "Modificaciones del Escandallo",
+      "add": "Añadir Modificación",
+      "empty": "Sin modificaciones definidas",
+      "emptyDescription": "Añade ingredientes a modificar cuando se seleccione esta opción",
+      "addFirst": "Añadir primera modificación"
+    },
+    "ingredientRow": {
+      "operation": "Operación",
+      "quantity": "Cantidad",
+      "shrinkage": "Merma",
+      "override": "Personalizar",
+      "default": "por defecto",
+      "baseCost": "Base",
+      "shrinkageCost": "Merma",
+      "replacesIngredient": "Reemplaza a",
+      "selectReplaces": "Seleccionar ingrediente a reemplazar...",
+      "searchReplaces": "Buscar ingredientes base...",
+      "noBaseIngredients": "No hay ingredientes base disponibles",
+      "removeDescription": "Este ingrediente se eliminará del escandallo base cuando se seleccione esta opción"
+    },
+    "addIngredientDialog": {
+      "title": "Añadir Modificación de Escandallo",
+      "description": "Define cómo esta opción modifica los ingredientes del escandallo base.",
+      "operation": "Tipo de Operación",
+      "selectIngredient": "Ingrediente",
+      "searchPlaceholder": "Buscar ingrediente...",
+      "noIngredients": "No hay ingredientes disponibles",
+      "replacesIngredient": "Ingrediente a Reemplazar",
+      "selectReplacesPlaceholder": "Seleccionar ingrediente base a reemplazar...",
+      "searchReplacesPlaceholder": "Buscar ingredientes base...",
+      "noBaseIngredients": "No hay ingredientes base definidos para este producto",
+      "replacesHelpText": "Selecciona qué ingrediente del escandallo base será reemplazado",
+      "quantity": "Cantidad",
+      "invalidQuantity": "La cantidad debe ser mayor que 0",
+      "selectReplacesRequired": "Selecciona el ingrediente a reemplazar",
+      "cancel": "Cancelar",
+      "add": "Añadir"
+    },
+    "costSummary": {
+      "title": "Resumen de Costes",
+      "totalCost": "Coste total",
+      "priceAdjustment": "Ajuste de precio",
+      "margin": "Margen",
+      "lowMarginWarning": "El margen es inferior al 30%. Considera ajustar el precio o revisar los costes de ingredientes.",
+      "negativeMarginWarning": "El coste supera el ajuste de precio. Esta opción reducirá el margen de beneficio."
+    },
+    "validation": {
+      "replacesRequired": "La operación de reemplazo requiere seleccionar un ingrediente a reemplazar"
+    },
+    "toast": {
+      "saveSuccess": "Escandallo de opción guardado exitosamente",
+      "saveError": "Error al guardar el escandallo de opción"
+    }
+  },
+  "ingredientSuppliers": {
+    "title": "Proveedores",
+    "addSupplier": "Añadir Proveedor",
+    "noSuppliers": "No hay proveedores vinculados a este ingrediente",
+    "addFirstSupplier": "Añadir el primer proveedor",
+    "noSuppliersAvailable": "No hay proveedores disponibles. Crea primero un proveedor en la sección de proveedores.",
+    "saveFirst": "Guarda el ingrediente primero para poder vincular proveedores",
+    "preferred": "Proveedor preferido",
+    "setPreferred": "Marcar como preferido",
+    "unavailable": "No disponible",
+    "packageInfo": "{size} {unit} por paquete",
+    "packageUnits": {
+      "case": "Caja",
+      "box": "Caja",
+      "bag": "Bolsa",
+      "bottle": "Botella",
+      "can": "Lata",
+      "pallet": "Palet",
+      "unit": "Unidad"
+    },
+    "dialog": {
+      "addTitle": "Vincular Proveedor",
+      "addDescription": "Añade un proveedor para este ingrediente con información de precios y disponibilidad.",
+      "editTitle": "Editar Vínculo de Proveedor",
+      "editDescription": "Actualiza la información de precios y disponibilidad para este proveedor.",
+      "deleteTitle": "¿Desvincular Proveedor?",
+      "deleteDescription": "¿Estás seguro de que deseas desvincular a \"{name}\" de este ingrediente? No se eliminará el proveedor, solo su vínculo con este ingrediente.",
+      "deleteConfirm": "Desvincular",
+      "cancel": "Cancelar",
+      "saving": "Guardando...",
+      "add": "Añadir",
+      "save": "Guardar",
+      "fields": {
+        "supplier": "Proveedor",
+        "supplierPlaceholder": "Seleccionar proveedor",
+        "costPerUnit": "Coste por {unit} (€)",
+        "packageSize": "Tamaño del paquete",
+        "packageUnit": "Tipo de paquete",
+        "packageUnitPlaceholder": "Seleccionar tipo",
+        "packageCost": "Coste del paquete (€)",
+        "supplierSku": "SKU del proveedor",
+        "supplierSkuPlaceholder": "Código del producto",
+        "supplierProductName": "Nombre del producto",
+        "supplierProductNamePlaceholder": "Nombre del proveedor para este producto",
+        "leadTimeDays": "Tiempo de entrega (días)",
+        "minimumOrderQuantity": "Pedido mínimo",
+        "isAvailable": "Disponible actualmente",
+        "notes": "Notas",
+        "notesPlaceholder": "Notas adicionales sobre este proveedor"
+      }
+    }
+  },
+  "quickStockAdd": {
+    "title": "Ajustar Stock",
+    "description": "Registra una entrega, una merma o un recuento",
+    "ingredient": "Ingrediente",
+    "currentStock": "Stock Actual",
+    "adjustmentType": "Tipo de Ajuste",
+    "quantity": "Cantidad a Añadir",
+    "newStock": "Nuevo Stock",
+    "notes": "Notas (opcional)",
+    "notesPlaceholder": "Ej: Entrega de proveedor, reposición...",
+    "cancel": "Cancelar",
+    "saving": "Guardando...",
+    "addStock": "Añadir Stock",
+    "unitCost": "Precio de compra por {unit} (€)",
+    "unitCostHint": "Opcional. Actualiza el coste medio del ingrediente y de sus recetas.",
+    "quantityWaste": "Cantidad desechada",
+    "quantityCounted": "Cantidad contada",
+    "stockCount": "Recuento",
+    "countHint": "Indica lo que hay ahora en el almacén. La diferencia se guarda como corrección.",
+    "wasteTooLarge": "Solo hay {stock} {unit} en stock.",
+    "save": "Guardar"
+  },
+  "reports": {
+    "pageTitle": "Informes de Inventario",
+    "pageDescription": "Analiza el rendimiento del inventario con gráficos e informes detallados",
+    "noRestaurant": "Selecciona un restaurante para ver los informes",
+    "exportCSV": "Exportar CSV",
+    "dateRange": {
+      "title": "Período de Análisis",
+      "week": "Semana",
+      "month": "Mes"
+    },
+    "metrics": {
+      "totalValue": "Valor Total del Inventario",
+      "ingredients": "ingredientes",
+      "avgPourCost": "Coste de Servicio Promedio",
+      "itemsWithRecipes": "productos con escandallo",
+      "lowMarginItems": "Productos de Bajo Margen",
+      "belowThreshold": "Por debajo del {threshold}% de margen",
+      "wasteCost": "Coste de Mermas",
+      "incidents": "incidentes"
+    },
+    "pourCost": {
+      "title": "Análisis de Coste de Servicio",
+      "description": "Productos del menú ordenados por porcentaje de coste",
+      "noData": "No hay datos de escandallos disponibles",
+      "pourCostLabel": "Coste de Servicio",
+      "marginLabel": "Margen"
+    },
+    "valuation": {
+      "title": "Valoración por Categoría",
+      "description": "Distribución del valor del inventario por categorías",
+      "noData": "No hay datos de inventario disponibles",
+      "value": "Valor"
+    },
+    "costTrend": {
+      "title": "Tendencias de Costes",
+      "description": "Cambios en el coste promedio de ingredientes",
+      "noData": "No hay historial de costes disponible",
+      "avgCost": "Coste Prom."
+    },
+    "waste": {
+      "title": "Informe de Mermas",
+      "description": "Costes de mermas por ingrediente en el período seleccionado",
+      "noData": "No hay datos de mermas registrados",
+      "costLabel": "Coste",
+      "incidentsLabel": "Incidentes"
+    },
+    "lowMargin": {
+      "title": "Productos de Bajo Margen",
+      "description": "Productos del menú con margen inferior al {threshold}%",
+      "noItems": "Sin productos de bajo margen",
+      "noItemsDescription": "Todos los productos cumplen con el umbral del {threshold}% de margen",
+      "table": {
+        "item": "Producto",
+        "category": "Categoría",
+        "price": "Precio",
+        "cost": "Coste",
+        "margin": "Margen",
+        "marginPercent": "Margen %"
+      }
+    },
+    "csv": {
+      "title": "Informes de inventario",
+      "generated": "Generado: {date}",
+      "period": "Período: {start} - {end}",
+      "valuation": "VALORACIÓN DEL INVENTARIO",
+      "totalValue": "Valor total",
+      "totalIngredients": "Total de ingredientes",
+      "category": "Categoría",
+      "value": "Valor",
+      "percentage": "Porcentaje",
+      "pourCost": "ANÁLISIS DE COSTE DE SERVICIO",
+      "averagePourCost": "Coste de servicio promedio",
+      "item": "Producto",
+      "price": "Precio",
+      "cost": "Coste",
+      "pourCostPercent": "Coste de servicio %",
+      "margin": "Margen",
+      "lowMargin": "PRODUCTOS DE BAJO MARGEN",
+      "marginPercent": "Margen %",
+      "notAvailable": "N/D",
+      "waste": "INFORME DE MERMAS",
+      "totalWasteCost": "Coste total de mermas",
+      "totalIncidents": "Total de incidentes",
+      "ingredient": "Ingrediente",
+      "quantity": "Cantidad",
+      "incidents": "Incidentes"
+    }
+  }
+}

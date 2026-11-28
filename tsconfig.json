@@ -1,0 +1,60 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "baseUrl": ".",
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "scripts/**",
+    "**/__tests__/**",
+    "**/*.test.ts",
+    "**/*.test.tsx",
+    "**/*.spec.ts",
+    "**/*.spec.tsx",
+    "app/api/stripe/__tests__/**",
+    "lib/trpc/routers/__tests__/**",
+    "lib/utils/__tests__/**",
+    "lib/trpc/routers/__tests__/subscriptions.*.test.ts",
+    "lib/trpc/routers/__tests__/subscriptions.additional.test.ts",
+    "lib/trpc/routers/__tests__/subscriptions.checkTrialEligibility.test.ts",
+    "lib/trpc/routers/__tests__/subscriptions.comprehensive.test.ts",
+    "lib/trpc/routers/__tests__/subscriptions.createCheckoutSession.test.ts",
+    "lib/trpc/routers/__tests__/subscriptions.createPortalSession.test.ts",
+    "lib/trpc/routers/__tests__/subscriptions.getCurrentSubscription.test.ts",
+    "lib/trpc/routers/__tests__/subscriptions.getInvoices.test.ts",
+    "lib/trpc/routers/__tests__/subscriptions.getPlans.test.ts",
+    "lib/trpc/routers/__tests__/subscriptions.updateSubscription.test.ts"
+  ]
+}

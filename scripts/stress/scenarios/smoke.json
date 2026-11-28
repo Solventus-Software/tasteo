@@ -1,0 +1,87 @@
+{
+  "restaurantSlug": "REPLACE_WITH_RESTAURANT_SLUG",
+  "languageCode": "es",
+  "durationSeconds": 180,
+  "guestArrivalRatePerSecond": 0.2,
+  "maxConcurrentGuestFlows": 30,
+  "qrTokens": [
+    "REPLACE_WITH_TABLE_QR_TOKEN_1",
+    "REPLACE_WITH_TABLE_QR_TOKEN_2"
+  ],
+  "flowMix": {
+    "orderingShare": 0.6,
+    "menuOnlyShare": 0.4,
+    "staffCreatedShare": 0,
+    "cardPaymentShare": 0.6,
+    "itemOptionsLookupShare": 0.35,
+    "optionalOptionSelectionShare": 0.25
+  },
+  "orderProfile": {
+    "ordersPerGuestMin": 1,
+    "ordersPerGuestMax": 3,
+    "itemsPerOrderMin": 1,
+    "itemsPerOrderMax": 2,
+    "quantityPerItemMin": 1,
+    "quantityPerItemMax": 2,
+    "tipAmountRangeCents": [
+      0,
+      200
+    ]
+  },
+  "thinkTimeMs": {
+    "betweenOrders": [
+      8000,
+      18000
+    ],
+    "betweenScreenActions": [
+      200,
+      900
+    ]
+  },
+  "pos": {
+    "enabled": false,
+    "clients": 1,
+    "pollEveryMs": 3000,
+    "fullOrdersEveryIterations": 10,
+    "ordersLightweightLimit": 50,
+    "ordersFullLimit": 25,
+    "staffJwtEnv": "STRESS_STAFF_JWT",
+    "adminKeyEnv": "CONVEX_DEPLOY_KEY"
+  },
+  "lifecycle": {
+    "enabled": true,
+    "runForOrderShare": 0.5,
+    "paymentTiming": "after_completion",
+    "stepDelayMs": [
+      300,
+      1200
+    ],
+    "failFlowOnError": false,
+    "allowWithAdminAuth": false
+  },
+  "cacheSimulation": {
+    "enabled": true,
+    "restaurantHitRate": 0.7,
+    "menuHitRate": 0.65,
+    "structuredMenusHitRate": 0.65,
+    "hitLatencyMs": [
+      5,
+      20
+    ]
+  },
+  "media": {
+    "imageLoad": {
+      "enabled": true,
+      "requestsPerFlowMin": 1,
+      "requestsPerFlowMax": 3,
+      "browserCacheHitRate": 0.8,
+      "fetchMethod": "HEAD",
+      "timeoutMs": 3500,
+      "fetchSampleRate": 0.7
+    }
+  },
+  "report": {
+    "outputDir": "reports/stress",
+    "includeMarkdown": true
+  }
+}

@@ -1,0 +1,53 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+/test-results
+/playwright-report
+
+# build output
+/.next/
+/out/
+/build
+*.tsbuildinfo
+next-env.d.ts
+
+# environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+/.clerk/
+/convex/migrations/data/
+
+# local tooling
+.DS_Store
+.vercel
+.vscode
+.cursor/
+.claude/
+.agent/
+.agents/
+.mcp.json
+.playwright-mcp/
+.playwright-cli/
+.ralph-state/
+/context-dumps/
+/templates/
+/plans/
+/output/
+/reports/
+/ralph*.sh
+/*.log
+AGENTS.md
+CLAUDE.md
+FIXES_REQUIRED.md
+npm-debug.log*
+
+# superseded local notes
+/migrations/
+/docs/archive/
+/docs/STRIPE_WEBHOOK_VERIFICATION.md

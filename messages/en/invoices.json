@@ -1,0 +1,165 @@
+{
+  "pageTitle": "Issued Invoices",
+  "pageDescription": "Manage your restaurant's simplified invoices",
+  "noRestaurant": "Select a restaurant to view invoices",
+  "filters": {
+    "title": "Filters",
+    "dateRange": "Date range",
+    "startDate": "Start date",
+    "endDate": "End date",
+    "documentType": "Document type",
+    "all": "All",
+    "simplified": "Simplified",
+    "full": "Full",
+    "rectificative": "Credit note",
+    "clear": "Clear",
+    "activeFilters": "active filters"
+  },
+  "table": {
+    "columns": {
+      "number": "Number",
+      "date": "Date",
+      "type": "Type",
+      "customer": "Customer",
+      "base": "Base",
+      "vat": "VAT",
+      "total": "Total",
+      "actions": "Actions"
+    },
+    "empty": "No invoices for the selected period",
+    "loading": "Loading invoices...",
+    "view": "View",
+    "typeSimplified": "Simplified",
+    "typeFull": "Full",
+    "typeRectificative": "Credit note",
+    "noCustomer": "-"
+  },
+  "pagination": {
+    "showing": "Showing",
+    "of": "of",
+    "invoices": "invoices",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "detail": {
+    "pageTitle": "Invoice Details",
+    "loading": "Loading invoice...",
+    "notFound": "Invoice not found",
+    "issuer": "Issuer",
+    "customer": "Customer",
+    "noCustomer": "No customer data",
+    "addCustomerData": "Add Customer Data",
+    "invoiceInfo": "Invoice Information",
+    "order": "Order",
+    "orders": "Orders",
+    "number": "Number",
+    "date": "Date",
+    "time": "Time",
+    "items": "Items",
+    "itemDescription": "Description",
+    "itemQuantity": "Quantity",
+    "itemUnitPrice": "Unit Price",
+    "itemTotal": "Total",
+    "summary": "Summary",
+    "baseAmount": "Taxable Base",
+    "vatAmount": "VAT",
+    "discount": "Discount",
+    "total": "Total",
+    "notes": "Notes",
+    "rectifies": "Rectifies",
+    "rectifiedWarning": "Invoice Voided",
+    "rectifiedBy": "This invoice has been voided by credit note",
+    "typeSimplified": "Simplified",
+    "typeFull": "Full",
+    "typeRectificative": "Credit note",
+    "print": "Print",
+    "printSuccess": "Invoice printed successfully",
+    "printError": "Error printing invoice",
+    "printCount": "{count, plural, one {Printed # time} other {Printed # times}}",
+    "cancel": "Void Invoice",
+    "back": "Back"
+  },
+  "addCustomer": {
+    "title": "Add Customer Data",
+    "description": "Customer data will be added to the invoice for tax deductions.",
+    "nif": "Tax ID",
+    "nifHint": "Format: 12345678A or B12345678",
+    "name": "Name or Company Name",
+    "address": "Fiscal Address",
+    "confirm": "Add Data",
+    "cancel": "Cancel",
+    "success": "Customer data added successfully",
+    "error": "Error adding customer data"
+  },
+  "rectification": {
+    "title": "Void Invoice",
+    "invoiceToCancel": "Invoice to void",
+    "warning": "This action will create a credit note that voids the original invoice. This operation cannot be undone.",
+    "reason": "Reason for voiding",
+    "reasonPlaceholder": "Describe the reason for voiding",
+    "suggestionsLabel": "Suggestions:",
+    "suggestions": {
+      "error": "Data error",
+      "returned": "Order returned",
+      "duplicate": "Duplicate",
+      "customerRequest": "Customer request"
+    },
+    "confirm": "Create Credit Note",
+    "cancel": "Cancel",
+    "processing": "Processing...",
+    "validation": {
+      "reasonRequired": "Reason for voiding is required",
+      "reasonTooShort": "Reason must be at least 3 characters"
+    }
+  },
+  "validation": {
+    "title": "Verify Integrity",
+    "description": "Verify that the invoice hash chain has not been tampered with",
+    "button": "Verify Chain",
+    "verifying": "Verifying...",
+    "success": {
+      "title": "Chain Intact",
+      "message": "{count} invoices verified successfully"
+    },
+    "error": {
+      "title": "Errors Detected",
+      "message": "{count} errors found in the invoice chain",
+      "invoiceNumber": "Invoice {number}",
+      "hashMismatch": "Hash mismatch",
+      "chainBroken": "Chain link broken"
+    },
+    "lastValidation": "Last verification",
+    "neverValidated": "Never verified",
+    "series": "Series",
+    "allSeries": "All series",
+    "fiscalYear": "Fiscal year",
+    "allYears": "All years"
+  },
+  "export": {
+    "title": "Export for Audit",
+    "description": "Generate a JSON file with all billing data for tax inspections",
+    "dateRange": "Period to export",
+    "startDate": "Start date",
+    "endDate": "End date",
+    "button": "Export Data",
+    "exporting": "Exporting...",
+    "success": "Data exported successfully",
+    "error": "Error exporting data",
+    "exportButton": "Export Excel",
+    "exportSuccess": "Excel file downloaded",
+    "exportEmpty": "No invoices to export",
+    "filename": "invoices_{start}_{end}.json",
+    "includesTitle": "The file includes:",
+    "includes": {
+      "invoices": "All invoices for the period",
+      "items": "Line item details for each invoice",
+      "auditLog": "Audit log",
+      "summary": "Totals summary"
+    }
+  },
+  "audit": {
+    "title": "Audit Tools",
+    "description": "Verify invoice integrity and export data for tax inspections",
+    "adminOnly": "Only available to administrators"
+  }
+}

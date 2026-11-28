@@ -1,0 +1,165 @@
+{
+  "pageTitle": "Facturas Emitidas",
+  "pageDescription": "Gestiona las facturas simplificadas de tu restaurante",
+  "noRestaurant": "Selecciona un restaurante para ver las facturas",
+  "filters": {
+    "title": "Filtros",
+    "dateRange": "Rango de fechas",
+    "startDate": "Fecha inicio",
+    "endDate": "Fecha fin",
+    "documentType": "Tipo de documento",
+    "all": "Todas",
+    "simplified": "Simplificadas",
+    "full": "Completa",
+    "rectificative": "Rectificativas",
+    "clear": "Limpiar",
+    "activeFilters": "filtros activos"
+  },
+  "table": {
+    "columns": {
+      "number": "Número",
+      "date": "Fecha",
+      "type": "Tipo",
+      "customer": "Cliente",
+      "base": "Base",
+      "vat": "IVA",
+      "total": "Total",
+      "actions": "Acciones"
+    },
+    "empty": "No hay facturas para el período seleccionado",
+    "loading": "Cargando facturas...",
+    "view": "Ver",
+    "typeSimplified": "Simplificada",
+    "typeFull": "Completa",
+    "typeRectificative": "Rectificativa",
+    "noCustomer": "-"
+  },
+  "pagination": {
+    "showing": "Mostrando",
+    "of": "de",
+    "invoices": "facturas",
+    "previous": "Anterior",
+    "next": "Siguiente"
+  },
+  "detail": {
+    "pageTitle": "Detalle de Factura",
+    "loading": "Cargando factura...",
+    "notFound": "Factura no encontrada",
+    "issuer": "Emisor",
+    "customer": "Cliente",
+    "noCustomer": "Sin datos de cliente",
+    "addCustomerData": "Añadir Datos Cliente",
+    "invoiceInfo": "Información de Factura",
+    "order": "Pedido",
+    "orders": "Pedidos",
+    "number": "Número",
+    "date": "Fecha",
+    "time": "Hora",
+    "items": "Conceptos",
+    "itemDescription": "Descripción",
+    "itemQuantity": "Cantidad",
+    "itemUnitPrice": "Precio Unitario",
+    "itemTotal": "Total",
+    "summary": "Resumen",
+    "baseAmount": "Base Imponible",
+    "vatAmount": "IVA",
+    "discount": "Descuento",
+    "total": "Total",
+    "notes": "Notas",
+    "rectifies": "Rectifica a",
+    "rectifiedWarning": "Factura Anulada",
+    "rectifiedBy": "Esta factura ha sido anulada por la factura rectificativa",
+    "typeSimplified": "Simplificada",
+    "typeFull": "Completa",
+    "typeRectificative": "Rectificativa",
+    "print": "Imprimir",
+    "printSuccess": "Factura impresa correctamente",
+    "printError": "Error al imprimir factura",
+    "printCount": "{count, plural, one {Impresa # vez} other {Impresa # veces}}",
+    "cancel": "Anular Factura",
+    "back": "Volver"
+  },
+  "addCustomer": {
+    "title": "Añadir Datos de Cliente",
+    "description": "Los datos del cliente se añadirán a la factura para deducciones fiscales.",
+    "nif": "NIF/CIF",
+    "nifHint": "Formato: 12345678A o B12345678",
+    "name": "Nombre o Razón Social",
+    "address": "Domicilio Fiscal",
+    "confirm": "Añadir Datos",
+    "cancel": "Cancelar",
+    "success": "Datos del cliente añadidos correctamente",
+    "error": "Error al añadir datos del cliente"
+  },
+  "rectification": {
+    "title": "Anular Factura",
+    "invoiceToCancel": "Factura a anular",
+    "warning": "Esta acción creará una factura rectificativa que anula la factura original. Esta operación no se puede deshacer.",
+    "reason": "Motivo de la anulación",
+    "reasonPlaceholder": "Describe el motivo de la anulación",
+    "suggestionsLabel": "Sugerencias:",
+    "suggestions": {
+      "error": "Error en los datos",
+      "returned": "Pedido devuelto",
+      "duplicate": "Duplicado",
+      "customerRequest": "Solicitud del cliente"
+    },
+    "confirm": "Crear Factura Rectificativa",
+    "cancel": "Cancelar",
+    "processing": "Procesando...",
+    "validation": {
+      "reasonRequired": "El motivo de la anulación es obligatorio",
+      "reasonTooShort": "El motivo debe tener al menos 3 caracteres"
+    }
+  },
+  "validation": {
+    "title": "Verificar Integridad",
+    "description": "Verifica que la cadena de hashes de las facturas no ha sido manipulada",
+    "button": "Verificar Cadena",
+    "verifying": "Verificando...",
+    "success": {
+      "title": "Cadena Íntegra",
+      "message": "{count} facturas verificadas correctamente"
+    },
+    "error": {
+      "title": "Errores Detectados",
+      "message": "Se encontraron {count} errores en la cadena de facturas",
+      "invoiceNumber": "Factura {number}",
+      "hashMismatch": "El hash no coincide",
+      "chainBroken": "Enlace de cadena roto"
+    },
+    "lastValidation": "Última verificación",
+    "neverValidated": "Nunca verificada",
+    "series": "Serie",
+    "allSeries": "Todas las series",
+    "fiscalYear": "Año fiscal",
+    "allYears": "Todos los años"
+  },
+  "export": {
+    "title": "Exportar para Auditoría",
+    "description": "Genera un archivo JSON con todos los datos de facturación para inspecciones fiscales",
+    "dateRange": "Período a exportar",
+    "startDate": "Fecha inicio",
+    "endDate": "Fecha fin",
+    "button": "Exportar Datos",
+    "exporting": "Exportando...",
+    "success": "Datos exportados correctamente",
+    "error": "Error al exportar datos",
+    "exportButton": "Exportar Excel",
+    "exportSuccess": "Archivo Excel descargado",
+    "exportEmpty": "No hay facturas para exportar",
+    "filename": "facturas_{start}_{end}.json",
+    "includesTitle": "El archivo incluye:",
+    "includes": {
+      "invoices": "Todas las facturas del período",
+      "items": "Detalle de líneas de cada factura",
+      "auditLog": "Registro de auditoría",
+      "summary": "Resumen de totales"
+    }
+  },
+  "audit": {
+    "title": "Herramientas de Auditoría",
+    "description": "Verifica la integridad de las facturas y exporta datos para inspecciones fiscales",
+    "adminOnly": "Solo disponible para administradores"
+  }
+}

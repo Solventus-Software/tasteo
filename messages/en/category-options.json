@@ -1,0 +1,91 @@
+{
+  "title": "Shared Options",
+  "description": "Define shared options for the \"{categoryName}\" category that can be linked to products.",
+  "addGroup": "Add Group",
+  "reorder": "Reorder",
+  "confirmOrder": "Confirm Order",
+  "empty": {
+    "title": "No option groups",
+    "description": "Add shared option groups that can be linked to products in this category."
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close"
+  },
+  "badges": {
+    "optional": "Optional",
+    "required": "Required",
+    "multiple": "Multiple ({min}-{max})",
+    "inactive": "Inactive"
+  },
+  "group": {
+    "untitled": "Untitled",
+    "nameLabel": "Group Name",
+    "namePlaceholder": "E.g.: Size, Extras, Drinks",
+    "nameHint": "Name that will appear in the menu",
+    "basicInfo": "Basic Information",
+    "descriptionLabel": "Description",
+    "descriptionPlaceholder": "Describe the purpose of this option group",
+    "descriptionHint": "Optional description that will appear in the menu",
+    "selectionRules": "Selection Rules",
+    "minSelectionsLabel": "Minimum Selections",
+    "minSelectionsHint": "0 = optional, 1+ = required",
+    "maxSelectionsLabel": "Maximum Selections",
+    "maxSelectionsHint": "1 = single, 2+ = multiple",
+    "status": "Status",
+    "activeLabel": "Active Group",
+    "activeHint": "Inactive groups don't appear in the menu"
+  },
+  "options": {
+    "title": "Options",
+    "addOption": "Add Option",
+    "empty": "No options added to this group yet."
+  },
+  "option": {
+    "basicInfo": "Basic Information",
+    "nameLabel": "Option Name",
+    "namePlaceholder": "E.g.: Extra cheese, No onion",
+    "nameHint": "Name the customer will see",
+    "priceLabel": "Price Adjustment (€)",
+    "priceHint": "Additional price (positive) or discount (negative)",
+    "descriptionLabel": "Description",
+    "descriptionPlaceholder": "Optional option description",
+    "descriptionHint": "Additional information for the customer",
+    "configuration": "Configuration",
+    "maxQtyLabel": "Maximum Quantity",
+    "maxQtyHint": "Maximum the customer can select",
+    "defaultLabel": "Default",
+    "availableLabel": "Available",
+    "untitled": "Untitled",
+    "default": "Default",
+    "notAvailable": "Not available",
+    "maxQty": "Max: {qty}",
+    "viewLinkedItems": "View linked items",
+    "recipe": "Recipe",
+    "margin": "margin"
+  },
+  "recipeDialog": {
+    "title": "Option Recipe"
+  },
+  "linkedItems": {
+    "title": "Linked Items",
+    "description": "Items that have linked the \"{optionName}\" option.",
+    "empty": "No items have linked this option yet.",
+    "customPrice": "Custom price"
+  },
+  "toast": {
+    "groupNameRequired": "Group name is required",
+    "optionNameRequired": "Option name is required",
+    "groupNameRequiredForOption": "Group name is required before saving an option",
+    "groupCreateError": "Error creating group"
+  },
+  "translations": {
+    "group": "Translations",
+    "option": "Translations",
+    "groupTitle": "Group Translations",
+    "optionTitle": "Option Translations",
+    "saved": "Translations saved",
+    "error": "Error saving translations"
+  }
+}

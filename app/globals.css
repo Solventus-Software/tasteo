@@ -1,0 +1,394 @@
+@import "tailwindcss";
+@import "./tasteo.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Satoshi comes from Fontshare (app/layout.tsx); the fallbacks cover offline. */
+:root {
+    --font-satoshi: 'Satoshi';
+}
+
+@theme {
+    --color-background: hsl(0 0% 100%);
+    --color-foreground: hsl(240 10% 3.9%);
+    --color-card: hsl(0 0% 100%);
+    --color-card-foreground: hsl(240 10% 3.9%);
+    --color-popover: hsl(0 0% 100%);
+    --color-popover-foreground: hsl(240 10% 3.9%);
+    --color-primary: hsl(0 100% 71%); /* #FF6B6B - coral */
+    --color-primary-foreground: hsl(0 0% 98%);
+    --color-secondary: hsl(173 58% 39%); /* #4ECDC4 - turquoise */
+    --color-secondary-foreground: hsl(0 0% 98%);
+    --color-muted: hsl(240 4.8% 95.9%);
+    --color-muted-foreground: hsl(240 3.8% 46.1%);
+    --color-accent: hsl(240 4.8% 95.9%);
+    --color-accent-foreground: hsl(240 5.9% 10%);
+    --color-destructive: hsl(0 84.2% 60.2%); /* #EF4444 - error */
+    --color-destructive-foreground: hsl(0 0% 98%);
+    --color-success: hsl(160 84% 39%); /* #10B981 - success */
+    --color-warning: hsl(43 96% 56%); /* #F59E0B - warning */
+    --color-brand-orange: hsl(24 100% 60%); /* #FF8533 - brand orange */
+    --color-brand-pink: hsl(351 79% 55%); /* #E6314D - brand pink */
+    --color-border: hsl(240 5.9% 90%);
+    --color-input: hsl(240 5.9% 90%);
+    --color-ring: hsl(0 100% 71%);
+    --color-chart-1: hsl(0 100% 71%); /* coral */
+    --color-chart-2: hsl(173 58% 39%); /* turquoise */
+    --color-chart-3: hsl(160 84% 39%); /* success */
+    --color-chart-4: hsl(43 96% 56%); /* warning */
+    --color-chart-5: hsl(0 84.2% 60.2%); /* error */
+    --color-dark-surface: oklch(21.45% .0016 17.28);
+    --radius: 0.6rem;
+}
+
+.dark {
+    /* Base coal gray (#1a1919) - warm dark background */
+    --color-background: hsl(0 2% 10%);
+    --color-foreground: hsl(0 0% 95%);
+    /* Slightly lighter coal gray for cards - better contrast */
+    --color-card: hsl(0 2% 13%);
+    --color-card-foreground: hsl(0 0% 95%);
+    --color-popover: hsl(0 2% 13%);
+    --color-popover-foreground: hsl(0 0% 95%);
+    --color-primary: hsl(0 100% 71%); /* #FF6B6B - coral */
+    --color-primary-foreground: hsl(0 0% 98%);
+    --color-secondary: hsl(173 58% 39%); /* #4ECDC4 - turquoise */
+    --color-secondary-foreground: hsl(0 0% 98%);
+    /* Muted colors for subtle backgrounds and hover states */
+    --color-muted: hsl(0 2% 16%);
+    --color-muted-foreground: hsl(0 0% 70%);
+    --color-accent: hsl(0 2% 18%);
+    --color-accent-foreground: hsl(0 0% 95%);
+    --color-destructive: hsl(0 62.8% 30.6%);
+    --color-destructive-foreground: hsl(0 0% 98%);
+    --color-success: hsl(160 84% 39%); /* #10B981 - success */
+    --color-warning: hsl(43 96% 56%); /* #F59E0B - warning */
+    --color-brand-orange: hsl(24 100% 60%); /* #FF8533 - brand orange */
+    --color-brand-pink: hsl(351 79% 55%); /* #E6314D - brand pink */
+    /* Borders - subtle but visible */
+    --color-border: hsl(0 2% 22%);
+    --color-input: hsl(0 2% 16%);
+    --color-ring: hsl(0 100% 71%);
+    --color-chart-1: hsl(0 100% 71%); /* coral */
+    --color-chart-2: hsl(173 58% 39%); /* turquoise */
+    --color-chart-3: hsl(160 84% 39%); /* success */
+    --color-chart-4: hsl(43 96% 56%); /* warning */
+    --color-chart-5: hsl(0 62.8% 30.6%); /* error */
+}
+
+@layer base {
+    * {
+        @apply border-border outline-ring/50;
+    }
+    body {
+        @apply bg-background text-foreground font-sans;
+        font-family: var(--font-satoshi), system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+}
+
+/* Custom animations for the new landing page */
+@keyframes blob {
+    0% {
+        transform: translate(0px, 0px) scale(1);
+    }
+    33% {
+        transform: translate(30px, -50px) scale(1.1);
+    }
+    66% {
+        transform: translate(-20px, 20px) scale(0.9);
+    }
+    100% {
+        transform: translate(0px, 0px) scale(1);
+    }
+}
+
+@keyframes slide-left {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+@keyframes slide-right {
+    0% {
+        transform: translateX(-100%);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+@keyframes float {
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes grow {
+    0% {
+        height: 0%;
+    }
+    100% {
+        height: var(--final-height, 100%);
+    }
+}
+
+@keyframes pulse-slow {
+    0%,
+    100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
+
+@keyframes slide-up {
+    0% {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes caret-blink {
+    0%,
+    70%,
+    100% {
+        opacity: 1;
+    }
+    20%,
+    50% {
+        opacity: 0;
+    }
+}
+
+.animate-blob {
+    animation: blob 7s infinite;
+}
+
+.animate-slide-left {
+    animation: slide-left 30s linear infinite;
+}
+
+.animate-slide-right {
+    animation: slide-right 30s linear infinite;
+}
+
+.animate-float {
+    animation: float 3s ease-in-out infinite;
+}
+
+.animate-grow {
+    animation: grow 1s ease-out forwards;
+}
+
+.animate-pulse-slow {
+    animation: pulse-slow 2s ease-in-out infinite;
+}
+
+.animate-slide-up {
+    animation: slide-up 0.3s ease-out forwards;
+}
+
+.animate-caret-blink {
+    animation: caret-blink 1.25s ease-out infinite;
+}
+
+.animation-delay-1000 {
+    animation-delay: 1s;
+}
+
+.animation-delay-2000 {
+    animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+    animation-delay: 4s;
+}
+
+/* Custom slider styles for the calculator */
+input[type="range"]::-webkit-slider-thumb {
+    appearance: none;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ff6b6b, #4ecdc4);
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+input[type="range"]::-moz-range-thumb {
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ff6b6b, #4ecdc4);
+    cursor: pointer;
+    border: none;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+input[type="range"]::-webkit-slider-track {
+    height: 8px;
+    border-radius: 4px;
+    background: #e5e7eb;
+}
+
+input[type="range"]::-moz-range-track {
+    height: 8px;
+    border-radius: 4px;
+    background: #e5e7eb;
+    border: none;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Hide scrollbar utility */
+.scrollbar-hide {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;  /* Chrome, Safari and Opera */
+}
+
+
+
+/* Glassmorphism effect utilities */
+.glass {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.glass-dark {
+    background: rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Enhanced Toast Styles */
+.toast-enhanced {
+    background: hsl(var(--card)) !important;
+    border: 1px solid hsl(var(--border)) !important;
+    box-shadow: 
+        0 20px 25px -5px rgba(0, 0, 0, 0.1), 
+        0 10px 10px -5px rgba(0, 0, 0, 0.04),
+        0 0 0 1px rgba(0, 0, 0, 0.05),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
+    backdrop-filter: blur(12px) !important;
+    border-radius: 0.75rem !important;
+    font-weight: 500 !important;
+}
+
+.toast-enhanced [data-sonner-toast] {
+    background: hsl(var(--card)) !important;
+    border: 1px solid hsl(var(--border)) !important;
+    color: hsl(var(--card-foreground)) !important;
+}
+
+/* Success Toast */
+.toast-enhanced [data-type="success"] {
+    background: hsl(var(--success) / 0.1) !important;
+    border-color: hsl(var(--success) / 0.3) !important;
+    color: hsl(var(--success)) !important;
+}
+
+.toast-enhanced [data-type="success"] [data-icon] {
+    color: hsl(var(--success)) !important;
+}
+
+/* Error Toast */
+.toast-enhanced [data-type="error"] {
+    background: hsl(var(--destructive) / 0.1) !important;
+    border-color: hsl(var(--destructive) / 0.3) !important;
+    color: hsl(var(--destructive)) !important;
+}
+
+.toast-enhanced [data-type="error"] [data-icon] {
+    color: hsl(var(--destructive)) !important;
+}
+
+/* Warning Toast */
+.toast-enhanced [data-type="warning"] {
+    background: hsl(var(--warning) / 0.1) !important;
+    border-color: hsl(var(--warning) / 0.3) !important;
+    color: hsl(var(--warning)) !important;
+}
+
+.toast-enhanced [data-type="warning"] [data-icon] {
+    color: hsl(var(--warning)) !important;
+}
+
+/* Info Toast */
+.toast-enhanced [data-type="info"] {
+    background: hsl(var(--secondary) / 0.1) !important;
+    border-color: hsl(var(--secondary) / 0.3) !important;
+    color: hsl(var(--secondary)) !important;
+}
+
+.toast-enhanced [data-type="info"] [data-icon] {
+    color: hsl(var(--secondary)) !important;
+}
+
+/* Dark mode toast adjustments */
+.dark .toast-enhanced {
+    box-shadow:
+        0 20px 25px -5px rgba(0, 0, 0, 0.25),
+        0 10px 10px -5px rgba(0, 0, 0, 0.1),
+        0 0 0 1px rgba(255, 255, 255, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.05) !important;
+}
+
+.dark .toast-enhanced [data-sonner-toast] {
+    background: hsl(var(--card)) !important;
+    border: 1px solid hsl(var(--border)) !important;
+    color: hsl(var(--card-foreground)) !important;
+}
+
+/* Clerk CAPTCHA Modal Centering */
+#clerk-captcha {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    z-index: 9999 !important;
+    pointer-events: none !important;
+}
+
+/* Add backdrop when CAPTCHA is active */
+#clerk-captcha:has(iframe) {
+    background: rgba(0, 0, 0, 0.5) !important;
+    backdrop-filter: blur(4px) !important;
+    pointer-events: auto !important;
+}
+
+#clerk-captcha > * {
+    pointer-events: auto !important;
+}
+
+/* Clerk CAPTCHA iframe styling */
+#clerk-captcha iframe {
+    position: relative !important;
+    margin: auto !important;
+    border-radius: 12px !important;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25) !important;
+    background: white !important;
+}

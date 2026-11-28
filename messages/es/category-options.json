@@ -1,0 +1,91 @@
+{
+  "title": "Opciones Compartidas",
+  "description": "Define opciones compartidas para la categoría \"{categoryName}\" que pueden vincularse a productos.",
+  "addGroup": "Añadir Grupo",
+  "reorder": "Reordenar",
+  "confirmOrder": "Confirmar Orden",
+  "empty": {
+    "title": "Sin grupos de opciones",
+    "description": "Añade grupos de opciones compartidas que pueden vincularse a productos en esta categoría."
+  },
+  "common": {
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "close": "Cerrar"
+  },
+  "badges": {
+    "optional": "Opcional",
+    "required": "Requerido",
+    "multiple": "Múltiple ({min}-{max})",
+    "inactive": "Inactivo"
+  },
+  "group": {
+    "untitled": "Sin nombre",
+    "nameLabel": "Nombre del Grupo",
+    "namePlaceholder": "Ej: Tamaño, Extras, Bebidas",
+    "nameHint": "Nombre que aparecerá en el menú",
+    "basicInfo": "Información Básica",
+    "descriptionLabel": "Descripción",
+    "descriptionPlaceholder": "Describe el propósito de este grupo de opciones",
+    "descriptionHint": "Descripción opcional que aparecerá en el menú",
+    "selectionRules": "Reglas de Selección",
+    "minSelectionsLabel": "Mínimo de Selecciones",
+    "minSelectionsHint": "0 = opcional, 1+ = requerido",
+    "maxSelectionsLabel": "Máximo de Selecciones",
+    "maxSelectionsHint": "1 = única, 2+ = múltiple",
+    "status": "Estado",
+    "activeLabel": "Grupo Activo",
+    "activeHint": "Los grupos inactivos no aparecen en el menú"
+  },
+  "options": {
+    "title": "Opciones",
+    "addOption": "Añadir Opción",
+    "empty": "Aún no se han añadido opciones a este grupo."
+  },
+  "option": {
+    "basicInfo": "Información Básica",
+    "nameLabel": "Nombre de la Opción",
+    "namePlaceholder": "Ej: Extra queso, Sin cebolla",
+    "nameHint": "Nombre que verá el cliente",
+    "priceLabel": "Ajuste de Precio (€)",
+    "priceHint": "Precio adicional (positivo) o descuento (negativo)",
+    "descriptionLabel": "Descripción",
+    "descriptionPlaceholder": "Descripción opcional de la opción",
+    "descriptionHint": "Información adicional para el cliente",
+    "configuration": "Configuración",
+    "maxQtyLabel": "Cantidad Máxima",
+    "maxQtyHint": "Máximo que puede seleccionar el cliente",
+    "defaultLabel": "Por defecto",
+    "availableLabel": "Disponible",
+    "untitled": "Sin nombre",
+    "default": "Por defecto",
+    "notAvailable": "No disponible",
+    "maxQty": "Máx: {qty}",
+    "viewLinkedItems": "Ver artículos vinculados",
+    "recipe": "Escandallo",
+    "margin": "margen"
+  },
+  "recipeDialog": {
+    "title": "Escandallo de Opción"
+  },
+  "linkedItems": {
+    "title": "Artículos Vinculados",
+    "description": "Artículos que han vinculado la opción \"{optionName}\".",
+    "empty": "Ningún artículo ha vinculado esta opción todavía.",
+    "customPrice": "Precio personalizado"
+  },
+  "toast": {
+    "groupNameRequired": "El nombre del grupo es requerido",
+    "optionNameRequired": "El nombre de la opción es requerido",
+    "groupNameRequiredForOption": "El nombre del grupo es requerido antes de guardar una opción",
+    "groupCreateError": "Error al crear el grupo"
+  },
+  "translations": {
+    "group": "Traducciones",
+    "option": "Traducciones",
+    "groupTitle": "Traducciones del Grupo",
+    "optionTitle": "Traducciones de la Opción",
+    "saved": "Traducciones guardadas",
+    "error": "Error al guardar traducciones"
+  }
+}

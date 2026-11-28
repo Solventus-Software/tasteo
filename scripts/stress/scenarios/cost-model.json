@@ -1,0 +1,39 @@
+{
+  "workload": {
+    "restaurants": 1,
+    "customersPerRestaurantPerDay": 1500,
+    "daysPerMonth": 30,
+    "ordersPerCustomer": {
+      "min": 3,
+      "avg": 6,
+      "max": 9
+    },
+    "paymentsPerCustomer": 1,
+    "cardPaymentShare": 0.7,
+    "avgTicketEur": 38,
+    "staffMruPerRestaurant": 30
+  },
+  "trafficModel": {
+    "convexCallsPerCustomerBase": 7,
+    "convexCacheableCallsPerCustomer": 4,
+    "convexCacheHitRate": 0.7,
+    "convexCallsPerOrder": 2.7,
+    "convexPosRecomputeCallsPerOrderAcrossAllPos": 10,
+    "convexAvgDbBandwidthKbPerCall": 3,
+    "convexStorageGbPerRestaurant": 3,
+    "nextApiCallsPerCardPayment": 1.1,
+    "nextSsrRequestsPerCustomer": 1.2,
+    "nextSsrCacheHitRate": 0.7,
+    "nextCacheableTransferMbPerCustomer": 6,
+    "nextDynamicTransferMbPerCustomer": 2,
+    "browserAssetCacheHitRate": 0.65,
+    "transferServedByVercelShare": 0.35,
+    "nextAvgFunctionCpuSeconds": 0.08,
+    "nextAvgFunctionMemoryGb": 0.256,
+    "posthogEventsPerCustomer": 45,
+    "posthogReplayCaptureRate": 0.35,
+    "sentryErrorsPerCustomer": 0.02,
+    "resendEmailsPerCustomer": 0.01,
+    "resendFixedEmailsPerMonth": 300
+  }
+}

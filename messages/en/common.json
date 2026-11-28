@@ -1,0 +1,103 @@
+{
+  "buttons": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "viewAll": "View All",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "create": "Create",
+    "update": "Update",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "reorder": "Reorder"
+  },
+  "save": "Save",
+  "saving": "Saving...",
+  "add": "Add",
+  "close": "Close",
+  "error": "Error",
+  "people": "people",
+  "existingSections": "Existing Sections",
+  "status": {
+    "pending": "Pending",
+    "accepted": "Accepted",
+    "preparing": "Preparing",
+    "ready": "Ready",
+    "delivered": "Delivered",
+    "completed": "Completed",
+    "cancelled": "Cancelled",
+    "inProgress": "In Progress",
+    "active": "Active",
+    "inactive": "Inactive"
+  },
+  "loading": {
+    "loading": "Loading...",
+    "pleaseWait": "Please wait...",
+    "processing": "Processing..."
+  },
+  "errors": {
+    "generic": "An error occurred. Please try again.",
+    "networkError": "Network error. Please check your connection.",
+    "unauthorized": "You are not authorized to perform this action.",
+    "notFound": "The requested resource was not found.",
+    "validationError": "Please check your input and try again."
+  },
+  "empty": {
+    "noData": "No data available",
+    "noResults": "No results found",
+    "noItems": "No items found",
+    "createFirst": "Create your first item to get started"
+  },
+  "currency": {
+    "symbol": "€",
+    "format": "{amount}€"
+  },
+  "time": {
+    "justNow": "Just now",
+    "min": "min",
+    "h": "h",
+    "d": "d"
+  },
+  "phonePlaceholder": "Phone number",
+  "imageUpload": {
+    "dropProfile": "Drag a profile photo here or click to select",
+    "dropImage": "Drag an image here or click to select",
+    "invalidFile": "Please select a valid image file",
+    "fileTooLarge": "The file is too large. Maximum {max}MB",
+    "loadError": "Error loading the image for editing",
+    "processError": "Error processing the cropped image",
+    "profileAlt": "Profile image",
+    "imageAlt": "Uploaded image",
+    "pendingUpload": "Pending upload",
+    "loading": "Loading...",
+    "editImage": "Edit image",
+    "removeImage": "Remove image",
+    "editProfile": "Edit profile photo",
+    "cropProfile": "Crop your profile photo",
+    "cropImage": "Crop your image",
+    "editDescription": "Adjust the image crop and save your changes",
+    "cropDescription": "Select the area of the image you want to use",
+    "cropperHelp": "Use mouse wheel or pinch gesture to zoom. Drag with mouse or touch, or use arrow keys to pan the image within the crop area.",
+    "loadingImage": "Loading image...",
+    "cancel": "Cancel",
+    "saveChanges": "Save changes",
+    "cropAndUse": "Crop and use",
+    "cropAndPrepare": "Crop and prepare",
+    "selectedArea": "Selected area: {size}",
+    "processing": "Processing...",
+    "convertsToWebp": "Will be converted to WebP",
+    "uploadsOnSave": "⚠️ The image will be uploaded when you save the form"
+  },
+  "accountInactive": {
+    "title": "Account Inactive",
+    "message": "Your account has been deactivated. Please contact your restaurant manager or owner to reactivate your account.",
+    "contact": "Contact Support",
+    "signOut": "Sign Out"
+  }
+}

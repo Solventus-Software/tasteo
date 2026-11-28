@@ -1,0 +1,256 @@
+{
+  "pageTitle": "Pedidos",
+  "pageDescription": "Gestiona todos los pedidos del restaurante",
+  "noRestaurant": "No hay restaurante seleccionado",
+  "filters": {
+    "title": "Filtros:",
+    "customerSearch": "Buscar por código, mesa, cliente o teléfono...",
+    "paymentStatus": "Estado de pago",
+    "orderType": "Tipo de pedido",
+    "dateRange": "Rango de fechas",
+    "clearFilters": "Limpiar",
+    "paymentStatuses": {
+      "all": "Todos los estados",
+      "pending": "Pendiente",
+      "paid": "Pagado",
+      "refunded": "Reembolsado",
+      "cancelled": "Cancelado"
+    },
+    "orderTypes": {
+      "all": "Todos los tipos",
+      "dine_in": "En mesa",
+      "takeaway": "Para llevar",
+      "delivery": "Delivery"
+    },
+    "dateRanges": {
+      "all": "Todas las fechas",
+      "today": "Hoy",
+      "yesterday": "Ayer",
+      "last7days": "Últimos 7 días",
+      "last30days": "Últimos 30 días"
+    },
+    "paymentType": "Tipo de pago",
+    "customDateRange": "Rango personalizado",
+    "paymentTypes": {
+      "all": "Todos los tipos",
+      "card": "Tarjeta",
+      "cash": "Efectivo"
+    }
+  },
+  "table": {
+    "columns": {
+      "order": "Pedido",
+      "customer": "Cliente",
+      "type": "Tipo",
+      "items": "Artículos",
+      "status": "Estado",
+      "paymentStatus": "Pago",
+      "time": "Hora",
+      "total": "Total",
+      "date": "Fecha",
+      "paymentType": "Tipo de pago",
+      "actions": "Acciones",
+      "unifiedAccount": "Cuenta unificada",
+      "orders": "Pedidos",
+      "lastOrder": "Último pedido",
+      "pending": "Pendiente"
+    },
+    "empty": "No se encontraron pedidos",
+    "loading": "Cargando pedidos...",
+    "emptyUnified": "No se encontraron cuentas unificadas para los filtros seleccionados",
+    "noName": "Sin nombre",
+    "noTable": "Sin mesa",
+    "tables": "{count, plural, one {Mesa {numbers}} other {Mesas {numbers}}}",
+    "session": "Sesión #{id}"
+  },
+  "orderTypes": {
+    "dine_in": "Local",
+    "takeaway": "Llevar",
+    "delivery": "Domicilio"
+  },
+  "paymentStatuses": {
+    "pending": "Pendiente",
+    "paid": "Pagado",
+    "refunded": "Reembolsado",
+    "cancelled": "Cancelado",
+    "partial": "Parcial"
+  },
+  "pagination": {
+    "showing": "Mostrando",
+    "of": "de",
+    "orders": "pedidos",
+    "page": "Página",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "range": "Mostrando {start} a {end} de {total, plural, one {# pedido} other {# pedidos}}",
+    "perPage": "Por página:"
+  },
+  "actions": {
+    "viewDetails": "Ver Detalles",
+    "export": "Exportar"
+  },
+  "detail": {
+    "back": "Volver",
+    "orderTitle": "Pedido #{code}",
+    "print": "Imprimir",
+    "delete": "Eliminar",
+    "cancel": "Cancelar",
+    "itemSingular": "artículo",
+    "itemPlural": "artículos",
+    "loading": "Cargando pedido...",
+    "deleting": "Eliminando pedido...",
+    "loadError": "Error al cargar el pedido",
+    "backToOrders": "Volver a pedidos",
+    "paymentRequiredHint": "Para completar el pedido, primero debes registrar el pago.",
+    "partialPaymentEditHint": "Las cantidades no se pueden editar cuando ya hay pagos parciales en el pedido.",
+    "editPermissionHint": "Solo managers, admins o propietarios pueden editar cantidades desde esta vista.",
+    "customer": "Cliente",
+    "defaultCustomer": "Comensal",
+    "table": "Mesa {number}",
+    "summary": "Resumen",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "tax": "Impuestos",
+    "serviceFee": "Servicio",
+    "discount": "Descuento",
+    "pendingPayment": "Pendiente de pago",
+    "refunded": "Reembolsado",
+    "refund": "Reembolsar",
+    "refundProcessing": "Procesando...",
+    "notes": "Notas",
+    "orderItems": "Items del Pedido",
+    "noItems": "No hay items en este pedido",
+    "showMore": "Ver más ({count} items)",
+    "showLess": "Ver menos",
+    "paid": "Pagado",
+    "partial": "Parcial ({paid}/{total})",
+    "perUnit": "{price} c/u",
+    "printSuccess": "Recibo impreso correctamente",
+    "printError": "Error al imprimir: {message}",
+    "invoicePrintSoon": "La impresión de facturas estará disponible pronto",
+    "invoiceLoading": "Cargando factura...",
+    "deleteDialog": {
+      "title": "¿Eliminar pedido?",
+      "description": "Esta acción no se puede deshacer. El pedido será eliminado permanentemente.",
+      "confirm": "Eliminar",
+      "cancel": "Cancelar"
+    },
+    "cancelDialog": {
+      "title": "¿Cancelar pedido?",
+      "descriptionWithRefund": "¿Estás seguro de que deseas cancelar el pedido #{code}? Se procesará un reembolso automático si el pedido fue pagado con tarjeta.",
+      "description": "¿Estás seguro de que deseas cancelar el pedido #{code}?",
+      "confirm": "Cancelar pedido",
+      "cancel": "No cancelar"
+    },
+    "refundDialog": {
+      "title": "¿Reembolsar pedido?",
+      "descriptionStripe": "¿Estás seguro de que deseas reembolsar el pedido #{code}? Se procesará un reembolso automático a través de Stripe.",
+      "description": "¿Estás seguro de que deseas marcar el pedido #{code} como reembolsado?",
+      "confirm": "Reembolsar",
+      "cancel": "Cancelar"
+    },
+    "statuses": {
+      "pending": "Pendiente",
+      "accepted": "Aceptado",
+      "preparing": "Preparando",
+      "ready": "Listo",
+      "delivered": "Entregado",
+      "cancelled": "Cancelado",
+      "completed": "Completado"
+    },
+    "orderTypes": {
+      "dine_in": "En mesa",
+      "takeaway": "Para llevar",
+      "delivery": "Delivery"
+    },
+    "statusActions": {
+      "accept": "Aceptar",
+      "acceptAndPrepare": "Aceptar y preparar",
+      "markPreparing": "Marcar preparando",
+      "markReady": "Marcar listo",
+      "complete": "Completar pedido"
+    },
+    "defaultItem": "Artículo",
+    "defaultMenu": "Menú"
+  },
+  "invoice": {
+    "title": "Factura",
+    "number": "Nº Factura",
+    "date": "Fecha",
+    "total": "Total",
+    "viewInvoice": "Ver Factura",
+    "printInvoice": "Imprimir",
+    "addCustomerData": "Añadir Datos Cliente",
+    "customer": "Cliente",
+    "noInvoice": "Sin factura generada",
+    "noInvoiceDescription": "No se generó factura para este pedido",
+    "dialog": {
+      "title": "Añadir Datos del Cliente",
+      "description": "Añade los datos del cliente para emitir una factura completa. Todos los campos son obligatorios.",
+      "nif": "NIF/CIF",
+      "nifPlaceholder": "B12345678",
+      "nifHelper": "Formato: DNI (12345678A), NIE (X1234567A) o CIF (B12345678)",
+      "name": "Nombre o Razón Social",
+      "namePlaceholder": "Empresa Cliente S.L.",
+      "address": "Domicilio Fiscal",
+      "addressPlaceholder": "Calle Principal 123, 28001 Madrid",
+      "cancel": "Cancelar",
+      "confirm": "Añadir Datos",
+      "processing": "Añadiendo...",
+      "success": "Datos del cliente añadidos a factura {number}",
+      "error": "Error al añadir datos del cliente"
+    },
+    "validation": {
+      "nifRequired": "El NIF/CIF es obligatorio",
+      "nifInvalid": "Formato de NIF/CIF inválido",
+      "nameRequired": "El nombre es obligatorio",
+      "addressRequired": "La dirección es obligatoria"
+    }
+  },
+  "view": {
+    "label": "Vista",
+    "orders": "Pedidos",
+    "unifiedAccounts": "Cuentas unificadas"
+  },
+  "paymentMethods": {
+    "cash": "Efectivo",
+    "card": "Tarjeta",
+    "digital": "Digital",
+    "split": "Dividido",
+    "none": "Sin definir"
+  },
+  "paymentDetails": {
+    "title": "Detalles de Pago",
+    "method": "Método de pago",
+    "splitPayment": "Pago dividido",
+    "total": "Total: {amount}",
+    "splitMismatch": "Los montos deben sumar {total} (actualmente {current})",
+    "status": "Estado",
+    "manual": "POS Manual",
+    "date": "Fecha de pago",
+    "stripePayment": "Pago en Stripe",
+    "viewDetails": "Ver detalles",
+    "stripeRefund": "Reembolso en Stripe",
+    "viewRefund": "Ver reembolso",
+    "pendingNotice": "El pago está pendiente. Completa el proceso de pago para finalizar el pedido."
+  },
+  "timeline": {
+    "title": "Historial del Pedido",
+    "loading": "Cargando historial...",
+    "empty": "No hay historial disponible",
+    "events": {
+      "created": "Pedido creado",
+      "payment_received": "Pago recibido",
+      "payment_refunded": "Pedido reembolsado"
+    },
+    "statuses": {
+      "pending": "Pedido recibido",
+      "accepted": "Pedido aceptado",
+      "preparing": "En preparación",
+      "ready": "Listo para entregar",
+      "delivered": "Entregado",
+      "completed": "Completado",
+      "cancelled": "Cancelado"
+    }
+  }
+}

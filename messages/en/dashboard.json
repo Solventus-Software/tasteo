@@ -1,0 +1,127 @@
+{
+  "pageTitle": "Dashboard",
+  "pageDescription": "Overview of your restaurant",
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "register": "Register",
+    "registerPOS": "POS",
+    "closings": "Closings",
+    "exits": "Exits",
+    "entries": "Entries",
+    "internalConsumption": "Internal Consumption",
+    "orders": "Orders",
+    "menu": "Menu",
+    "products": "Products",
+    "categories": "Categories",
+    "menus": "Menus",
+    "tables": "Distribution",
+    "analytics": "Analytics",
+    "staff": "Staff",
+    "settings": "Settings",
+    "restaurant": "Restaurant",
+    "payments": "Payments",
+    "personalization": "Personalization",
+    "integrations": "Integrations",
+    "subscription": "Subscription",
+    "invoices": "Invoices",
+    "inventory": "Inventory",
+    "inventoryOverview": "Overview",
+    "ingredients": "Ingredients",
+    "stockAdjustments": "Stock Adjustments",
+    "suppliers": "Suppliers",
+    "inventoryReports": "Reports",
+    "search": "Search...",
+    "searchTooltip": "Search (Ctrl+K)",
+    "back": "Back",
+    "pinSidebar": "Pin sidebar",
+    "unpinSidebar": "Unpin sidebar",
+    "pinSidebarTooltip": "Pin sidebar",
+    "unpinSidebarTooltip": "Make sidebar floating",
+    "loading": "Loading...",
+    "selectRestaurant": "Select Restaurant",
+    "noRestaurants": "No restaurants",
+    "addRestaurant": "+ Add Restaurant",
+    "select": "Select",
+    "user": "User",
+    "owner": "Owner",
+    "admin": "Admin",
+    "manager": "Manager",
+    "employee": "Employee",
+    "myProfile": "My Profile",
+    "logout": "Log out"
+  },
+  "commandPalette": {
+    "searchPlaceholder": "Search pages, quick actions...",
+    "noResults": "No results found.",
+    "mainNavigation": "Main Navigation",
+    "quickActions": "Quick Actions",
+    "menu": "Menu",
+    "settings": "Settings",
+    "addProduct": "Add Product",
+    "createCategory": "Create Category",
+    "addTable": "Add Table",
+    "newStaffMember": "New Staff Member",
+    "viewAnalytics": "View Analytics",
+    "myProfile": "My Profile",
+    "restaurantSettings": "Restaurant Settings",
+    "paymentSettings": "Payment Settings",
+    "personalization": "Personalization",
+    "integrations": "Integrations",
+    "subscription": "Subscription"
+  },
+  "kpis": {
+    "salesToday": "Sales Today",
+    "activeOrders": "Active Orders",
+    "occupiedTables": "Occupied Tables"
+  },
+  "chartsTitle": "Data Analysis",
+  "charts": {
+    "revenue": {
+      "title": "Revenue",
+      "description": "Sales from the last 7 days"
+    },
+    "popularItems": {
+      "title": "Popular Products",
+      "description": "Best sellers this week"
+    }
+  },
+  "timeRanges": {
+    "week": "Week",
+    "month": "Month",
+    "last7Days": "Last 7 days",
+    "lastMonth": "Last month"
+  },
+  "recentOrders": {
+    "title": "Recent Orders",
+    "description": "Latest orders received",
+    "viewAll": "View All",
+    "noOrders": "No recent orders",
+    "columns": {
+      "order": "Order",
+      "customer": "Customer",
+      "items": "Items",
+      "status": "Status",
+      "time": "Time",
+      "total": "Total"
+    }
+  },
+  "actionCards": {
+    "title": "Get ready to start taking orders",
+    "loading": "Loading action items..."
+  },
+  "errors": {
+    "loadFailed": "Error loading dashboard data"
+  },
+  "logoutDialog": {
+    "title": "Log out?",
+    "description": "Are you sure you want to log out? You will need to sign in again to access the dashboard.",
+    "cancel": "Cancel",
+    "confirm": "Log out"
+  },
+  "invoicingNotice": {
+    "text": "Invoicing is not certified (Verifactu, TicketBAI or any other e-invoicing system). You are responsible for meeting your tax obligations.",
+    "docs": "Read about invoicing and your responsibilities",
+    "docsPath": "See docs/self-hosting.md (Invoicing) in the Tasteo repository.",
+    "dismiss": "Dismiss"
+  }
+}

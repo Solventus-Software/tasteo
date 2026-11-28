@@ -1,0 +1,182 @@
+{
+  "pageTitle": "Analytics",
+  "pageDescription": "Restaurant metrics and statistics",
+  "dataAnalysis": {
+    "title": "Data Analysis",
+    "description": "Overview of key metrics"
+  },
+  "timeRanges": {
+    "week": "Week",
+    "month": "Month",
+    "last7Days": "Last 7 days",
+    "lastMonth": "Last month",
+    "customRange": "Custom Range",
+    "weekLabel": "Week"
+  },
+  "dateRangeSelector": {
+    "customRange": "Custom Range",
+    "selectYear": "Year",
+    "selectMonth": "Select Month",
+    "selectDay": "Select Day",
+    "startMonth": "START: Select Month",
+    "startDay": "START: Select Day in {month}",
+    "finishMonth": "FINISH: Select Month",
+    "finishDay": "FINISH: Select Day in {month}",
+    "selectedStart": "Selected: {month} {day}, {year}",
+    "selectedFinish": "Selected: {month} {day}, {year}",
+    "dateRange": "Date Range: {start} → {finish}",
+    "back": "Back",
+    "cancel": "Cancel",
+    "apply": "Apply",
+    "errorEndBeforeStart": "End date must be after start date",
+    "startMonthLabel": "START MONTH",
+    "startDayLabel": "START DAY",
+    "finishMonthLabel": "FINISH MONTH",
+    "finishDayLabel": "FINISH DAY"
+  },
+  "metrics": {
+    "totalRevenue": {
+      "title": "Total Revenue",
+      "description": "Revenue for the selected period",
+      "vsPrevious": "vs previous period"
+    },
+    "totalOrders": {
+      "title": "Orders",
+      "description": "Total number of orders",
+      "vsPrevious": "vs previous period"
+    },
+    "avgTicket": {
+      "title": "Average Ticket",
+      "description": "Average value per order",
+      "calculated": "Calculated automatically"
+    },
+    "newCustomers": {
+      "title": "New Customers",
+      "description": "Customers who ordered for the first time"
+    }
+  },
+  "charts": {
+    "revenue": {
+      "title": "Revenue",
+      "description": "Sales from the last 7 days",
+      "descriptionMonth": "Sales from the last month",
+      "descriptionCustom": "Sales from selected period",
+      "label": "Revenue",
+      "button": "Revenue"
+    },
+    "orders": {
+      "title": "Orders",
+      "description": "Orders from the last 7 days",
+      "descriptionMonth": "Orders from the last month",
+      "descriptionCustom": "Orders from selected period",
+      "label": "Orders",
+      "button": "Orders"
+    },
+    "hourly": {
+      "title": "Orders by Hour",
+      "description": "Distribution over 24 hours",
+      "label": "orders",
+      "tooltipLabel": "orders"
+    },
+    "popularItems": {
+      "title": "Popular Products",
+      "description": "Best sellers this week",
+      "descriptionMonth": "Best sellers this month",
+      "descriptionCustom": "Best sellers in period",
+      "label": "sales",
+      "tooltipLabel": "sales"
+    },
+    "productAnalytics": {
+      "title": "Product Performance",
+      "description": "Detailed analytics for all products this week",
+      "descriptionMonth": "Detailed analytics for all products this month",
+      "descriptionCustom": "Detailed analytics for all products in selected period",
+      "table": {
+        "product": "Product",
+        "category": "Category",
+        "quantitySold": "Qty Sold",
+        "revenue": "Revenue",
+        "avgPrice": "Avg Price",
+        "orders": "Orders",
+        "revenueShare": "Revenue %",
+        "noCategory": "Uncategorized",
+        "units": "units"
+      },
+      "filters": {
+        "allCategories": "All Categories",
+        "noProducts": "No products found in this category"
+      }
+    },
+    "paymentMethods": {
+      "title": "Payment Methods",
+      "description": "Distribution by payment method"
+    },
+    "customerSegments": {
+      "title": "Customer Segments",
+      "description": "Distribution by customer type"
+    },
+    "dayOfWeek": {
+      "title": "Day of Week Performance",
+      "description": "Performance by weekday"
+    }
+  },
+  "reports": {
+    "title": "Available Reports",
+    "description": "Download detailed reports",
+    "daily": {
+      "title": "Daily Report",
+      "description": "Daily sales"
+    },
+    "orders": {
+      "title": "Orders Report",
+      "description": "Order analysis"
+    },
+    "customers": {
+      "title": "Customer Report",
+      "description": "Customer behavior"
+    },
+    "financial": {
+      "title": "Financial Report",
+      "description": "Financial analysis"
+    }
+  },
+  "empty": {
+    "revenue": "No revenue data available",
+    "orders": "No order data available",
+    "hourly": "No hourly data available",
+    "popularItems": "No popular items data available",
+    "productAnalytics": "No product data available",
+    "dayOfWeek": "No day of week data available"
+  },
+  "errors": {
+    "loadFailed": "Failed to load analytics"
+  },
+  "support": {
+    "categories": {
+      "bug": "Bug",
+      "question": "Question",
+      "feature": "Feature"
+    },
+    "statuses": {
+      "open": "Open",
+      "triaged": "Triaged",
+      "planned": "Planned",
+      "in_progress": "In progress",
+      "resolved": "Resolved",
+      "closed": "Closed"
+    },
+    "priorities": {
+      "low": "Low",
+      "normal": "Normal",
+      "high": "High",
+      "urgent": "Urgent"
+    },
+    "events": {
+      "created": "Created",
+      "comment": "Comment",
+      "admin_reply": "Support reply",
+      "status_changed": "Status changed",
+      "priority_changed": "Priority changed"
+    }
+  }
+}

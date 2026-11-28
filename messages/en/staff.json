@@ -1,0 +1,313 @@
+{
+  "pageTitle": "Staff",
+  "pageDescription": "Manage restaurant staff",
+  "table": {
+    "columns": {
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "permissions": "Permissions",
+      "status": "Status",
+      "joinedDate": "Joined Date",
+      "actions": "Actions"
+    },
+    "empty": "No staff members",
+    "loading": "Loading staff..."
+  },
+  "roles": {
+    "restaurant_owner": "Owner",
+    "manager": "Manager",
+    "waiter": "Waiter",
+    "kitchen": "Kitchen",
+    "cashier": "Cashier",
+    "host": "Host"
+  },
+  "permissions": {
+    "orders": "Orders",
+    "menu": "Menu",
+    "tables": "Tables",
+    "analytics": "Analytics",
+    "staff": "Staff",
+    "settings": "Settings",
+    "inventory": "Inventory"
+  },
+  "status": {
+    "active": "Active",
+    "inactive": "Inactive",
+    "pending": "Pending"
+  },
+  "actions": {
+    "addStaff": "Add Staff",
+    "inviteStaff": "Invite Staff",
+    "editPermissions": "Edit Permissions",
+    "editRole": "Edit Role",
+    "deactivate": "Deactivate",
+    "activate": "Activate",
+    "remove": "Remove"
+  },
+  "dialogs": {
+    "add": {
+      "title": "Add Staff",
+      "description": "Add a new staff member",
+      "email": "Email",
+      "emailPlaceholder": "email@example.com",
+      "role": "Role",
+      "selectRole": "Select a role",
+      "permissions": "Permissions",
+      "customizePermissions": "Customize permissions",
+      "submit": "Add",
+      "cancel": "Cancel"
+    },
+    "invite": {
+      "title": "Invite Staff",
+      "description": "Send an email invitation",
+      "email": "Email",
+      "emailPlaceholder": "email@example.com",
+      "role": "Role",
+      "message": "Message (optional)",
+      "messagePlaceholder": "Write a custom message...",
+      "submit": "Send Invitation",
+      "cancel": "Cancel"
+    },
+    "editPermissions": {
+      "title": "Edit Permissions",
+      "description": "Customize member permissions",
+      "selectAll": "Select All",
+      "deselectAll": "Deselect All",
+      "submit": "Save",
+      "cancel": "Cancel"
+    },
+    "editRole": {
+      "title": "Edit Role",
+      "description": "Change member role",
+      "currentRole": "Current Role",
+      "newRole": "New Role",
+      "submit": "Save",
+      "cancel": "Cancel"
+    },
+    "remove": {
+      "title": "Remove Member?",
+      "description": "This action will remove the staff member. Are you sure?",
+      "confirm": "Remove",
+      "cancel": "Cancel"
+    }
+  },
+  "invitations": {
+    "title": "Pending Invitations",
+    "description": "Sent invitations that haven't been accepted yet",
+    "email": "Email",
+    "role": "Role",
+    "sentDate": "Sent",
+    "expiresDate": "Expires",
+    "status": "Status",
+    "actions": "Actions",
+    "resend": "Resend",
+    "cancel": "Cancel",
+    "empty": "No pending invitations"
+  },
+  "success": {
+    "staffAdded": "Staff added successfully",
+    "invitationSent": "Invitation sent successfully",
+    "permissionsUpdated": "Permissions updated successfully",
+    "roleUpdated": "Role updated successfully",
+    "staffRemoved": "Staff removed successfully",
+    "statusUpdated": "Status updated successfully"
+  },
+  "errors": {
+    "loadFailed": "Failed to load staff",
+    "addFailed": "Failed to add staff",
+    "inviteFailed": "Failed to send invitation",
+    "updateFailed": "Failed to update",
+    "removeFailed": "Failed to remove",
+    "cannotModifyOwner": "Cannot modify the restaurant owner",
+    "onlyOwnerCanModify": "Only the restaurant owner can modify users with owner role"
+  },
+  "page": {
+    "description": "Manage restaurant team",
+    "loading": "Loading staff...",
+    "errorLoading": "Error loading staff",
+    "retry": "Retry",
+    "team": "Team",
+    "invitations": "Invitations",
+    "teamCount": "Team ({count})"
+  },
+  "table": {
+    "title": "Team Members",
+    "membersFound": "{count} members found",
+    "active": "active",
+    "member": "Member",
+    "role": "Role",
+    "status": "Status",
+    "lastActivity": "Last Activity",
+    "contact": "Contact",
+    "actions": "Actions",
+    "loading": "Loading...",
+    "empty": "No staff registered",
+    "unknown": "Unknown",
+    "noEmail": "No email",
+    "cannotEditOwnerPermissions": "Cannot edit owner permissions",
+    "cannotEditOrDeleteOwner": "Cannot edit or delete owner",
+    "changeRole": "Change role",
+    "deactivate": "Deactivate",
+    "activate": "Activate",
+    "delete": "Delete"
+  },
+  "filters": {
+    "searchPlaceholder": "Search staff...",
+    "all": "All",
+    "admin": "Admin",
+    "owner": "Owner",
+    "manager": "Manager",
+    "employee": "Employee"
+  },
+  "statistics": {
+    "totalStaff": "Total Staff",
+    "active": "Active",
+    "activeCount": "{active} active, {inactive} inactive",
+    "percentOfTotal": "{percent}% of total",
+    "online": "Online",
+    "last30Minutes": "Last 30 minutes",
+    "roles": "Roles",
+    "differentRoles": "Different roles"
+  },
+  "dialogs": {
+    "add": {
+      "button": "Add Staff",
+      "title": "Add Staff Member",
+      "description": "Add an existing member or send an email invitation.",
+      "sendInvitation": "Send Invitation",
+      "existingUser": "Existing User",
+      "inviteInfo": "An email with an invitation link will be sent. The user will create their account and be added automatically.",
+      "inviteInfoLink": "You will get a link to share. The user will create their account with this email and be added automatically.",
+      "descriptionLink": "Add an existing member or invite a new one with a link.",
+      "existingInfo": "The user must have a registered account with this email.",
+      "emailLabel": "Email",
+      "emailPlaceholder": "user@example.com",
+      "inviteDescription": "Email where the invitation will be sent.",
+      "inviteDescriptionLink": "Email the new user will sign up with.",
+      "existingDescription": "Email of the existing user.",
+      "roleLabel": "Role",
+      "selectRole": "Select a role",
+      "permissionsLabel": "Permissions",
+      "permissions": {
+        "dashboard": "Dashboard",
+        "register": "Register",
+        "orders": "Orders",
+        "menu": "Menu",
+        "tables": "Tables",
+        "analytics": "Analytics",
+        "staff": "Staff",
+        "settings": "Settings",
+        "inventory": "Inventory"
+      },
+      "invalidEmail": "Invalid email",
+      "cancel": "Cancel",
+      "sendInvitationButton": "Send Invitation",
+      "addStaffButton": "Add Staff"
+    },
+    "editRole": {
+      "title": "Change User Role",
+      "description": "Change the role of {name}. Current role: {currentRole}",
+      "newRole": "New Role",
+      "selectRole": "Select a role",
+      "cancel": "Cancel",
+      "saveChanges": "Save Changes",
+      "cannotModifyOwner": "Cannot modify the restaurant owner",
+      "onlyOwnerCanModify": "Only the restaurant owner can modify users with owner role"
+    },
+    "editPermissions": {
+      "title": "Edit Permissions",
+      "description": "Manage permissions for {name}",
+      "accessPermissions": "Access Permissions",
+      "selectPermissions": "Select the permissions this user should have",
+      "cancel": "Cancel",
+      "saveChanges": "Save Changes",
+      "editPermissionsTooltip": "Edit permissions"
+    }
+  },
+  "invitations": {
+    "title": "Pending Invitations",
+    "description": "{count} pending invitation{plural}",
+    "empty": "No invitations",
+    "email": "Email",
+    "role": "Role",
+    "status": "Status",
+    "expires": "Expires",
+    "sentBy": "Sent by",
+    "actions": "Actions",
+    "expired": "Expired",
+    "timeLeft": "{days}d {hours}h remaining",
+    "hoursLeft": "{hours}h remaining",
+    "accepted": "Accepted {time}",
+    "resend": "Resend",
+    "sending": "Sending...",
+    "cancel": "Cancel",
+    "cancelling": "Cancelling...",
+    "revoke": "Revoke",
+    "revoking": "Revoking...",
+    "resendSuccess": "Invitation resent",
+    "resendDescription": "Invitation has been resent to {email}",
+    "cancelSuccess": "Invitation cancelled",
+    "cancelDescription": "Invitation for {email} has been cancelled",
+    "revokeSuccess": "Invitation revoked",
+    "revokeDescription": "Invitation for {email} has been revoked and the user has been removed from staff",
+    "resendError": "Error resending invitation",
+    "copyLink": "Copy link",
+    "linkTitle": "Invitation link",
+    "linkDescription": "Send this link to the new team member. They must sign up with the invited email address.",
+    "linkCopied": "Copied",
+    "linkError": "Could not get the link",
+    "cancelError": "Error cancelling invitation",
+    "revokeError": "Error revoking invitation",
+    "cancelConfirm": "Are you sure you want to cancel the invitation for {email}?",
+    "revokeConfirm": "Are you sure you want to revoke the accepted invitation for {email}? This will remove the user from staff.",
+    "status": {
+      "label": "Status",
+      "pending": "Pending",
+      "accepted": "Accepted",
+      "expired": "Expired",
+      "cancelled": "Cancelled"
+    },
+    "roles": {
+      "admin": "Administrator",
+      "restaurant_owner": "Owner",
+      "manager": "Manager",
+      "employee": "Employee",
+      "waiter": "Waiter",
+      "kitchen": "Kitchen",
+      "cashier": "Cashier",
+      "host": "Host"
+    }
+  },
+  "toasts": {
+    "staffAdded": "Staff added",
+    "staffAddedDescription": "Staff member has been added successfully.",
+    "invitationSent": "Invitation sent",
+    "invitationSentDescription": "An invitation has been sent to {email}",
+    "invitationCreated": "Invitation created",
+    "roleUpdated": "Role updated",
+    "roleUpdatedDescription": "The role of {name} has been updated successfully.",
+    "staffUpdated": "Staff updated",
+    "staffUpdatedDescription": "Staff member has been updated successfully.",
+    "staffRemoved": "Staff removed",
+    "staffRemovedDescription": "Staff member has been removed successfully.",
+    "permissionsUpdated": "Permissions updated",
+    "permissionsUpdatedDescription": "Permissions have been updated successfully.",
+    "error": "Error",
+    "addError": "Error adding staff",
+    "inviteError": "Error sending invitation",
+    "updateError": "Error updating role",
+    "updateStaffError": "Error updating staff",
+    "removeError": "Error removing staff",
+    "updatePermissionsError": "Error updating permissions",
+    "cannotModifyOwnerStatus": "Cannot modify the restaurant owner status",
+    "onlyOwnerCanModifyStatus": "Only the restaurant owner can modify the status of users with owner role",
+    "cannotRemoveOwner": "Cannot remove the restaurant owner",
+    "onlyOwnerCanRemove": "Only the restaurant owner can remove users with owner role",
+    "cannotModifyOwnerPermissions": "Cannot modify the restaurant owner permissions",
+    "onlyOwnerCanModifyPermissions": "Only the restaurant owner can modify the permissions of users with owner role"
+  },
+  "confirm": {
+    "removeStaff": "Are you sure you want to remove {name}?"
+  }
+}

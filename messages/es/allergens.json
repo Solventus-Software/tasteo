@@ -1,0 +1,69 @@
+{
+  "title": "Alérgenos",
+  "viewInfo": "Ver información de alérgenos",
+  "modal": {
+    "title": "Información de Alérgenos",
+    "description": "14 alérgenos principales regulados por la normativa española y europea",
+    "disclaimer": "Información: Alérgenos regulados por la normativa española (Real Decreto 126/2015) y europea. Consulta con nuestro personal si tienes alguna alergia o intolerancia alimentaria.",
+    "regulation": "Real Decreto 126/2015 - Reglamento UE 1169/2011"
+  },
+  "items": {
+    "gluten": {
+      "name": "Cereales con gluten",
+      "description": "Cereales que contienen gluten (trigo, centeno, cebada, avena, espelta, kamut u otras variedades híbridas) y productos derivados."
+    },
+    "crustaceans": {
+      "name": "Crustáceos",
+      "description": "Crustáceos y productos a base de crustáceos."
+    },
+    "eggs": {
+      "name": "Huevos",
+      "description": "Huevos y productos a base de huevo."
+    },
+    "fish": {
+      "name": "Pescado",
+      "description": "Pescado y productos a base de pescado."
+    },
+    "peanuts": {
+      "name": "Cacahuetes",
+      "description": "Cacahuetes y productos a base de cacahuetes."
+    },
+    "soy": {
+      "name": "Soja",
+      "description": "Soja y productos a base de soja."
+    },
+    "milk": {
+      "name": "Leche",
+      "description": "Leche y sus derivados (incluida lactosa)."
+    },
+    "nuts": {
+      "name": "Frutos de cáscara",
+      "description": "Frutos de cáscara: almendras, avellanas, nueces, anacardos, pacanas, nueces de Brasil, pistachos, nueces de macadamia."
+    },
+    "celery": {
+      "name": "Apio",
+      "description": "Apio y productos derivados."
+    },
+    "mustard": {
+      "name": "Mostaza",
+      "description": "Mostaza y productos derivados."
+    },
+    "sesame": {
+      "name": "Sésamo",
+      "description": "Granos de sésamo y productos a base de sésamo."
+    },
+    "sulphites": {
+      "name": "Sulfitos",
+      "description": "Dióxido de azufre y sulfitos en concentraciones superiores a 10 mg/kg o 10 mg/l."
+    },
+    "lupin": {
+      "name": "Altramuces",
+      "description": "Altramuces y productos a base de altramuces."
+    },
+    "molluscs": {
+      "name": "Moluscos",
+      "description": "Moluscos y productos a base de moluscos."
+    }
+  }
+}
+

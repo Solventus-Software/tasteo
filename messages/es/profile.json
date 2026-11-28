@@ -1,0 +1,34 @@
+{
+  "title": "Mi Perfil",
+  "description": "Gestiona tu información personal y preferencias",
+  "tabs": {
+    "account": "Cuenta",
+    "security": "Seguridad",
+    "preferences": "Preferencias"
+  },
+  "theme": "Tema",
+  "themes": {
+    "light": "Claro",
+    "dark": "Oscuro"
+  },
+  "language": "Idioma",
+  "timezone": "Zona Horaria",
+  "timezones": {
+    "madrid": "Madrid (GMT+1/+2)",
+    "london": "Londres (GMT+0/+1)",
+    "newYork": "Nueva York (GMT-5/-4)",
+    "losAngeles": "Los Ángeles (GMT-8/-7)",
+    "tokyo": "Tokio (GMT+9)",
+    "sydney": "Sídney (GMT+10/+11)"
+  },
+  "currency": "Moneda",
+  "currencies": {
+    "eur": "Euro (€)",
+    "usd": "Dólar ($)",
+    "gbp": "Libra (£)",
+    "jpy": "Yen (¥)"
+  },
+  "pushNotifications": "Notificaciones Push",
+  "emailNotifications": "Notificaciones Email",
+  "updating": "Actualizando..."
+}

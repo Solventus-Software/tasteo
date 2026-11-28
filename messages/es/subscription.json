@@ -1,0 +1,18 @@
+{
+  "title": "Suscripción Requerida",
+  "message": "Tu periodo de prueba ha terminado o no tienes una suscripción activa. Suscríbete para continuar usando Tasteo y gestionar tu restaurante.",
+  "choosePlan": "Elegir un Plan",
+  "signOut": "Cerrar Sesión",
+  "navigating": "Redirigiendo...",
+  "switchRestaurant": "Cambiar Restaurante",
+  "currentRestaurant": "Restaurante actual",
+  "selectRestaurant": "Selecciona un restaurante",
+  "noOtherRestaurants": "No hay otros restaurantes disponibles",
+  "subscribe": {
+    "title": "Elige Tu Plan",
+    "description": "Empieza tu prueba gratuita y desbloquea todas las funciones para gestionar tu restaurante de forma eficiente.",
+    "trialInfo": "Tu prueba gratuita de 5 días comienza al seleccionar un plan. Sin cargos hasta que termine la prueba."
+  },
+  "welcomeTitle": "Empieza tu prueba gratuita",
+  "welcomeMessage": "Elige un plan para empezar. No se cobra nada hasta que termine la prueba."
+}

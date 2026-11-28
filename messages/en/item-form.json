@@ -1,0 +1,210 @@
+{
+  "tabs": {
+    "details": "Details",
+    "options": "Options",
+    "categoryOptions": "Category Options",
+    "recipe": "Recipe"
+  },
+  "header": {
+    "editTitle": "Edit Product",
+    "createTitle": "Create New Product",
+    "editDescription": "Modify the details of the selected product",
+    "createDescription": "Add a new product to your restaurant menu",
+    "cancel": "Cancel",
+    "saving": "Saving...",
+    "saveChanges": "Save Changes",
+    "createProduct": "Create Product"
+  },
+  "fields": {
+    "image": {
+      "label": "Product image",
+      "placeholder": "Upload image"
+    },
+    "price": {
+      "label": "Price (€)",
+      "placeholder": "0.00"
+    },
+    "category": {
+      "label": "Category",
+      "placeholder": "Select category"
+    },
+    "preparationTime": {
+      "label": "Preparation time (min) (optional)",
+      "placeholder": "0",
+      "helpText": "Leave at 0 if you don't want to show preparation time to customers"
+    },
+    "available": {
+      "label": "Available",
+      "description": "Visible in menu"
+    },
+    "popular": {
+      "label": "Popular",
+      "description": "Featured product"
+    },
+    "dietaryRestrictions": {
+      "label": "Dietary preferences",
+      "description": "Select the dietary preferences this product meets"
+    },
+    "allergens": {
+      "label": "Allergens",
+      "description": "Select the allergens this product contains"
+    },
+    "menuOnly": {
+      "label": "Only in structured menus",
+      "description": "This product will only be available in structured menus, not in the individual menu"
+    }
+  },
+  "validation": {
+    "nameRequired": "Name is required",
+    "priceMin": "Price must be greater than or equal to 0",
+    "categoryRequired": "You must select a category",
+    "invalidImageUrl": "Invalid image URL",
+    "preparationTimeMin": "Preparation time must be greater than or equal to 0"
+  },
+  "toast": {
+    "uploadingImages": "Uploading images...",
+    "uploadError": "Error uploading {count} image(s)",
+    "createSuccess": "Product created successfully",
+    "updateSuccess": "Product updated successfully",
+    "createError": "Error creating product",
+    "updateError": "Error updating product",
+    "translationWarningCreate": "Product created but there was an error saving translations",
+    "translationWarningUpdate": "Product updated but there was an error saving translations"
+  },
+  "itemOptions": {
+    "title": "Product Options",
+    "addGroup": "Add Group",
+    "reorder": "Reorder",
+    "confirmOrder": "Confirm Order",
+    "loading": "Loading...",
+    "empty": {
+      "title": "No option groups configured",
+      "addFirst": "Add first group"
+    },
+    "badges": {
+      "optional": "Optional",
+      "required": "Required",
+      "multiple": "Multiple ({min}-{max})",
+      "inactive": "Inactive",
+      "default": "Default",
+      "notAvailable": "Not available",
+      "maxQty": "Max: {qty}",
+      "margin": "margin"
+    },
+    "group": {
+      "untitled": "Untitled",
+      "nameLabel": "Group Name",
+      "namePlaceholder": "E.g.: Size, Extras, Drinks",
+      "nameHelp": "Name that will appear in the menu",
+      "descriptionLabel": "Group Description",
+      "descriptionPlaceholder": "Describe the purpose of this option group",
+      "descriptionHelp": "Optional description that will appear in the menu",
+      "basicInfo": "Basic Information",
+      "selectionRules": "Selection Rules",
+      "minSelections": "Minimum Selections",
+      "minSelectionsHelp": "0 = optional, 1+ = required",
+      "maxSelections": "Maximum Selections",
+      "maxSelectionsHelp": "1 = single, 2+ = multiple",
+      "status": "Status",
+      "activeLabel": "Active Group",
+      "activeHelp": "Inactive groups don't appear in the menu",
+      "options": "Options",
+      "save": "Save",
+      "cancel": "Cancel",
+      "translations": "Translations"
+    },
+    "option": {
+      "addOption": "Add Option",
+      "untitled": "Untitled",
+      "basicInfo": "Basic Information",
+      "nameLabel": "Option Name",
+      "namePlaceholder": "E.g.: Extra cheese, No onion",
+      "nameHelp": "Name the customer will see",
+      "priceLabel": "Price Adjustment",
+      "priceHelp": "Additional price (positive) or discount (negative)",
+      "descriptionLabel": "Description",
+      "descriptionPlaceholder": "Optional option description",
+      "descriptionHelp": "Additional information for the customer",
+      "configuration": "Configuration",
+      "maxQtyLabel": "Maximum Quantity",
+      "maxQtyHelp": "Maximum the customer can select",
+      "defaultLabel": "Default",
+      "availableLabel": "Available",
+      "save": "Save",
+      "cancel": "Cancel",
+      "translations": "Translations",
+      "recipe": "Recipe"
+    },
+    "translationDialog": {
+      "groupTitle": "Group Translations",
+      "optionTitle": "Option Translations",
+      "cancel": "Cancel",
+      "save": "Save Translations"
+    },
+    "recipeDialog": {
+      "title": "Option Recipe"
+    },
+    "toast": {
+      "groupNameRequired": "Group name is required",
+      "optionNameRequired": "Option name is required",
+      "groupSaveError": "Error saving group",
+      "optionSaveError": "Error saving option",
+      "groupDeleteError": "Error deleting group",
+      "optionDeleteError": "Error deleting option",
+      "reorderGroupsError": "Error reordering groups",
+      "reorderOptionsError": "Error reordering options",
+      "translationsSaved": "Translations saved successfully",
+      "translationsError": "Error saving translations"
+    },
+    "linkedOptions": {
+      "title": "Linked Category Options",
+      "description": "These options are inherited from the category. You can customize values for this item.",
+      "categoryBadge": "Category",
+      "customizedBadge": "Customized",
+      "customize": "Customize",
+      "customizeDescription": "Override the default values for \"{name}\" on this item only.",
+      "originalPrice": "Original",
+      "originalMaxQty": "Original",
+      "unlink": "Unlink from item",
+      "loading": "Loading option data..."
+    }
+  },
+  "categoryOptions": {
+    "title": "Category Options",
+    "description": "Link shared options from the \"{categoryName}\" category to this item.",
+    "selectAll": "Select All",
+    "deselectAll": "Deselect All",
+    "customizeTooltip": "Customize values for this item",
+    "noOptionsAvailable": {
+      "title": "No Shared Options",
+      "description": "The \"{categoryName}\" category doesn't have any shared option groups. You can create shared options from the category edit page."
+    },
+    "badges": {
+      "optional": "Optional",
+      "required": "Required",
+      "multiple": "Multiple ({min}-{max})",
+      "inactive": "Inactive",
+      "default": "Default",
+      "maxQty": "Max: {qty}",
+      "customized": "Customized",
+      "margin": "margin"
+    },
+    "overrideDialog": {
+      "title": "Customize Option",
+      "description": "Set custom values for the \"{optionName}\" option on this item.",
+      "priceOverride": "Custom Price (€)",
+      "defaultOverride": "Selected by Default",
+      "maxQtyOverride": "Maximum Quantity",
+      "original": "Original",
+      "useOriginal": "Use original",
+      "leaveEmptyForOriginal": "Leave empty to use the option's original value",
+      "yes": "Yes",
+      "no": "No",
+      "cancel": "Cancel",
+      "save": "Save",
+      "saving": "Saving..."
+    }
+  }
+}
+
+

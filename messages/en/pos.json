@@ -1,0 +1,53 @@
+{
+  "pageTitle": "POS System",
+  "pageDescription": "Real-time order management",
+  "noRestaurant": {
+    "title": "No restaurant selected",
+    "description": "Select a restaurant to access the POS"
+  },
+  "tables": {
+    "title": "Restaurant Tables",
+    "description": "Select a table to manage orders",
+    "backToTables": "Back to Tables"
+  },
+  "tableView": {
+    "title": "Table",
+    "status": {
+      "available": "Available",
+      "occupied": "Occupied",
+      "reserved": "Reserved",
+      "maintenance": "Maintenance"
+    },
+    "guests": "Guests",
+    "orders": "Orders",
+    "activeOrders": "Active Orders",
+    "noOrders": "No active orders"
+  },
+  "menu": {
+    "title": "Menu",
+    "categories": "Categories",
+    "items": "Items",
+    "search": "Search...",
+    "noResults": "No items found"
+  },
+  "cart": {
+    "title": "Cart",
+    "empty": "Cart is empty",
+    "subtotal": "Subtotal",
+    "tax": "Tax",
+    "total": "Total",
+    "addToOrder": "Add to Order",
+    "clear": "Clear"
+  },
+  "actions": {
+    "back": "Back",
+    "createOrder": "Create Order",
+    "viewDetails": "View Details"
+  },
+  "success": {
+    "orderCreated": "Order created successfully"
+  },
+  "errors": {
+    "createOrderFailed": "Failed to create order"
+  }
+}

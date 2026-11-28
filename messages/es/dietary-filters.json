@@ -1,0 +1,38 @@
+{
+  "title": "Filtros",
+  "clear": "Limpiar",
+  "items": {
+    "vegetarian": {
+      "name": "Vegetariano",
+      "description": "Sin carne ni pescado"
+    },
+    "vegan": {
+      "name": "Vegano",
+      "description": "Sin productos de origen animal"
+    },
+    "glutenFree": {
+      "name": "Sin Gluten",
+      "description": "Sin cereales con gluten"
+    },
+    "highProtein": {
+      "name": "Alto en Proteína",
+      "description": "Rico en proteínas"
+    },
+    "lowCarb": {
+      "name": "Bajo en Carbohidratos",
+      "description": "Reducido en carbohidratos"
+    },
+    "keto": {
+      "name": "Cetogénico",
+      "description": "Compatible con dieta keto"
+    },
+    "paleo": {
+      "name": "Paleo",
+      "description": "Compatible con dieta paleolítica"
+    },
+    "dairyFree": {
+      "name": "Sin Lácteos",
+      "description": "Sin leche ni derivados lácteos"
+    }
+  }
+}

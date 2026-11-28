@@ -1,0 +1,34 @@
+{
+  "title": "My Profile",
+  "description": "Manage your personal information and preferences",
+  "tabs": {
+    "account": "Account",
+    "security": "Security",
+    "preferences": "Preferences"
+  },
+  "theme": "Theme",
+  "themes": {
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "language": "Language",
+  "timezone": "Time Zone",
+  "timezones": {
+    "madrid": "Madrid (GMT+1/+2)",
+    "london": "London (GMT+0/+1)",
+    "newYork": "New York (GMT-5/-4)",
+    "losAngeles": "Los Angeles (GMT-8/-7)",
+    "tokyo": "Tokyo (GMT+9)",
+    "sydney": "Sydney (GMT+10/+11)"
+  },
+  "currency": "Currency",
+  "currencies": {
+    "eur": "Euro (€)",
+    "usd": "Dollar ($)",
+    "gbp": "Pound (£)",
+    "jpy": "Yen (¥)"
+  },
+  "pushNotifications": "Push Notifications",
+  "emailNotifications": "Email Notifications",
+  "updating": "Updating..."
+}

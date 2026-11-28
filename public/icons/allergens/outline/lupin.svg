@@ -1,0 +1,19 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="20 20 82 82" xml:space="preserve">
+  
+  <path fill="none" stroke="#222222" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" 
+        d="M61.5,56.3c0,0,8.1-24.5-19.3-23.6c0,0-26.9,0.9-18.9,23.9c0,0,1.9,9.9,18.9,8.8C45.7,65.1,58.2,66.1,61.5,56.3z"/>
+  
+  <path fill="none" stroke="#222222" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" 
+        d="M92.7,70.5c0,0,19-11.4,0.6-26.2c0,0-18-14.6-25.5,4.7c0,0-4.3,7.5,7.3,16.3C75.1,65.4,85,75.1,92.7,70.5z"/>
+  
+  <path fill="none" stroke="#222222" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" 
+        d="M75.3,88.9c0,0,7.4-20.9-17.8-20.7c0,0-23.1,0.3-16.7,19.9c0,0,1.5,8.5,16.1,7.9C58.4,96.1,72.3,97.3,75.3,88.9z"/>
+
+  <path fill="none" stroke="#222222" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" 
+        d="M27,44.9c0,0,9.1-11.4,21.8-6.8"/>
+  <path fill="none" stroke="#222222" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" 
+        d="M76.6,43.8c0,0,12.3-2.3,18,7.8"/>
+  <path fill="none" stroke="#222222" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" 
+        d="M45.8,78.5c0,0,8-9.7,18.8-5.5"/>
+
+</svg>

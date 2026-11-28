@@ -1,0 +1,280 @@
+{
+  "pageTitle": "Distribución",
+  "pageDescription": "Gestiona mesas y zonas de preparación",
+  "tabs": {
+    "tables": "Mesas",
+    "preparationZones": "Zonas de Preparación"
+  },
+  "stats": {
+    "total": "Total de Mesas",
+    "available": "Disponibles",
+    "occupied": "Ocupadas",
+    "reserved": "Reservadas",
+    "maintenance": "Mantenimiento",
+    "occupancyRate": "Tasa de Ocupación"
+  },
+  "floorPlan": {
+    "title": "Plano del Restaurante",
+    "description": "Vista interactiva de las mesas",
+    "viewModes": {
+      "floor": "Plano",
+      "list": "Lista"
+    },
+    "moveMode": "Modo Mover",
+    "exitMoveMode": "Salir del Modo Mover",
+    "noZonesTitle": "Crea tu primera zona",
+    "noZonesDescription": "Organiza tus mesas creando zonas o secciones. Crea una zona para comenzar.",
+    "moveTables": "Mover mesas",
+    "exitMove": "Salir de mover",
+    "defaultSection": "Predeterminada",
+    "linkedTables": "{count, plural, one {+# mesa unida} other {+# mesas unidas}}"
+  },
+  "table": {
+    "number": "Mesa",
+    "capacity": "Capacidad",
+    "status": "Estado",
+    "section": "Sección",
+    "notes": "Notas",
+    "qrCode": "Código QR",
+    "position": "Posición",
+    "orders": "Pedidos"
+  },
+  "status": {
+    "available": "Disponible",
+    "occupied": "Ocupada",
+    "reserved": "Reservada",
+    "maintenance": "Mantenimiento"
+  },
+  "actions": {
+    "addTable": "Añadir Mesa",
+    "editTable": "Editar Mesa",
+    "deleteTable": "Eliminar Mesa",
+    "manageSections": "Secciones",
+    "batchQR": "Códigos QR",
+    "downloadQR": "Descargar QR",
+    "regenerateQR": "Regenerar QR",
+    "updateStatus": "Actualizar Estado"
+  },
+  "dialogs": {
+    "create": {
+      "title": "Crear Nueva Mesa",
+      "description": "Añade una nueva mesa al restaurante",
+      "tableNumber": "Número de Mesa",
+      "tableNumberPlaceholder": "Ej: 1, A1, etc.",
+      "tableNumberRequired": "El número de mesa es requerido",
+      "capacity": "Capacidad",
+      "capacityPlaceholder": "Seleccionar capacidad",
+      "capacityRequired": "La capacidad debe ser al menos 1",
+      "section": "Sección",
+      "sectionPlaceholder": "Seleccionar sección (opcional)",
+      "noSection": "Sin sección",
+      "shape": "Forma",
+      "notes": "Notas (opcional)",
+      "notesPlaceholder": "Notas adicionales sobre la mesa...",
+      "submit": "Crear Mesa",
+      "cancel": "Cancelar"
+    },
+    "edit": {
+      "title": "Editar Mesa",
+      "description": "Actualiza la información de la mesa",
+      "tableNumberRequired": "El número de mesa es requerido",
+      "capacityRequired": "La capacidad debe ser al menos 1",
+      "status": "Estado",
+      "statusPlaceholder": "Seleccionar estado",
+      "submit": "Guardar Cambios",
+      "delete": "Eliminar Mesa",
+      "activeOrders": "Pedidos Activos",
+      "noActiveOrders": "No hay pedidos activos"
+    },
+    "delete": {
+      "title": "¿Eliminar Mesa?",
+      "description": "Esta acción no se puede deshacer. La mesa será eliminada permanentemente.",
+      "warning": "Esta mesa tiene pedidos activos",
+      "confirm": "Eliminar",
+      "cancel": "Cancelar",
+      "message": "¿Estás seguro de que quieres eliminar la mesa {number}? Esta acción no se puede deshacer."
+    },
+    "sections": {
+      "title": "Gestionar Secciones",
+      "description": "Organiza las mesas en secciones",
+      "addSection": "Añadir Sección",
+      "sectionName": "Nombre de la Sección",
+      "sectionNamePlaceholder": "Ej: Inside, Outside, Bar...",
+      "nameRequired": "El nombre de la sección es requerido",
+      "noSections": "No hay secciones creadas",
+      "deleteConfirm": "¿Eliminar esta sección?",
+      "created": "Sección creada",
+      "createdDescription": "La sección se ha creado correctamente",
+      "updated": "Sección actualizada",
+      "updatedDescription": "La sección se ha actualizado correctamente",
+      "deleted": "Sección eliminada",
+      "deletedDescription": "La sección se ha eliminado correctamente",
+      "createError": "No se pudo crear la sección",
+      "updateError": "No se pudo actualizar la sección",
+      "deleteError": "No se pudo eliminar la sección"
+    },
+    "batchQR": {
+      "title": "Descargar Códigos QR",
+      "description": "Descarga códigos QR para múltiples mesas",
+      "selectAll": "Seleccionar Todas",
+      "selectSection": "Seleccionar Sección",
+      "selectedCount": "mesas seleccionadas",
+      "download": "Descargar QR Codes",
+      "downloadPDF": "Descargar PDF",
+      "filterBySection": "Filtrar por Sección",
+      "allTables": "Todas las Mesas",
+      "selectTables": "Seleccionar mesas ({selected} de {total})",
+      "deselectAll": "Deseleccionar Todas",
+      "table": "Mesa {number}",
+      "tableNumber": "Mesa #{number}",
+      "selectAtLeastOne": "Selecciona al menos una mesa",
+      "downloaded": "{count, plural, one {Se ha descargado # código QR en un ZIP} other {Se han descargado # códigos QR en un ZIP}}",
+      "downloadFailed": "No se pudieron descargar los códigos QR",
+      "preparingPrint": "{count, plural, one {Preparando # código QR para imprimir} other {Preparando # códigos QR para imprimir}}",
+      "printFailed": "No se pudo abrir la vista de impresión",
+      "print": "Imprimir",
+      "printing": "Abriendo...",
+      "downloadZip": "Descargar ZIP",
+      "downloading": "Descargando...",
+      "layouts": {
+        "single": "Individual (1 por página)",
+        "grid_2x2": "Cuadrícula 2x2 (4 por página)",
+        "grid_3x3": "Cuadrícula 3x3 (9 por página)",
+        "grid_4x4": "Cuadrícula 4x4 (16 por página)"
+      }
+    }
+  },
+  "success": {
+    "tableCreated": "Mesa creada",
+    "tableCreatedDescription": "La mesa se ha creado correctamente.",
+    "tableUpdated": "Mesa actualizada",
+    "tableUpdatedDescription": "La mesa se ha actualizado correctamente.",
+    "tableDeleted": "Mesa eliminada",
+    "tableDeletedDescription": "La mesa se ha eliminado correctamente.",
+    "statusUpdated": "Estado actualizado",
+    "statusUpdatedDescription": "El estado de la mesa se ha actualizado correctamente.",
+    "positionUpdated": "Posición actualizada",
+    "positionUpdatedDescription": "La posición de la mesa se ha actualizado correctamente.",
+    "positionsSaved": "Posiciones guardadas",
+    "positionsSavedSingle": "mesa actualizada correctamente.",
+    "positionsSavedMultiple": "mesas actualizadas correctamente.",
+    "qrRegenerated": "Código QR regenerado",
+    "qrRegeneratedDescription": "Se ha generado un nuevo código QR para la mesa."
+  },
+  "errors": {
+    "noRestaurant": "No se ha seleccionado un restaurante.",
+    "loadFailed": "Error al cargar las mesas",
+    "createFailed": "Error al crear la mesa",
+    "updateFailed": "Error al actualizar la mesa",
+    "deleteFailed": "Error al eliminar la mesa",
+    "saveFailed": "Error al guardar",
+    "unknownError": "Error desconocido"
+  },
+  "shapes": {
+    "rectangle": "Rectángulo",
+    "diamond": "Diamante",
+    "circle": "Círculo"
+  },
+  "buttons": {
+    "save": "Guardar",
+    "moveTables": "Mover Mesas",
+    "newZone": "Nueva Zona"
+  },
+  "details": {
+    "noTableSelected": "No hay mesa seleccionada",
+    "selectTablePrompt": "Selecciona una mesa del plano para ver los detalles.",
+    "tableDetails": "Detalles de Mesa",
+    "actions": "Acciones",
+    "markAvailable": "Marcar Disponible",
+    "markOccupied": "Marcar Ocupada",
+    "markReserved": "Marcar Reservada",
+    "markMaintenance": "Marcar Mantenimiento",
+    "tableInfo": "Información de Mesa",
+    "number": "Número",
+    "capacity": "Capacidad",
+    "status": "Estado",
+    "notes": "Notas",
+    "currentOrder": "Pedido Actual",
+    "order": "Pedido",
+    "customer": "Cliente",
+    "noName": "Sin nombre",
+    "items": "Artículos",
+    "time": "Tiempo",
+    "total": "Total",
+    "assignOrder": "Asignar Pedido",
+    "releaseTable": "Liberar Mesa",
+    "viewOrder": "Ver Pedido",
+    "confirmReservation": "Confirmar Reserva"
+  },
+  "preparationZones": {
+    "title": "Zonas de Preparación",
+    "description": "Define las zonas donde se preparan los pedidos (ej: Cocina, Bar). Asigna categorías a cada zona para organizar el flujo de trabajo.",
+    "addZone": "Añadir Zona",
+    "zoneName": "Nombre de la Zona",
+    "zoneNamePlaceholder": "Ej: Cocina Fría, Barra, etc.",
+    "nameRequired": "El nombre de la zona es requerido",
+    "existingZones": "Zonas Existentes",
+    "noZones": "No hay zonas de preparación creadas",
+    "createDefaults": "Crear zonas por defecto (Bar y Cocina)",
+    "defaultsCreated": "Zonas creadas",
+    "defaultsCreatedDescription": "Se han creado las zonas por defecto",
+    "deleteConfirm": "¿Estás seguro de eliminar esta zona?",
+    "cannotDeleteInUse": "No se puede eliminar una zona que está siendo usada por categorías",
+    "category": "categoría",
+    "categories": "categorías",
+    "default": "Por defecto",
+    "assignCategories": "Asignar Categorías",
+    "noCategoriesToAssign": "No hay categorías disponibles",
+    "assignedToOtherZone": "Actualmente en: {zoneName}",
+    "colors": {
+      "red": "Rojo",
+      "orange": "Naranja",
+      "yellow": "Amarillo",
+      "green": "Verde",
+      "teal": "Turquesa",
+      "blue": "Azul",
+      "purple": "Morado",
+      "pink": "Rosa",
+      "gray": "Gris"
+    }
+  },
+  "qr": {
+    "copyLink": "Copiar enlace",
+    "linkCopied": "Enlace copiado",
+    "linkCopiedDescription": "El enlace del código QR se copió al portapapeles",
+    "copyError": "Error al copiar",
+    "copyErrorDescription": "No se pudo copiar el enlace",
+    "download": "Descargar PNG",
+    "downloading": "Descargando...",
+    "downloadError": "Error al descargar",
+    "downloadErrorDescription": "No se pudo descargar el código QR",
+    "downloaded": "Código QR descargado",
+    "downloadInfo": "El código QR se descargará con el formato y tamaño seleccionados",
+    "instructions": "Escanea para ver el menú y realizar tu pedido",
+    "labelFormat": "Formato de etiqueta",
+    "qrSize": "Tamaño del QR",
+    "sizeXS": "Extra pequeño (128px)",
+    "sizeSM": "Pequeño (200px)",
+    "sizeMD": "Mediano (300px)",
+    "sizeLG": "Grande (400px)",
+    "sizeXL": "Extra grande (512px)",
+    "includeInstructions": "Incluir instrucciones",
+    "noQRAssigned": "Esta mesa no tiene un código QR asignado",
+    "fileDownloaded": "{file} descargado correctamente",
+    "formats": {
+      "compact": {
+        "name": "Compacto",
+        "description": "Solo el código QR"
+      },
+      "standard": {
+        "name": "Estándar",
+        "description": "Código QR con datos de la mesa"
+      },
+      "detailed": {
+        "name": "Detallado",
+        "description": "Código QR con todos los datos"
+      }
+    }
+  },
+  "people": "{count, plural, one {# persona} other {# personas}}"
+}

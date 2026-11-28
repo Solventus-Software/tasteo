@@ -1,0 +1,209 @@
+{
+  "tabs": {
+    "details": "Detalles",
+    "options": "Opciones",
+    "categoryOptions": "Opciones de Categoría",
+    "recipe": "Escandallo"
+  },
+  "header": {
+    "editTitle": "Editar Producto",
+    "createTitle": "Crear Nuevo Producto",
+    "editDescription": "Modifica los detalles del producto seleccionado",
+    "createDescription": "Añade un nuevo producto al menú de tu restaurante",
+    "cancel": "Cancelar",
+    "saving": "Guardando...",
+    "saveChanges": "Guardar Cambios",
+    "createProduct": "Crear Producto"
+  },
+  "fields": {
+    "image": {
+      "label": "Imagen del producto",
+      "placeholder": "Subir imagen"
+    },
+    "price": {
+      "label": "Precio (€)",
+      "placeholder": "0.00"
+    },
+    "category": {
+      "label": "Categoría",
+      "placeholder": "Seleccionar categoría"
+    },
+    "preparationTime": {
+      "label": "Tiempo de preparación (min) (opcional)",
+      "placeholder": "0",
+      "helpText": "Deja en 0 si no quieres mostrar el tiempo de preparación a los clientes"
+    },
+    "available": {
+      "label": "Disponible",
+      "description": "Visible en el menú"
+    },
+    "popular": {
+      "label": "Popular",
+      "description": "Producto destacado"
+    },
+    "dietaryRestrictions": {
+      "label": "Preferencias dietéticas",
+      "description": "Selecciona las preferencias dietéticas que cumple este producto"
+    },
+    "allergens": {
+      "label": "Alérgenos",
+      "description": "Selecciona los alérgenos que contiene este producto"
+    },
+    "menuOnly": {
+      "label": "Solo en menús estructurados",
+      "description": "Este producto solo estará disponible en menús estructurados, no en el menú individual"
+    }
+  },
+  "validation": {
+    "nameRequired": "El nombre es requerido",
+    "priceMin": "El precio debe ser mayor o igual a 0",
+    "categoryRequired": "Debe seleccionar una categoría",
+    "invalidImageUrl": "URL de imagen inválida",
+    "preparationTimeMin": "El tiempo de preparación debe ser mayor o igual a 0"
+  },
+  "toast": {
+    "uploadingImages": "Subiendo imágenes...",
+    "uploadError": "Error al subir {count} imagen(es)",
+    "createSuccess": "Producto creado exitosamente",
+    "updateSuccess": "Producto actualizado exitosamente",
+    "createError": "Error al crear el producto",
+    "updateError": "Error al actualizar el producto",
+    "translationWarningCreate": "Producto creado pero hubo un error al guardar las traducciones",
+    "translationWarningUpdate": "Producto actualizado pero hubo un error al guardar las traducciones"
+  },
+  "itemOptions": {
+    "title": "Opciones del Producto",
+    "addGroup": "Añadir Grupo",
+    "reorder": "Reordenar",
+    "confirmOrder": "Confirmar Orden",
+    "loading": "Cargando...",
+    "empty": {
+      "title": "No hay grupos de opciones configurados",
+      "addFirst": "Añadir primer grupo"
+    },
+    "badges": {
+      "optional": "Opcional",
+      "required": "Requerido",
+      "multiple": "Múltiple ({min}-{max})",
+      "inactive": "Inactivo",
+      "default": "Por defecto",
+      "notAvailable": "No disponible",
+      "maxQty": "Máx: {qty}",
+      "margin": "margen"
+    },
+    "group": {
+      "untitled": "Sin nombre",
+      "nameLabel": "Nombre del Grupo",
+      "namePlaceholder": "Ej: Tamaño, Extras, Bebidas",
+      "nameHelp": "Nombre que aparecerá en el menú",
+      "descriptionLabel": "Descripción del Grupo",
+      "descriptionPlaceholder": "Describe el propósito de este grupo de opciones",
+      "descriptionHelp": "Descripción opcional que aparecerá en el menú",
+      "basicInfo": "Información Básica",
+      "selectionRules": "Reglas de Selección",
+      "minSelections": "Mínimo de Selecciones",
+      "minSelectionsHelp": "0 = opcional, 1+ = requerido",
+      "maxSelections": "Máximo de Selecciones",
+      "maxSelectionsHelp": "1 = única, 2+ = múltiple",
+      "status": "Estado",
+      "activeLabel": "Grupo Activo",
+      "activeHelp": "Los grupos inactivos no aparecen en el menú",
+      "options": "Opciones",
+      "save": "Guardar",
+      "cancel": "Cancelar",
+      "translations": "Traducciones"
+    },
+    "option": {
+      "addOption": "Añadir Opción",
+      "untitled": "Sin nombre",
+      "basicInfo": "Información Básica",
+      "nameLabel": "Nombre de la Opción",
+      "namePlaceholder": "Ej: Extra queso, Sin cebolla",
+      "nameHelp": "Nombre que verá el cliente",
+      "priceLabel": "Ajuste de Precio",
+      "priceHelp": "Precio adicional (positivo) o descuento (negativo)",
+      "descriptionLabel": "Descripción",
+      "descriptionPlaceholder": "Descripción opcional de la opción",
+      "descriptionHelp": "Información adicional para el cliente",
+      "configuration": "Configuración",
+      "maxQtyLabel": "Cantidad Máxima",
+      "maxQtyHelp": "Máximo que puede seleccionar el cliente",
+      "defaultLabel": "Por defecto",
+      "availableLabel": "Disponible",
+      "save": "Guardar",
+      "cancel": "Cancelar",
+      "translations": "Traducciones",
+      "recipe": "Escandallo"
+    },
+    "translationDialog": {
+      "groupTitle": "Traducciones del Grupo",
+      "optionTitle": "Traducciones de la Opción",
+      "cancel": "Cancelar",
+      "save": "Guardar Traducciones"
+    },
+    "recipeDialog": {
+      "title": "Escandallo de Opción"
+    },
+    "toast": {
+      "groupNameRequired": "El nombre del grupo es requerido",
+      "optionNameRequired": "El nombre de la opción es requerido",
+      "groupSaveError": "Error al guardar el grupo",
+      "optionSaveError": "Error al guardar la opción",
+      "groupDeleteError": "Error al eliminar el grupo",
+      "optionDeleteError": "Error al eliminar la opción",
+      "reorderGroupsError": "Error al reordenar grupos",
+      "reorderOptionsError": "Error al reordenar opciones",
+      "translationsSaved": "Traducciones guardadas correctamente",
+      "translationsError": "Error al guardar las traducciones"
+    },
+    "linkedOptions": {
+      "title": "Opciones de Categoría Vinculadas",
+      "description": "Estas opciones se heredan de la categoría. Puedes personalizar los valores para este artículo.",
+      "categoryBadge": "Categoría",
+      "customizedBadge": "Personalizado",
+      "customize": "Personalizar",
+      "customizeDescription": "Sobrescribe los valores predeterminados de \"{name}\" solo en este artículo.",
+      "originalPrice": "Original",
+      "originalMaxQty": "Original",
+      "unlink": "Desvincular del artículo",
+      "loading": "Cargando datos de opción..."
+    }
+  },
+  "categoryOptions": {
+    "title": "Opciones de Categoría",
+    "description": "Vincula opciones compartidas de la categoría \"{categoryName}\" a este artículo.",
+    "selectAll": "Seleccionar Todo",
+    "deselectAll": "Deseleccionar Todo",
+    "customizeTooltip": "Personalizar valores para este artículo",
+    "noOptionsAvailable": {
+      "title": "Sin opciones compartidas",
+      "description": "La categoría \"{categoryName}\" no tiene grupos de opciones compartidas. Puedes crear opciones compartidas desde la página de edición de la categoría."
+    },
+    "badges": {
+      "optional": "Opcional",
+      "required": "Requerido",
+      "multiple": "Múltiple ({min}-{max})",
+      "inactive": "Inactivo",
+      "default": "Por defecto",
+      "maxQty": "Máx: {qty}",
+      "customized": "Personalizado",
+      "margin": "margen"
+    },
+    "overrideDialog": {
+      "title": "Personalizar Opción",
+      "description": "Configura valores personalizados para la opción \"{optionName}\" en este artículo.",
+      "priceOverride": "Precio Personalizado (€)",
+      "defaultOverride": "Seleccionado por Defecto",
+      "maxQtyOverride": "Cantidad Máxima",
+      "original": "Original",
+      "useOriginal": "Usar original",
+      "leaveEmptyForOriginal": "Deja vacío para usar el valor original de la opción",
+      "yes": "Sí",
+      "no": "No",
+      "cancel": "Cancelar",
+      "save": "Guardar",
+      "saving": "Guardando..."
+    }
+  }
+}
+

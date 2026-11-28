@@ -1,0 +1,46 @@
+{
+  "title": "Notifications",
+  "titleWithCount": "Notifications ({count})",
+  "description": "Manage all your restaurant's notifications",
+  "refresh": "Refresh",
+  "markAll": "Mark all",
+  "markAllAsRead": "Mark all as read",
+  "mark": "Mark read",
+  "viewAll": "View all notifications",
+  "loading": "Loading notifications...",
+  "listDescription": "List of all notifications",
+  "empty": "No notifications",
+  "emptyFiltered": "No notifications match the filters",
+  "emptyDescription": "You have no notifications yet",
+  "stats": {
+    "total": "Total",
+    "unread": "Unread",
+    "orders": "Orders",
+    "urgent": "Urgent"
+  },
+  "filters": {
+    "title": "Filters",
+    "search": "Search notifications...",
+    "type": "Type",
+    "priority": "Priority",
+    "status": "Status",
+    "allTypes": "All types",
+    "allPriorities": "All priorities",
+    "allStatuses": "All",
+    "order": "Orders",
+    "warning": "Warnings",
+    "error": "Errors",
+    "unread": "Unread",
+    "read": "Read"
+  },
+  "time": {
+    "now": "Now",
+    "minutesShort": "{count}m",
+    "hoursShort": "{count}h",
+    "daysShort": "{count}d",
+    "justNow": "Just now",
+    "minutesAgo": "{count, plural, one {# minute} other {# minutes}} ago",
+    "hoursAgo": "{count, plural, one {# hour} other {# hours}} ago",
+    "daysAgo": "{count, plural, one {# day} other {# days}} ago"
+  }
+}

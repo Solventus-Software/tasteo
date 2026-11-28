@@ -1,0 +1,280 @@
+{
+  "pageTitle": "Distribution",
+  "pageDescription": "Manage tables and preparation zones",
+  "tabs": {
+    "tables": "Tables",
+    "preparationZones": "Preparation Zones"
+  },
+  "stats": {
+    "total": "Total Tables",
+    "available": "Available",
+    "occupied": "Occupied",
+    "reserved": "Reserved",
+    "maintenance": "Maintenance",
+    "occupancyRate": "Occupancy Rate"
+  },
+  "floorPlan": {
+    "title": "Restaurant Floor Plan",
+    "description": "Interactive table view",
+    "viewModes": {
+      "floor": "Floor Plan",
+      "list": "List"
+    },
+    "moveMode": "Move Mode",
+    "exitMoveMode": "Exit Move Mode",
+    "noZonesTitle": "Create your first zone",
+    "noZonesDescription": "Organize your tables by creating zones or sections. Create a zone to get started.",
+    "moveTables": "Move Tables",
+    "exitMove": "Exit Move",
+    "defaultSection": "Default",
+    "linkedTables": "{count, plural, one {+# linked table} other {+# linked tables}}"
+  },
+  "table": {
+    "number": "Table",
+    "capacity": "Capacity",
+    "status": "Status",
+    "section": "Section",
+    "notes": "Notes",
+    "qrCode": "QR Code",
+    "position": "Position",
+    "orders": "Orders"
+  },
+  "status": {
+    "available": "Available",
+    "occupied": "Occupied",
+    "reserved": "Reserved",
+    "maintenance": "Maintenance"
+  },
+  "actions": {
+    "addTable": "Add Table",
+    "editTable": "Edit Table",
+    "deleteTable": "Delete Table",
+    "manageSections": "Sections",
+    "batchQR": "Batch QR Codes",
+    "downloadQR": "Download QR",
+    "regenerateQR": "Regenerate QR",
+    "updateStatus": "Update Status"
+  },
+  "dialogs": {
+    "create": {
+      "title": "Create New Table",
+      "description": "Add a new table to the restaurant",
+      "tableNumber": "Table Number",
+      "tableNumberPlaceholder": "E.g: 1, A1, etc.",
+      "tableNumberRequired": "Table number is required",
+      "capacity": "Capacity",
+      "capacityPlaceholder": "Select capacity",
+      "capacityRequired": "Capacity must be at least 1",
+      "section": "Section",
+      "sectionPlaceholder": "Select section (optional)",
+      "noSection": "No section",
+      "shape": "Shape",
+      "notes": "Notes (optional)",
+      "notesPlaceholder": "Additional notes about the table...",
+      "submit": "Create Table",
+      "cancel": "Cancel"
+    },
+    "edit": {
+      "title": "Edit Table",
+      "description": "Update table information",
+      "tableNumberRequired": "Table number is required",
+      "capacityRequired": "Capacity must be at least 1",
+      "status": "Status",
+      "statusPlaceholder": "Select status",
+      "submit": "Save Changes",
+      "delete": "Delete Table",
+      "activeOrders": "Active Orders",
+      "noActiveOrders": "No active orders"
+    },
+    "delete": {
+      "title": "Delete Table?",
+      "description": "This action cannot be undone. The table will be permanently deleted.",
+      "warning": "This table has active orders",
+      "confirm": "Delete",
+      "cancel": "Cancel",
+      "message": "Are you sure you want to delete table {number}? This action cannot be undone."
+    },
+    "sections": {
+      "title": "Manage Sections",
+      "description": "Organize tables into sections",
+      "addSection": "Add Section",
+      "sectionName": "Section Name",
+      "sectionNamePlaceholder": "E.g: Terrace, Indoor, VIP",
+      "nameRequired": "Section name is required",
+      "noSections": "No sections created",
+      "deleteConfirm": "Delete this section?",
+      "created": "Section created",
+      "createdDescription": "The section has been created successfully",
+      "updated": "Section updated",
+      "updatedDescription": "The section has been updated successfully",
+      "deleted": "Section deleted",
+      "deletedDescription": "The section has been deleted successfully",
+      "createError": "Failed to create section",
+      "updateError": "Failed to update section",
+      "deleteError": "Failed to delete section"
+    },
+    "batchQR": {
+      "title": "Download QR Codes",
+      "description": "Download QR codes for multiple tables",
+      "selectAll": "Select All",
+      "selectSection": "Select Section",
+      "selectedCount": "tables selected",
+      "download": "Download QR Codes",
+      "downloadPDF": "Download PDF",
+      "filterBySection": "Filter by Section",
+      "allTables": "All Tables",
+      "selectTables": "Select tables ({selected} of {total})",
+      "deselectAll": "Deselect All",
+      "table": "Table {number}",
+      "tableNumber": "Table #{number}",
+      "selectAtLeastOne": "Please select at least one table",
+      "downloaded": "{count, plural, one {Downloaded # QR code as ZIP} other {Downloaded # QR codes as ZIP}}",
+      "downloadFailed": "Could not download QR codes",
+      "preparingPrint": "{count, plural, one {Preparing # QR code for printing} other {Preparing # QR codes for printing}}",
+      "printFailed": "Could not open print preview",
+      "print": "Print",
+      "printing": "Opening...",
+      "downloadZip": "Download ZIP",
+      "downloading": "Downloading...",
+      "layouts": {
+        "single": "Single (1 per page)",
+        "grid_2x2": "Grid 2x2 (4 per page)",
+        "grid_3x3": "Grid 3x3 (9 per page)",
+        "grid_4x4": "Grid 4x4 (16 per page)"
+      }
+    }
+  },
+  "success": {
+    "tableCreated": "Table created",
+    "tableCreatedDescription": "The table has been created successfully.",
+    "tableUpdated": "Table updated",
+    "tableUpdatedDescription": "The table has been updated successfully.",
+    "tableDeleted": "Table deleted",
+    "tableDeletedDescription": "The table has been deleted successfully.",
+    "statusUpdated": "Status updated",
+    "statusUpdatedDescription": "The table status has been updated successfully.",
+    "positionUpdated": "Position updated",
+    "positionUpdatedDescription": "The table position has been updated successfully.",
+    "positionsSaved": "Positions saved",
+    "positionsSavedSingle": "table updated successfully.",
+    "positionsSavedMultiple": "tables updated successfully.",
+    "qrRegenerated": "QR code regenerated",
+    "qrRegeneratedDescription": "A new QR code has been generated for the table."
+  },
+  "errors": {
+    "noRestaurant": "No restaurant selected.",
+    "loadFailed": "Failed to load tables",
+    "createFailed": "Failed to create table",
+    "updateFailed": "Failed to update table",
+    "deleteFailed": "Failed to delete table",
+    "saveFailed": "Failed to save",
+    "unknownError": "Unknown error"
+  },
+  "shapes": {
+    "rectangle": "Rectangle",
+    "diamond": "Diamond",
+    "circle": "Circle"
+  },
+  "buttons": {
+    "save": "Save",
+    "moveTables": "Move Tables",
+    "newZone": "New Zone"
+  },
+  "details": {
+    "noTableSelected": "No table selected",
+    "selectTablePrompt": "Select a table from the floor plan to view details.",
+    "tableDetails": "Table Details",
+    "actions": "Actions",
+    "markAvailable": "Mark Available",
+    "markOccupied": "Mark Occupied",
+    "markReserved": "Mark Reserved",
+    "markMaintenance": "Mark Maintenance",
+    "tableInfo": "Table Information",
+    "number": "Number",
+    "capacity": "Capacity",
+    "status": "Status",
+    "notes": "Notes",
+    "currentOrder": "Current Order",
+    "order": "Order",
+    "customer": "Customer",
+    "noName": "No name",
+    "items": "Items",
+    "time": "Time",
+    "total": "Total",
+    "assignOrder": "Assign Order",
+    "releaseTable": "Release Table",
+    "viewOrder": "View Order",
+    "confirmReservation": "Confirm Reservation"
+  },
+  "preparationZones": {
+    "title": "Preparation Zones",
+    "description": "Define where orders are prepared (e.g., Kitchen, Bar). Assign categories to each zone to organize workflow.",
+    "addZone": "Add Zone",
+    "zoneName": "Zone Name",
+    "zoneNamePlaceholder": "E.g: Cold Kitchen, Bar, etc.",
+    "nameRequired": "Zone name is required",
+    "existingZones": "Existing Zones",
+    "noZones": "No preparation zones created",
+    "createDefaults": "Create default zones (Bar and Kitchen)",
+    "defaultsCreated": "Zones created",
+    "defaultsCreatedDescription": "Default zones have been created",
+    "deleteConfirm": "Are you sure you want to delete this zone?",
+    "cannotDeleteInUse": "Cannot delete a zone that is being used by categories",
+    "category": "category",
+    "categories": "categories",
+    "default": "Default",
+    "assignCategories": "Assign Categories",
+    "noCategoriesToAssign": "No categories available",
+    "assignedToOtherZone": "Currently in: {zoneName}",
+    "colors": {
+      "red": "Red",
+      "orange": "Orange",
+      "yellow": "Yellow",
+      "green": "Green",
+      "teal": "Teal",
+      "blue": "Blue",
+      "purple": "Purple",
+      "pink": "Pink",
+      "gray": "Gray"
+    }
+  },
+  "qr": {
+    "copyLink": "Copy link",
+    "linkCopied": "Link copied",
+    "linkCopiedDescription": "QR code link copied to clipboard",
+    "copyError": "Copy error",
+    "copyErrorDescription": "Could not copy link",
+    "download": "Download PNG",
+    "downloading": "Downloading...",
+    "downloadError": "Download error",
+    "downloadErrorDescription": "Could not download QR code",
+    "downloaded": "QR code downloaded",
+    "downloadInfo": "QR code will be downloaded with selected format and size",
+    "instructions": "Scan to view menu and place your order",
+    "labelFormat": "Label Format",
+    "qrSize": "QR Size",
+    "sizeXS": "Extra small (128px)",
+    "sizeSM": "Small (200px)",
+    "sizeMD": "Medium (300px)",
+    "sizeLG": "Large (400px)",
+    "sizeXL": "Extra large (512px)",
+    "includeInstructions": "Include instructions",
+    "noQRAssigned": "This table does not have a QR code assigned",
+    "fileDownloaded": "{file} downloaded successfully",
+    "formats": {
+      "compact": {
+        "name": "Compact",
+        "description": "QR code only"
+      },
+      "standard": {
+        "name": "Standard",
+        "description": "QR code with table info"
+      },
+      "detailed": {
+        "name": "Detailed",
+        "description": "QR code with full details"
+      }
+    }
+  },
+  "people": "{count, plural, one {# person} other {# people}}"
+}

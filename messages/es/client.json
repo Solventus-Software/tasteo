@@ -1,0 +1,358 @@
+{
+  "landing": {
+    "viewMenu": "Ver Menú",
+    "leaveReview": "Deja una reseña en Google",
+    "poweredBy": "Funciona con"
+  },
+  "itemOptions": {
+    "required": "Obligatorio",
+    "optional": "Opcional",
+    "selectRange": "Selecciona {min}-{max}",
+    "selectUpTo": "Selecciona hasta {max}",
+    "selectExactly": "Selecciona {count}",
+    "selectAtLeast": "Selecciona al menos {min}",
+    "totalAdjustment": "Ajuste de precio",
+    "customizeSelection": "Personaliza tu selección"
+  },
+  "itemModal": {
+    "quantity": "Cantidad",
+    "addToOrder": "Añadir a la orden",
+    "completeRequiredOptions": "Completa las opciones",
+    "scanQRToOrder": "Escanea el QR para pedir",
+    "added": "¡Añadido!",
+    "popular": "Popular"
+  },
+  "publicOrders": {
+      "title": "Mis Pedidos",
+      "loading": "Cargando pedidos...",
+      "total": "Total",
+      "orderSingle": "pedido",
+      "orderPlural": "pedidos",
+      "yourOrder": "Tu pedido",
+      "tableNumber": "Mesa",
+      "orderNumber": "Pedido #{id}",
+      "items": "Artículos Pedidos",
+      "breakdown": {
+        "subtotal": "Subtotal",
+        "tip": "Propina",
+        "total": "Total"
+      },
+      "pending": {
+        "pill": "Total a pagar en el restaurante"
+      },
+      "amountDue": {
+        "label": "PENDIENTE A PAGAR",
+        "paidFull": "PAGADO COMPLETAMENTE"
+      },
+      "paySelected": "Pagar {amount}",
+      "processing": "Procesando...",
+      "paymentSuccess": {
+        "title": "Pago Exitoso",
+        "descriptionOne": "Has pagado exitosamente 1 pedido",
+        "descriptionMany": "Has pagado exitosamente {count} pedidos",
+        "amountPaid": "Cantidad Pagada",
+        "close": "Cerrar"
+      },
+      "paymentError": {
+        "title": "Pago Fallido",
+        "failed": "No se pudo procesar el pago. Por favor, inténtalo de nuevo o usa otro método de pago.",
+        "close": "Cerrar"
+      },
+      "floating": {
+        "label": "Mis",
+        "title": "Pedidos",
+        "history": "Historial",
+        "noOrders": "Sin pedidos"
+      },
+      "empty": {
+        "title": "No tienes pedidos aún",
+        "description": "Cuando realices tu primer pedido, aparecerá aquí.",
+        "button": "Explorar Menú"
+      },
+      "paymentStatus": {
+        "paid": "Pagado",
+        "pending": "Pendiente",
+        "authorized": "Pago Autorizado"
+      },
+      "orderStatus": {
+        "pending": "Pendiente",
+        "accepted": "Aceptado",
+        "preparing": "Preparando",
+        "ready": "Listo",
+        "delivered": "Entregado",
+        "completed": "Completado",
+        "confirmed": "Confirmado",
+        "cancelled": "Cancelado"
+      },
+      "payment": {
+        "card": "Tarjeta",
+        "cash": "Efectivo",
+        "unknown": "Pendiente",
+        "link": "Link",
+        "paypal": "PayPal",
+        "apple_pay": "Apple Pay",
+        "google_pay": "Google Pay",
+        "revolut_pay": "Revolut Pay",
+        "klarna": "Klarna",
+        "affirm": "Affirm",
+        "afterpay_clearpay": "Afterpay",
+        "alipay": "Alipay",
+        "wechat_pay": "WeChat Pay",
+        "ideal": "iDEAL",
+        "sepa_debit": "Débito SEPA",
+        "bancontact": "Bancontact",
+        "giropay": "Giropay",
+        "eps": "EPS",
+        "p24": "Przelewy24",
+        "sofort": "Sofort",
+        "cashapp": "Cash App",
+        "us_bank_account": "Cuenta bancaria de EE. UU.",
+        "bacs_debit": "Débito Bacs",
+        "au_becs_debit": "Débito BECS",
+        "acss_debit": "Débito preautorizado",
+        "pix": "Pix",
+        "boleto": "Boleto",
+        "oxxo": "OXXO",
+        "konbini": "Konbini",
+        "paynow": "PayNow",
+        "promptpay": "PromptPay",
+        "grabpay": "GrabPay",
+        "fpx": "FPX",
+        "multibanco": "Multibanco",
+        "blik": "BLIK",
+        "mobilepay": "MobilePay",
+        "twint": "TWINT",
+        "zip": "Zip",
+        "swish": "Swish"
+      },
+      "confirmation": {
+        "title": "¡Pedido Confirmado!",
+        "subtitle": "Tu pedido está siendo preparado. Te avisaremos cuando esté listo.",
+        "details": "Detalles del Pedido",
+        "backToMenu": "Volver al Menú",
+        "viewOrders": "Ver Mis Pedidos",
+        "paymentStatus": "Estado del Pago:",
+        "confirmationSent": "Confirmación enviada a:"
+      },
+      "dishesSelected": "platos seleccionados",
+      "optionsLabel": "opciones",
+      "selectedOptionsTitle": "Opciones Seleccionadas:"
+    },
+  "filters": {
+    "searchPlaceholder": "Buscar platos...",
+    "tabs": {
+      "popular": "POPULAR",
+      "menus": "MENÚS"
+    },
+    "filterTypes": {
+      "dietary": "Dietéticos",
+      "allergens": "Alérgenos"
+    },
+    "moreInfo": "Más información",
+    "clearAll": "Limpiar filtros",
+    "searchLabel": "Buscar"
+  },
+  "publicCommon": {
+    "popular": "Popular",
+    "optionAvailable": "opción",
+    "optionsAvailable": "opciones",
+    "oneOption": "1 opción",
+    "multipleOptions": "{count} opciones",
+    "required": "Incluido",
+    "choose": "Elige",
+    "noOptionsAvailable": "Sin opciones disponibles",
+    "addToCart": "Añadir al carrito",
+    "addToOrder": "Añadir al pedido",
+    "addedToCart": "añadido al carrito",
+    "added": "¡Añadido!",
+    "unavailable": "No disponible",
+    "noCategoriesAvailable": "No hay categorías disponibles",
+    "noItemsInCategory": "No hay productos disponibles en esta categoría",
+    "scanQRToOrder": "Escanea el QR para pedir",
+    "completeRequiredSelections": "Completa las selecciones requeridas",
+    "popularLoadError": "Error al cargar los productos populares",
+    "noPopularItems": "No hay productos populares disponibles"
+  },
+  "structuredMenu": {
+    "fixedMenu": "Menú completo",
+    "selectionMenu": "A tu elección",
+    "specialMenu": "Menú especial",
+    "dishesIncluded": "Incluye",
+    "courseCount": "{count, plural, one {plato} other {platos}}",
+    "allInclusive": "Todo incluido",
+    "vegetarian": "Vegetariano",
+    "curated": "Curado",
+    "more": "Más",
+    "noMenus": "No hay menús disponibles"
+  },
+  "session": {
+    "modal": {
+      "title": "Tab Activo Encontrado",
+      "description": "Alguien en esta mesa ya inició un pedido.",
+      "linkedTable": "Unida con Mesa {tableNumber}",
+      "join": {
+        "title": "Unirse a Su Pedido",
+        "description": "Compartir la cuenta ingresando su código de sesión",
+        "button": "Unirse al Pedido",
+        "codeLabel": "Código de Sesión",
+        "codePlaceholder": "Ingresa código de 4 dígitos",
+        "codeRequired": "Por favor ingresa el código de sesión",
+        "submit": "Unirse Ahora"
+      },
+      "startNew": {
+        "title": "Iniciar Cuenta Separada",
+        "description": "Tu propia cuenta"
+      },
+      "processing": "Procesando...",
+      "errors": {
+        "incorrectCode": "Código incorrecto. Inténtalo de nuevo.",
+        "tooManyAttempts": "Demasiados intentos. Espera un momento e inténtalo de nuevo.",
+        "sessionInactive": "Esta sesión ya no está activa.",
+        "joinFailed": "No se pudo unir a la sesión. Inténtalo de nuevo."
+      }
+    },
+    "autoJoin": {
+      "title": "Te uniste a la sesión de mesa",
+      "description": "Código: {code} · Compartiendo cuenta con tu grupo",
+      "startNewTab": "Iniciar nueva cuenta →",
+      "starting": "Iniciando...",
+      "startFailed": "No se pudo iniciar una nueva cuenta. Inténtalo de nuevo."
+    },
+    "banner": {
+      "title": "Sesión activa encontrada",
+      "description": "Únete a tu grupo o inicia una cuenta separada",
+      "viewOptions": "Ver Opciones"
+    },
+    "codeBanner": {
+      "label": "Código de Mesa:"
+    }
+  },
+  "cart": {
+    "title": "Tu orden",
+    "orderSuccess": "¡Pedido enviado exitosamente!",
+    "orderError": "Error al crear el pedido. Intenta nuevamente.",
+    "sessionClosed": "La sesión de esta mesa ha sido cerrada. Ya no se pueden realizar pedidos.",
+    "empty": {
+      "title": "No has pedido nada aún",
+      "description": "Añade productos a tu carrito para verlos aquí.",
+      "button": "Explorar el menú"
+    },
+    "summary": {
+      "subtotal": "Subtotal",
+      "tax": "IVA",
+      "total": "Total"
+    },
+    "buttons": {
+      "checkout": "Proceder al pago",
+      "sendOrder": "Enviar Pedido",
+      "processing": "Procesando...",
+      "callWaiter": "Llamar al camarero"
+    },
+    "floatingCart": {
+      "total": "Total",
+      "items": "Artículos",
+      "orders": "Pedidos",
+      "cartLabel": "{count, plural, =0 {Carrito} one {Carrito con # artículo} other {Carrito con # artículos}}",
+      "viewOrders": "Ver pedidos"
+    },
+    "cancellation": {
+      "orderSent": "¡Pedido enviado!",
+      "cancelIn": "Cancelar ({seconds}s)",
+      "orderCancelled": "Pedido cancelado",
+      "itemsRestored": "Productos restaurados al carrito",
+      "cancelFailed": "No se pudo cancelar el pedido"
+    }
+  },
+  "checkout": {
+    "title": "Checkout",
+    "backButton": "Volver",
+    "total": "Total",
+    "item": "artículo",
+    "items": "artículos",
+    "addEmail": "Añadir email",
+    "addTip": "Añadir propina",
+    "tip": "Propina",
+    "other": "Otro",
+    "emptyCart": "Tu carrito está vacío",
+    "processing": "Procesando...",
+    "placeOrder": "Realizar pedido",
+    "noPaymentMethods": "El restaurante no acepta pagos ahora mismo. Avisa al personal.",
+    "orderSummary": {
+      "title": "Resumen del pedido",
+      "subtotal": "Subtotal",
+      "tax": "IVA incluido",
+      "total": "Total",
+      "products": "productos"
+    },
+    "paymentInfo": {
+      "title": "Información de pago",
+      "preparingPayment": "Preparando el pago...",
+      "errorPreparingPayment": "Error al preparar el pago",
+      "tryAgain": "Intentar de nuevo"
+    },
+    "form": {
+      "paymentMethod": "Método de pago",
+      "billingAddress": "Dirección de facturación (opcional)",
+      "processing": "Procesando pago...",
+      "payNow": "Pagar ahora",
+      "termsNotice": "Al completar tu pedido, aceptas nuestros términos de servicio.",
+      "securityNotice": "Tu información de pago está protegida con encriptación SSL."
+    },
+    "buttons": {
+      "pedir": "Pedir",
+      "creatingOrder": "Creando pedido...",
+      "processing": "Procesando...",
+      "pay": "Pagar",
+      "close": "Cerrar"
+    },
+    "paymentElement": {
+      "payWithCash": "Paga con efectivo al terminar",
+      "cash": "Efectivo",
+      "withCashLater": "con Efectivo Más Tarde",
+      "orPayWithCard": "o pagar con tarjeta",
+      "orPayWithCashLater": "o pagar con efectivo más tarde",
+      "cashDescription": "Pagar con efectivo en el restaurante",
+      "cashDescriptionDetail": "Pagarás cuando llegue la cuenta. No se cobrará ahora.",
+      "confirmCashOrder": "Confirmar Pedido",
+      "orderConfirmed": "¡Pedido Confirmado!",
+      "loadingPayment": "Cargando opciones de pago...",
+      "errorCreating": "Error al crear el pago",
+      "paymentSuccessful": "¡Pago exitoso!",
+      "redirecting": "Redirigiendo...",
+      "confirm": "Confirmar",
+      "guaranteedSafe": "Pago garantizado",
+      "safeSecure": "seguro y protegido",
+      "checkout": "checkout"
+    },
+    "security": {
+      "securePayment": "Pago seguro",
+      "protectedByStripe": "Protegido por Stripe",
+      "instantPayment": "Pago instantáneo",
+      "dataProtected": "Datos protegidos"
+    },
+    "securePayment": "Pago seguro",
+    "errors": {
+      "noItems": "No hay productos en el carrito",
+      "noItemsDescription": "Añade algunos productos antes de proceder al checkout.",
+      "backToMenu": "Volver al menú",
+      "unexpectedError": "Ha ocurrido un error inesperado. Inténtalo de nuevo.",
+      "sessionClosedTitle": "Sesión cerrada",
+      "sessionClosedDescription": "La sesión de esta mesa ha sido cerrada. Ya no se pueden realizar pedidos.",
+      "sessionClosed": "La sesión de esta mesa ha sido cerrada."
+    }
+  },
+  "payment": {
+    "success": {
+      "title": "¡Pago Completado!",
+      "description": "Tu pedido ha sido procesado exitosamente. El personal del restaurante será notificado.",
+      "sessionNumber": "Número de sesión:",
+      "backToMenu": "Volver al Menú"
+    },
+    "canceled": {
+      "title": "Pago Cancelado",
+      "description": "No se realizó ningún cargo. Puedes intentar el pago nuevamente cuando estés listo.",
+      "backToMenu": "Volver al Menú"
+    }
+  }
+}
+

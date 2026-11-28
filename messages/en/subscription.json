@@ -1,0 +1,18 @@
+{
+  "title": "Subscription Required",
+  "message": "Your trial has ended or you don't have an active subscription. Subscribe to continue using Tasteo and manage your restaurant.",
+  "choosePlan": "Choose a Plan",
+  "signOut": "Sign Out",
+  "navigating": "Redirecting...",
+  "switchRestaurant": "Switch Restaurant",
+  "currentRestaurant": "Current restaurant",
+  "selectRestaurant": "Select a restaurant",
+  "noOtherRestaurants": "No other restaurants available",
+  "subscribe": {
+    "title": "Choose Your Plan",
+    "description": "Start your free trial and unlock all the features to manage your restaurant efficiently.",
+    "trialInfo": "Your 5-day free trial starts after selecting a plan. No charge until the trial ends."
+  },
+  "welcomeTitle": "Start your free trial",
+  "welcomeMessage": "Choose a plan to get started. You are not charged until the trial ends."
+}

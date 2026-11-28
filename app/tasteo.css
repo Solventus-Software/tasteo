@@ -1,0 +1,331 @@
+/* Tasteo Brand System - Global brand styles for the app platform */
+
+/* Tasteo Brand Colors */
+:root {
+    /* Tasteo Primary Brand Colors */
+    --tasteo-brand-primary: 255, 133, 51; /* #FF8533 - Orange */
+    --tasteo-brand-secondary: 230, 49, 77; /* #E6314D - Red */
+    --tasteo-brand-accent: 78, 205, 196; /* #4ECDC4 - Turquoise */
+    --tasteo-brand-gray: 26, 25, 25; /* #1a1919 - Carbon Gray */
+
+    --tasteo-brand-white: 255, 255, 255; /* #ffffff */
+    --tasteo-brand-black: 0, 0, 0; /* #000000 */
+
+    /* Tasteo Text Colors */
+    --tasteo-text-primary: 30, 41, 59; /* #1e293b */
+    --tasteo-text-secondary: 100, 116, 139; /* #64748b */
+    --tasteo-text-white: 255, 255, 255; /* #ffffff */
+
+    /* Tasteo Gradients */
+    --tasteo-gradient-primary: linear-gradient(
+        135deg,
+        #FF8533,
+        #E6314D
+    );
+    /* Public menu call-to-action gradient. A restaurant's brand colour
+       overrides these (components/restaurant/brand-theme.tsx). */
+    --brand-gradient-from: #ec4899;
+    --brand-gradient-to: #f97316;
+    --brand-gradient-from-hover: #db2777;
+    --brand-gradient-to-hover: #ea580c;
+    --brand-soft: #fffaf5;
+
+    --tasteo-gradient-accent: linear-gradient(
+        135deg,
+        rgb(var(--tasteo-brand-secondary)),
+        rgb(var(--tasteo-brand-accent))
+    );
+}
+
+/* Tasteo Logo Styles */
+.tasteo-logo-header {
+    color: rgb(var(--tasteo-brand-white)) !important;
+    transition: color 0.2s ease-in-out;
+}
+
+.tasteo-logo-header:hover {
+    color: rgba(var(--tasteo-brand-white), 0.8) !important;
+}
+
+.tasteo-logo-footer {
+    color: rgb(var(--tasteo-brand-primary)) !important;
+    width: 24px;
+    height: 24px;
+}
+
+.tasteo-logo-sidebar {
+    color: rgb(var(--tasteo-brand-primary)) !important;
+    width: 20px;
+    height: 20px;
+}
+
+/* Tasteo Text Brand Styles */
+.tasteo-text-header {
+    color: rgb(var(--tasteo-brand-white)) !important;
+    font-weight: 600;
+    font-size: 1.25rem;
+    letter-spacing: -0.025em;
+    font-family:
+        ui-sans-serif,
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        "Helvetica Neue",
+        Arial,
+        "Noto Sans",
+        sans-serif;
+    transition: color 0.2s ease-in-out;
+}
+
+.tasteo-text-header:hover {
+    color: rgba(var(--tasteo-brand-primary), 0.8) !important;
+}
+
+.tasteo-text-footer {
+    color: rgb(var(--tasteo-brand-primary)) !important;
+    font-weight: 500;
+    font-size: 1rem;
+    letter-spacing: -0.025em;
+}
+
+.tasteo-text-sidebar {
+    color: rgb(var(--tasteo-brand-primary)) !important;
+    font-weight: 500;
+    font-size: 0.875rem;
+    letter-spacing: -0.025em;
+}
+
+/* Tasteo Brand Utility Classes */
+.bg-tasteo-primary {
+    background-color: rgb(var(--tasteo-brand-primary)) !important;
+}
+
+.bg-tasteo-secondary {
+    background-color: rgb(var(--tasteo-brand-secondary)) !important;
+}
+
+.bg-tasteo-accent {
+    background-color: rgb(var(--tasteo-brand-accent)) !important;
+}
+
+.bg-tasteo-gray {
+    background-color: rgb(var(--tasteo-brand-gray)) !important;
+}
+
+.hover\:bg-tasteo-gray:hover {
+    background-color: rgb(var(--tasteo-brand-gray)) !important;
+}
+
+/* Tasteo Switch - Brand Gray */
+[data-state="checked"].switch-tasteo-gray {
+    background-color: rgb(var(--tasteo-brand-gray)) !important;
+}
+
+/* Dark mode: Use gray-white for better contrast when activated */
+.dark [data-state="checked"].switch-tasteo-gray {
+    background-color: hsl(0 0% 85%) !important; /* Light gray-white */
+}
+
+.bg-tasteo-gradient-primary {
+    background: var(--tasteo-gradient-primary) !important;
+}
+
+.bg-tasteo-gradient-accent {
+    background: var(--tasteo-gradient-accent) !important;
+}
+
+.text-tasteo-primary {
+    color: rgb(var(--tasteo-brand-primary)) !important;
+}
+
+.text-tasteo-secondary {
+    color: rgb(var(--tasteo-brand-secondary)) !important;
+}
+
+.text-tasteo-accent {
+    color: rgb(var(--tasteo-brand-accent)) !important;
+}
+
+.border-tasteo-primary {
+    border-color: rgb(var(--tasteo-brand-primary)) !important;
+}
+
+.border-tasteo-secondary {
+    border-color: rgb(var(--tasteo-brand-secondary)) !important;
+}
+
+/* Tasteo Contrast Utilities - Reusable white/black */
+.bg-tasteo-white {
+    background-color: rgb(var(--tasteo-brand-white)) !important;
+}
+
+.bg-tasteo-black {
+    background-color: rgb(var(--tasteo-brand-black)) !important;
+}
+
+.text-tasteo-white {
+    color: rgb(var(--tasteo-brand-white)) !important;
+}
+
+.text-tasteo-black {
+    color: rgb(var(--tasteo-brand-black)) !important;
+}
+
+.border-tasteo-white {
+    border-color: rgb(var(--tasteo-brand-white)) !important;
+}
+
+.border-tasteo-black {
+    border-color: rgb(var(--tasteo-brand-black)) !important;
+}
+
+/* Tasteo Contrast Variants with Opacity */
+.bg-tasteo-white-10 { background-color: rgba(var(--tasteo-brand-white), 0.1) !important; }
+.bg-tasteo-white-20 { background-color: rgba(var(--tasteo-brand-white), 0.2) !important; }
+.bg-tasteo-white-30 { background-color: rgba(var(--tasteo-brand-white), 0.3) !important; }
+.bg-tasteo-white-50 { background-color: rgba(var(--tasteo-brand-white), 0.5) !important; }
+.bg-tasteo-white-80 { background-color: rgba(var(--tasteo-brand-white), 0.8) !important; }
+.bg-tasteo-white-90 { background-color: rgba(var(--tasteo-brand-white), 0.9) !important; }
+
+.bg-tasteo-black-10 { background-color: rgba(var(--tasteo-brand-black), 0.1) !important; }
+.bg-tasteo-black-20 { background-color: rgba(var(--tasteo-brand-black), 0.2) !important; }
+.bg-tasteo-black-30 { background-color: rgba(var(--tasteo-brand-black), 0.3) !important; }
+.bg-tasteo-black-50 { background-color: rgba(var(--tasteo-brand-black), 0.5) !important; }
+.bg-tasteo-black-80 { background-color: rgba(var(--tasteo-brand-black), 0.8) !important; }
+.bg-tasteo-black-90 { background-color: rgba(var(--tasteo-brand-black), 0.9) !important; }
+
+.text-tasteo-white-50 { color: rgba(var(--tasteo-brand-white), 0.5) !important; }
+.text-tasteo-white-70 { color: rgba(var(--tasteo-brand-white), 0.7) !important; }
+.text-tasteo-white-80 { color: rgba(var(--tasteo-brand-white), 0.8) !important; }
+.text-tasteo-white-90 { color: rgba(var(--tasteo-brand-white), 0.9) !important; }
+
+.text-tasteo-black-50 { color: rgba(var(--tasteo-brand-black), 0.5) !important; }
+.text-tasteo-black-70 { color: rgba(var(--tasteo-brand-black), 0.7) !important; }
+.text-tasteo-black-80 { color: rgba(var(--tasteo-brand-black), 0.8) !important; }
+.text-tasteo-black-90 { color: rgba(var(--tasteo-brand-black), 0.9) !important; }
+
+/* Tasteo Button Styles */
+.btn-tasteo-primary {
+    background: var(--tasteo-gradient-primary);
+    color: rgb(var(--tasteo-text-white));
+    border: none;
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-tasteo-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(var(--tasteo-brand-primary), 0.3);
+}
+
+.btn-tasteo-secondary {
+    background: transparent;
+    color: rgb(var(--tasteo-brand-primary));
+    border: 2px solid rgb(var(--tasteo-brand-primary));
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-tasteo-secondary:hover {
+    background: rgb(var(--tasteo-brand-primary));
+    color: rgb(var(--tasteo-text-white));
+}
+
+/* Tasteo Badge Styles */
+.badge-tasteo {
+    background: var(--tasteo-gradient-primary);
+    color: rgb(var(--tasteo-text-white));
+    font-weight: 500;
+    font-size: 0.75rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+}
+
+/* Tasteo Brand Headers */
+.tasteo-brand-header {
+    background: var(--tasteo-gradient-primary);
+    color: rgb(var(--tasteo-text-white));
+    padding: 1rem 0;
+}
+
+/* Tasteo Loading Spinner */
+.tasteo-spinner {
+    border: 2px solid rgba(var(--tasteo-brand-primary), 0.2);
+    border-top: 2px solid rgb(var(--tasteo-brand-primary));
+    border-radius: 50%;
+    animation: tasteo-spin 1s linear infinite;
+}
+
+@keyframes tasteo-spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Tasteo Focus States */
+.tasteo-focus:focus-visible {
+    outline: 2px solid rgb(var(--tasteo-brand-primary));
+    outline-offset: 2px;
+}
+
+/* Tasteo Brand Link Styles */
+.tasteo-link {
+    color: rgb(var(--tasteo-brand-primary));
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease-in-out;
+}
+
+.tasteo-link:hover {
+    color: rgba(var(--tasteo-brand-primary), 0.8);
+    text-decoration: underline;
+}
+
+/* Tasteo Card Styles */
+.tasteo-card {
+    background: rgb(var(--tasteo-text-white));
+    border: 1px solid rgba(var(--tasteo-brand-primary), 0.1);
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 6px -1px rgba(var(--tasteo-brand-primary), 0.1);
+    transition: all 0.2s ease-in-out;
+}
+
+.tasteo-card:hover {
+    box-shadow: 0 10px 15px -3px rgba(var(--tasteo-brand-primary), 0.2);
+    transform: translateY(-2px);
+}
+
+/* Responsive Tasteo Brand Adjustments */
+@media (max-width: 640px) {
+    .tasteo-text-header {
+        font-size: 1.125rem;
+    }
+
+    .tasteo-logo-header {
+        width: 20px;
+        height: 20px;
+    }
+}
+
+/* Brand gradient for the public menu's main buttons */
+.bg-brand-gradient {
+    background-image: linear-gradient(to right, var(--brand-gradient-from), var(--brand-gradient-to));
+}
+
+.bg-brand-gradient:hover:not(:disabled),
+.bg-brand-gradient:active:not(:disabled) {
+    background-image: linear-gradient(to right, var(--brand-gradient-from-hover), var(--brand-gradient-to-hover));
+}
+
+.bg-brand-gradient:disabled {
+    background-image: linear-gradient(to right, #9ca3af, #6b7280);
+}
+
+.bg-brand-soft {
+    background-color: var(--brand-soft);
+}

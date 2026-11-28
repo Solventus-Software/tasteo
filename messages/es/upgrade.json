@@ -1,0 +1,84 @@
+{
+  "resources": {
+    "products": "productos",
+    "staff": "miembros del personal",
+    "tables": "mesas",
+    "menus": "menús",
+    "ingredients": "ingredientes"
+  },
+  "limitReached": {
+    "title": "Has alcanzado el límite",
+    "description": "Actualiza a Pro para añadir más {resource} a tu restaurante."
+  },
+  "approachingLimit": {
+    "title": "Te estás quedando sin espacio",
+    "description": "Casi has alcanzado el límite de {resource}. Actualiza a Pro para acceso ilimitado."
+  },
+  "usage": {
+    "current": "Uso actual",
+    "remaining": "{count} restantes"
+  },
+  "proBenefits": {
+    "title": "Beneficios del Plan Pro",
+    "unlimitedProducts": "Productos ilimitados",
+    "unlimitedStaff": "Personal ilimitado",
+    "advancedAnalytics": "Analíticas avanzadas",
+    "prioritySupport": "Soporte prioritario"
+  },
+  "actions": {
+    "maybeLater": "Quizás más tarde",
+    "upgradeToPro": "Actualizar a Pro"
+  },
+  "warning": {
+    "productsRemaining": "{current}/{limit} productos",
+    "lowProducts": "Solo quedan {count} productos"
+  },
+  "earlyAccess": {
+    "badge": "Acceso anticipado",
+    "freePlan": "Tu plan gratuito incluye la carta digital. Estamos abriendo el resto a los restaurantes de la lista de espera.",
+    "join": "Apúntate a la lista de espera y te avisaremos.",
+    "joinButton": "Apuntarme a la lista de espera",
+    "onList": "Estás en la lista de espera.",
+    "question": "¿Qué usas hoy para tomar pedidos? (opcional)",
+    "questionPlaceholder": "p. ej. papel, otro TPV, WhatsApp",
+    "saveAnswer": "Guardar respuesta",
+    "joined": "Gracias, ya estás en la lista.",
+    "error": "No se ha podido guardar. Inténtalo de nuevo.",
+    "locked": "Acceso anticipado",
+    "features": {
+      "ordering": {
+        "title": "Caja y pedidos",
+        "description": "Toma pedidos en barra y en mesa, cóbralos y cierra la caja."
+      },
+      "tables": {
+        "title": "Mesas y pedidos por QR",
+        "description": "Dibuja tu sala y deja que los clientes pidan desde un QR en la mesa."
+      },
+      "kitchen": {
+        "title": "Pantalla de cocina",
+        "description": "Envía cada plato a su partida y síguelo hasta que sale."
+      },
+      "payments": {
+        "title": "Pagos online",
+        "description": "Deja que los clientes paguen con tarjeta desde el móvil."
+      },
+      "invoicing": {
+        "title": "Facturas",
+        "description": "Emite facturas simplificadas y completas con los datos fiscales de tu restaurante."
+      },
+      "staff": {
+        "title": "Equipo",
+        "description": "Invita a tu equipo y elige qué puede hacer cada persona."
+      },
+      "inventory": {
+        "title": "Inventario",
+        "description": "Controla stock, escandallos y proveedores, y lo que cuesta cada plato."
+      },
+      "analytics": {
+        "title": "Ventas y analítica",
+        "description": "Mira qué se vende, cuándo y cómo va el día."
+      }
+    },
+    "backToMenu": "Volver a mi carta"
+  }
+}

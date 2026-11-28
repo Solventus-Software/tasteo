@@ -1,0 +1,182 @@
+{
+  "pageTitle": "Análisis",
+  "pageDescription": "Métricas y estadísticas del restaurante",
+  "dataAnalysis": {
+    "title": "Análisis de Datos",
+    "description": "Vista general de las métricas clave"
+  },
+  "timeRanges": {
+    "week": "Semana",
+    "month": "Mes",
+    "last7Days": "Últimos 7 días",
+    "lastMonth": "Último mes",
+    "customRange": "Rango Personalizado",
+    "weekLabel": "Semana"
+  },
+  "dateRangeSelector": {
+    "customRange": "Rango Personalizado",
+    "selectYear": "Año",
+    "selectMonth": "Seleccionar Mes",
+    "selectDay": "Seleccionar Día",
+    "startMonth": "INICIO: Seleccionar Mes",
+    "startDay": "INICIO: Seleccionar Día en {month}",
+    "finishMonth": "FIN: Seleccionar Mes",
+    "finishDay": "FIN: Seleccionar Día en {month}",
+    "selectedStart": "Seleccionado: {day} de {month}, {year}",
+    "selectedFinish": "Seleccionado: {day} de {month}, {year}",
+    "dateRange": "Rango de Fechas: {start} → {finish}",
+    "back": "Atrás",
+    "cancel": "Cancelar",
+    "apply": "Aplicar",
+    "errorEndBeforeStart": "La fecha de fin debe ser posterior a la fecha de inicio",
+    "startMonthLabel": "MES DE INICIO",
+    "startDayLabel": "DÍA DE INICIO",
+    "finishMonthLabel": "MES DE FIN",
+    "finishDayLabel": "DÍA DE FIN"
+  },
+  "metrics": {
+    "totalRevenue": {
+      "title": "Ingresos Totales",
+      "description": "Ingresos del período seleccionado",
+      "vsPrevious": "vs período anterior"
+    },
+    "totalOrders": {
+      "title": "Pedidos",
+      "description": "Número total de pedidos",
+      "vsPrevious": "vs período anterior"
+    },
+    "avgTicket": {
+      "title": "Ticket Medio",
+      "description": "Valor promedio por pedido",
+      "calculated": "Calculado automáticamente"
+    },
+    "newCustomers": {
+      "title": "Nuevos Clientes",
+      "description": "Clientes que ordenaron por primera vez"
+    }
+  },
+  "charts": {
+    "revenue": {
+      "title": "Ingresos",
+      "description": "Ventas de los últimos 7 días",
+      "descriptionMonth": "Ventas del último mes",
+      "descriptionCustom": "Ventas del período seleccionado",
+      "label": "Ingresos",
+      "button": "Ingresos"
+    },
+    "orders": {
+      "title": "Pedidos",
+      "description": "Pedidos de los últimos 7 días",
+      "descriptionMonth": "Pedidos del último mes",
+      "descriptionCustom": "Pedidos del período seleccionado",
+      "label": "Pedidos",
+      "button": "Pedidos"
+    },
+    "hourly": {
+      "title": "Pedidos por Hora",
+      "description": "Distribución durante las 24 horas",
+      "label": "pedidos",
+      "tooltipLabel": "pedidos"
+    },
+    "popularItems": {
+      "title": "Productos Populares",
+      "description": "Los más vendidos esta semana",
+      "descriptionMonth": "Los más vendidos este mes",
+      "descriptionCustom": "Los más vendidos en el período",
+      "label": "ventas",
+      "tooltipLabel": "ventas"
+    },
+    "productAnalytics": {
+      "title": "Rendimiento de Productos",
+      "description": "Análisis detallado de todos los productos esta semana",
+      "descriptionMonth": "Análisis detallado de todos los productos este mes",
+      "descriptionCustom": "Análisis detallado de todos los productos en el período seleccionado",
+      "table": {
+        "product": "Producto",
+        "category": "Categoría",
+        "quantitySold": "Cant. Vendida",
+        "revenue": "Ingresos",
+        "avgPrice": "Precio Promedio",
+        "orders": "Pedidos",
+        "revenueShare": "% Ingresos",
+        "noCategory": "Sin categoría",
+        "units": "uds"
+      },
+      "filters": {
+        "allCategories": "Todas las Categorías",
+        "noProducts": "No se encontraron productos en esta categoría"
+      }
+    },
+    "paymentMethods": {
+      "title": "Métodos de Pago",
+      "description": "Distribución por método de pago"
+    },
+    "customerSegments": {
+      "title": "Segmentos de Clientes",
+      "description": "Distribución por tipo de cliente"
+    },
+    "dayOfWeek": {
+      "title": "Rendimiento por Día de la Semana",
+      "description": "Rendimiento por día de la semana"
+    }
+  },
+  "reports": {
+    "title": "Reportes Disponibles",
+    "description": "Descarga reportes detallados",
+    "daily": {
+      "title": "Reporte Diario",
+      "description": "Ventas del día"
+    },
+    "orders": {
+      "title": "Reporte de Pedidos",
+      "description": "Análisis de pedidos"
+    },
+    "customers": {
+      "title": "Reporte de Clientes",
+      "description": "Comportamiento de clientes"
+    },
+    "financial": {
+      "title": "Reporte Financiero",
+      "description": "Análisis financiero"
+    }
+  },
+  "empty": {
+    "revenue": "No hay datos de ingresos disponibles",
+    "orders": "No hay datos de pedidos disponibles",
+    "hourly": "No hay datos por hora disponibles",
+    "popularItems": "No hay datos de productos populares disponibles",
+    "productAnalytics": "No hay datos de productos disponibles",
+    "dayOfWeek": "No hay datos por día de la semana disponibles"
+  },
+  "errors": {
+    "loadFailed": "Error al cargar los analytics"
+  },
+  "support": {
+    "categories": {
+      "bug": "Fallo",
+      "question": "Pregunta",
+      "feature": "Mejora"
+    },
+    "statuses": {
+      "open": "Abierta",
+      "triaged": "En revisión",
+      "planned": "Planificada",
+      "in_progress": "En curso",
+      "resolved": "Resuelta",
+      "closed": "Cerrada"
+    },
+    "priorities": {
+      "low": "Baja",
+      "normal": "Normal",
+      "high": "Alta",
+      "urgent": "Urgente"
+    },
+    "events": {
+      "created": "Creada",
+      "comment": "Comentario",
+      "admin_reply": "Respuesta de soporte",
+      "status_changed": "Cambio de estado",
+      "priority_changed": "Cambio de prioridad"
+    }
+  }
+}

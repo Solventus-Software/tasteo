@@ -1,0 +1,737 @@
+{
+  "dashboard": {
+    "pageTitle": "Inventory Overview",
+    "pageDescription": "Monitor your inventory health and key metrics",
+    "noRestaurant": "Select a restaurant to view inventory",
+    "loading": "Loading inventory data...",
+    "valuation": {
+      "title": "Total Inventory Value",
+      "ingredients": "ingredients",
+      "byCategory": "By Category"
+    },
+    "lowStock": {
+      "title": "Low Stock Alerts",
+      "viewAll": "View all",
+      "noAlerts": "No low stock alerts",
+      "noAlertsDescription": "All ingredients have adequate stock levels",
+      "critical": "Critical",
+      "needsAttention": "{count} items need attention"
+    },
+    "recentAdjustments": {
+      "title": "Recent Adjustments",
+      "viewAll": "View all",
+      "noAdjustments": "No recent adjustments",
+      "today": "Today",
+      "yesterday": "Yesterday"
+    },
+    "pourCost": {
+      "title": "Pour Cost Analysis",
+      "viewAll": "View all",
+      "noRecipes": "No recipes configured",
+      "noRecipesDescription": "Add recipes to menu items to see pour cost analysis",
+      "averagePourCost": "Avg. Pour Cost",
+      "itemsWithRecipes": "items with recipes"
+    },
+    "topCostItems": {
+      "title": "Top Cost Items",
+      "description": "Highest value ingredients in inventory"
+    },
+    "notEnabled": {
+      "title": "Inventory Not Enabled",
+      "description": "Enable the inventory module in your restaurant settings to start tracking ingredients, suppliers, and stock levels.",
+      "enableButton": "Go to Settings"
+    },
+    "quickLinks": {
+      "title": "Quick Actions",
+      "ingredients": "Manage Ingredients",
+      "ingredientsDescription": "Add, edit, and manage ingredient inventory",
+      "suppliers": "Manage Suppliers",
+      "suppliersDescription": "View and manage supplier information",
+      "adjustments": "Stock Adjustments",
+      "adjustmentsDescription": "View adjustment history and make corrections",
+      "reports": "Analytics & Reports",
+      "reportsDescription": "View detailed inventory analytics"
+    }
+  },
+  "ingredientsList": {
+    "pageTitle": "Ingredients",
+    "pageDescription": "Manage your restaurant's ingredient inventory",
+    "noRestaurant": "Select a restaurant to view ingredients",
+    "addIngredient": "Add Ingredient",
+    "searchPlaceholder": "Search by name or SKU...",
+    "filterByCategory": "Filter by category",
+    "allCategories": "All categories",
+    "lowStockOnly": "Low stock",
+    "clearFilters": "Clear filters",
+    "loading": "Loading ingredients...",
+    "noResults": "No ingredients found with applied filters",
+    "emptyState": "No ingredients in inventory",
+    "addFirstIngredient": "Add first ingredient",
+    "table": {
+      "name": "Name",
+      "category": "Category",
+      "unit": "Unit",
+      "cost": "Cost",
+      "currentStock": "Current Stock",
+      "minStock": "Min. Stock",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "stockStatus": {
+      "inStock": "In stock",
+      "lowStock": "Low stock",
+      "outOfStock": "Out of stock"
+    },
+    "deleteDialog": {
+      "title": "Delete ingredient?",
+      "description": "Are you sure you want to delete \"{name}\"? This action cannot be undone.",
+      "confirm": "Delete",
+      "cancel": "Cancel"
+    },
+    "quickAddStock": "Add stock"
+  },
+  "lowStock": {
+    "title": "Low Stock Alerts",
+    "description": "Ingredients below minimum stock level",
+    "item": "ingredient",
+    "items": "ingredients",
+    "emptyState": "No low stock alerts",
+    "emptyStateDescription": "All ingredients have adequate stock levels",
+    "currentVsMinimum": "{current} / {minimum} {unit}",
+    "shortage": "Shortage: {amount} {unit}",
+    "suggestedReorder": "Reorder: {amount} {unit}",
+    "viewAll": "View {count} more",
+    "edit": "Edit ingredient",
+    "severity": {
+      "critical": "Out of stock",
+      "high": "Very low",
+      "medium": "Low",
+      "low": "Below min"
+    }
+  },
+  "units": {
+    "g": "g",
+    "kg": "kg",
+    "ml": "ml",
+    "l": "l",
+    "unit": "units",
+    "portion": "portions",
+    "oz": "oz",
+    "lb": "lb",
+    "fl_oz": "fl oz"
+  },
+  "ingredientForm": {
+    "header": {
+      "editTitle": "Edit Ingredient",
+      "createTitle": "Create New Ingredient",
+      "editDescription": "Modify the details of the selected ingredient",
+      "createDescription": "Add a new ingredient to the inventory",
+      "cancel": "Cancel",
+      "saving": "Saving...",
+      "saveChanges": "Save Changes",
+      "createIngredient": "Create Ingredient"
+    },
+    "fields": {
+      "name": {
+        "label": "Name",
+        "placeholder": "E.g.: Tomatoes, Olive oil..."
+      },
+      "description": {
+        "label": "Description",
+        "placeholder": "Optional ingredient description"
+      },
+      "category": {
+        "label": "Category",
+        "placeholder": "Select category"
+      },
+      "baseUnit": {
+        "label": "Base unit",
+        "placeholder": "Select unit"
+      },
+      "currentCostPerUnit": {
+        "label": "Cost per unit (€)",
+        "placeholder": "0.00",
+        "helpText": "Price per base unit (for example, €0.008 per gram)"
+      },
+      "currentStockQuantity": {
+        "label": "Current stock",
+        "placeholder": "0",
+        "editModeHelpText": "Use stock adjustments to modify inventory",
+        "addStockButton": "Add"
+      },
+      "minimumStockQuantity": {
+        "label": "Minimum stock",
+        "placeholder": "0",
+        "helpText": "Alert level for inventory replenishment"
+      },
+      "defaultShrinkageRate": {
+        "label": "Default shrinkage (%)",
+        "placeholder": "0",
+        "helpText": "Expected loss percentage (0-100)"
+      },
+      "sku": {
+        "label": "SKU (optional)",
+        "placeholder": "Product code"
+      }
+    },
+    "categories": {
+      "alcohol": "Alcohol",
+      "mixer": "Mixers",
+      "garnish": "Garnishes",
+      "produce": "Fresh produce",
+      "meat": "Meat",
+      "seafood": "Seafood",
+      "dairy": "Dairy",
+      "bread": "Bakery",
+      "dry_goods": "Dry goods",
+      "spices": "Spices",
+      "sauces": "Sauces",
+      "frozen": "Frozen",
+      "other": "Other"
+    },
+    "validation": {
+      "nameRequired": "Name is required",
+      "categoryRequired": "Must select a category",
+      "baseUnitRequired": "Must select a base unit",
+      "costMin": "Cost must be greater than or equal to 0",
+      "stockQuantityMin": "Stock quantity must be greater than or equal to 0",
+      "minimumStockQuantityMin": "Minimum stock must be greater than or equal to 0",
+      "shrinkageRateMin": "Shrinkage must be greater than or equal to 0",
+      "shrinkageRateMax": "Shrinkage cannot be greater than 100"
+    },
+    "toast": {
+      "createSuccess": "Ingredient created successfully",
+      "updateSuccess": "Ingredient updated successfully",
+      "createError": "Error creating ingredient",
+      "updateError": "Error updating ingredient"
+    }
+  },
+  "recipeBuilder": {
+    "header": {
+      "editTitle": "Edit Recipe",
+      "createTitle": "Create Recipe",
+      "cancel": "Cancel",
+      "saving": "Saving...",
+      "save": "Save"
+    },
+    "ingredients": {
+      "title": "Ingredients",
+      "add": "Add Ingredient",
+      "empty": "No ingredients in the recipe",
+      "addFirst": "Add first ingredient"
+    },
+    "ingredientRow": {
+      "quantity": "Quantity",
+      "shrinkage": "Shrinkage",
+      "override": "Customize",
+      "default": "default",
+      "baseCost": "Base",
+      "shrinkageCost": "Shrinkage"
+    },
+    "addIngredientDialog": {
+      "title": "Add Ingredient",
+      "description": "Select an ingredient and set the required quantity for the recipe.",
+      "selectIngredient": "Ingredient",
+      "searchPlaceholder": "Search ingredient...",
+      "noIngredients": "No ingredients available",
+      "noResults": "No ingredients match your search",
+      "quantity": "Quantity",
+      "invalidQuantity": "Quantity must be greater than 0",
+      "cancel": "Cancel",
+      "add": "Add"
+    },
+    "costSummary": {
+      "title": "Cost Summary",
+      "baseCost": "Base cost",
+      "shrinkageCost": "Shrinkage cost",
+      "totalCost": "Total cost",
+      "costPerUnit": "Cost per unit",
+      "salePrice": "Sale price",
+      "margin": "Margin",
+      "lowMarginWarning": "Margin is below 30%. Consider adjusting the price or reviewing ingredient costs."
+    },
+    "validation": {
+      "noIngredients": "Add at least one ingredient to the recipe"
+    },
+    "toast": {
+      "createSuccess": "Recipe created successfully",
+      "updateSuccess": "Recipe updated successfully",
+      "createError": "Error creating recipe",
+      "updateError": "Error updating recipe"
+    }
+  },
+  "adjustments": {
+    "pageTitle": "Stock Adjustments",
+    "pageDescription": "View the history of all inventory adjustments",
+    "noRestaurant": "Select a restaurant to view stock adjustments",
+    "filters": "Filters",
+    "clearFilters": "Clear",
+    "filterDateRange": "Date range",
+    "filterIngredient": "Ingredient",
+    "filterAdjustmentType": "Adjustment type",
+    "filterReferenceType": "Reference type",
+    "allDates": "All dates",
+    "allIngredients": "All ingredients",
+    "allAdjustmentTypes": "All types",
+    "allReferenceTypes": "All references",
+    "dateRangeToday": "Today",
+    "dateRangeYesterday": "Yesterday",
+    "dateRangeLast7Days": "Last 7 days",
+    "dateRangeLast30Days": "Last 30 days",
+    "searchPlaceholder": "Search by ingredient or note...",
+    "filterByIngredient": "Filter by ingredient",
+    "filterByType": "Filter by type",
+    "allTypes": "All types",
+    "clearDateRange": "Clear date range",
+    "showingEntries": "Showing {count} entries",
+    "showingLimited": "Showing first {limit} entries. Use filters to view specific adjustments.",
+    "adjustmentTypes": {
+      "stock_in": "Stock in",
+      "order_deduction": "Order deduction",
+      "order_cancellation": "Order cancellation",
+      "internal_consumption": "Internal consumption",
+      "waste": "Waste",
+      "correction": "Correction",
+      "transfer": "Transfer",
+      "return": "Return"
+    },
+    "referenceTypes": {
+      "order": "Order",
+      "internal_consumption": "Internal consumption",
+      "manual": "Manual",
+      "supplier_delivery": "Supplier delivery",
+      "stocktake": "Stocktake",
+      "system": "System"
+    },
+    "table": {
+      "date": "Date",
+      "ingredient": "Ingredient",
+      "adjustmentType": "Type",
+      "type": "Type",
+      "quantityChange": "Change",
+      "change": "Change",
+      "previousQty": "Previous",
+      "previous": "Previous",
+      "newQty": "New",
+      "new": "New",
+      "reference": "Reference",
+      "performedBy": "Performed by",
+      "notes": "Notes"
+    },
+    "loading": "Loading adjustments...",
+    "noResults": "No adjustments found with applied filters",
+    "emptyState": "No stock adjustments recorded",
+    "unknownIngredient": "Unknown ingredient",
+    "viewOrder": "View order",
+    "system": "System",
+    "showing": "Showing {start} to {end} of {total} adjustments",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "stockAdjustment": {
+    "header": {
+      "title": "Stock Adjustment",
+      "description": "Manually adjust inventory stock levels",
+      "cancel": "Cancel",
+      "saving": "Saving...",
+      "submit": "Save Adjustment"
+    },
+    "fields": {
+      "ingredient": {
+        "label": "Ingredient",
+        "placeholder": "Select ingredient"
+      },
+      "adjustmentType": {
+        "label": "Adjustment Type",
+        "placeholder": "Select type"
+      },
+      "quantity": {
+        "label": "Quantity Change",
+        "labelRecount": "New Stock Quantity",
+        "labelWaste": "Quantity Lost",
+        "labelStockIn": "Quantity Received",
+        "labelReturn": "Quantity Returned",
+        "placeholder": "0",
+        "placeholderRecount": "Enter new stock level",
+        "current": "Current",
+        "unit": "Unit: {unit}"
+      },
+      "notes": {
+        "label": "Notes",
+        "placeholder": "Optional: Add details about this adjustment...",
+        "helpText": "Document the reason for this adjustment"
+      }
+    },
+    "adjustmentTypes": {
+      "stock_in": "Stock In (Delivery)",
+      "waste": "Waste / Spoilage",
+      "correction": "Manual Correction",
+      "return": "Return to Stock",
+      "recount": "Physical Recount"
+    },
+    "adjustmentTypeDescriptions": {
+      "stock_in": "Record new stock received from suppliers",
+      "waste": "Record lost or spoiled inventory",
+      "correction": "Correct inventory discrepancies (can be + or -)",
+      "return": "Return items back to inventory",
+      "recount": "Set stock to exact counted quantity"
+    },
+    "preview": {
+      "title": "Stock Preview",
+      "current": "Current Stock",
+      "change": "Change",
+      "new": "New Stock",
+      "lowStockWarning": "Warning: New stock will be below minimum ({minimum})",
+      "negativeStockWarning": "Cannot reduce stock below zero"
+    },
+    "validation": {
+      "ingredientRequired": "Please select an ingredient",
+      "quantityRequired": "Please enter a quantity"
+    },
+    "toast": {
+      "success": "Stock adjusted successfully",
+      "noRestaurant": "No restaurant selected",
+      "noChange": "No changes to save"
+    }
+  },
+  "suppliersList": {
+    "pageTitle": "Suppliers",
+    "pageDescription": "Manage your restaurant's suppliers and vendors",
+    "noRestaurant": "Select a restaurant to view suppliers",
+    "addSupplier": "Add Supplier",
+    "searchPlaceholder": "Search by name, contact, or email...",
+    "filterByStatus": "Filter by status",
+    "allStatuses": "All statuses",
+    "activeOnly": "Active",
+    "inactiveOnly": "Inactive",
+    "filterByPreferred": "Filter by preferred",
+    "allPreferred": "All suppliers",
+    "preferredOnly": "Preferred",
+    "notPreferred": "Not preferred",
+    "clearFilters": "Clear filters",
+    "loading": "Loading suppliers...",
+    "noResults": "No suppliers found with applied filters",
+    "emptyState": "No suppliers added yet",
+    "addFirstSupplier": "Add your first supplier",
+    "table": {
+      "name": "Supplier",
+      "contact": "Contact",
+      "email": "Email",
+      "phone": "Phone",
+      "status": "Status",
+      "linkedIngredients": "Linked Ingredients",
+      "actions": "Actions"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "deleteDialog": {
+      "title": "Delete supplier?",
+      "description": "Are you sure you want to delete \"{name}\"? The supplier will be deactivated and all ingredient links will be marked as unavailable.",
+      "confirm": "Delete",
+      "cancel": "Cancel"
+    },
+    "linkedCount": "{count} ingredients"
+  },
+  "supplierForm": {
+    "header": {
+      "editTitle": "Edit Supplier",
+      "createTitle": "Create New Supplier",
+      "editDescription": "Modify the details of the selected supplier",
+      "createDescription": "Add a new supplier to your inventory system",
+      "cancel": "Cancel",
+      "saving": "Saving...",
+      "saveChanges": "Save Changes",
+      "createSupplier": "Create Supplier"
+    },
+    "fields": {
+      "name": {
+        "label": "Company Name",
+        "placeholder": "E.g.: Acme Foods, Fresh Produce Co."
+      },
+      "contactName": {
+        "label": "Contact Person",
+        "placeholder": "Primary contact name"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "contact@supplier.com"
+      },
+      "phone": {
+        "label": "Phone",
+        "placeholder": "+1 (555) 123-4567"
+      },
+      "address": {
+        "label": "Address",
+        "placeholder": "Full address"
+      },
+      "taxId": {
+        "label": "Tax ID / VAT",
+        "placeholder": "Tax identification number"
+      },
+      "paymentTerms": {
+        "label": "Payment Terms",
+        "placeholder": "E.g.: Net 30, COD"
+      },
+      "accountNumber": {
+        "label": "Account Number",
+        "placeholder": "Your account with this supplier"
+      },
+      "website": {
+        "label": "Website",
+        "placeholder": "https://www.supplier.com"
+      },
+      "notes": {
+        "label": "Notes",
+        "placeholder": "Additional notes about this supplier"
+      }
+    },
+    "validation": {
+      "nameRequired": "Company name is required",
+      "emailInvalid": "Please enter a valid email address",
+      "websiteInvalid": "Please enter a valid website URL"
+    },
+    "toast": {
+      "createSuccess": "Supplier created successfully",
+      "updateSuccess": "Supplier updated successfully",
+      "createError": "Error creating supplier",
+      "updateError": "Error updating supplier"
+    }
+  },
+  "optionRecipeEditor": {
+    "header": {
+      "title": "Option Recipe",
+      "priceAdjustment": "Price adjustment",
+      "cancel": "Cancel",
+      "saving": "Saving...",
+      "save": "Save"
+    },
+    "operations": {
+      "add": "Add",
+      "replace": "Replace",
+      "remove": "Remove"
+    },
+    "operationDescriptions": {
+      "add": "Adds extra ingredients",
+      "replace": "Swaps one ingredient for another",
+      "remove": "Removes from base recipe"
+    },
+    "ingredients": {
+      "title": "Recipe Modifications",
+      "add": "Add Modification",
+      "empty": "No modifications defined",
+      "emptyDescription": "Add ingredients to modify when this option is selected",
+      "addFirst": "Add first modification"
+    },
+    "ingredientRow": {
+      "operation": "Operation",
+      "quantity": "Quantity",
+      "shrinkage": "Shrinkage",
+      "override": "Customize",
+      "default": "default",
+      "baseCost": "Base",
+      "shrinkageCost": "Shrinkage",
+      "replacesIngredient": "Replaces",
+      "selectReplaces": "Select ingredient to replace...",
+      "searchReplaces": "Search base ingredients...",
+      "noBaseIngredients": "No base ingredients available",
+      "removeDescription": "This ingredient will be removed from the base recipe when this option is selected"
+    },
+    "addIngredientDialog": {
+      "title": "Add Recipe Modification",
+      "description": "Define how this option modifies the base recipe ingredients.",
+      "operation": "Operation Type",
+      "selectIngredient": "Ingredient",
+      "searchPlaceholder": "Search ingredient...",
+      "noIngredients": "No ingredients available",
+      "replacesIngredient": "Ingredient to Replace",
+      "selectReplacesPlaceholder": "Select base ingredient to replace...",
+      "searchReplacesPlaceholder": "Search base ingredients...",
+      "noBaseIngredients": "No base ingredients defined for this item",
+      "replacesHelpText": "Select which ingredient from the item's base recipe will be replaced",
+      "quantity": "Quantity",
+      "invalidQuantity": "Quantity must be greater than 0",
+      "selectReplacesRequired": "Select the ingredient to replace",
+      "cancel": "Cancel",
+      "add": "Add"
+    },
+    "costSummary": {
+      "title": "Cost Summary",
+      "totalCost": "Total cost",
+      "priceAdjustment": "Price adjustment",
+      "margin": "Margin",
+      "lowMarginWarning": "Margin is below 30%. Consider adjusting the price or reviewing ingredient costs.",
+      "negativeMarginWarning": "Cost exceeds price adjustment. This option will reduce profit margin."
+    },
+    "validation": {
+      "replacesRequired": "Replace operation requires selecting an ingredient to replace"
+    },
+    "toast": {
+      "saveSuccess": "Option recipe saved successfully",
+      "saveError": "Error saving option recipe"
+    }
+  },
+  "ingredientSuppliers": {
+    "title": "Suppliers",
+    "addSupplier": "Add Supplier",
+    "noSuppliers": "No suppliers linked to this ingredient",
+    "addFirstSupplier": "Add first supplier",
+    "noSuppliersAvailable": "No suppliers available. Create a supplier first in the Suppliers section.",
+    "saveFirst": "Save the ingredient first to link suppliers",
+    "preferred": "Preferred supplier",
+    "setPreferred": "Set as preferred",
+    "unavailable": "Unavailable",
+    "packageInfo": "{size} {unit} per package",
+    "packageUnits": {
+      "case": "Case",
+      "box": "Box",
+      "bag": "Bag",
+      "bottle": "Bottle",
+      "can": "Can",
+      "pallet": "Pallet",
+      "unit": "Unit"
+    },
+    "dialog": {
+      "addTitle": "Link Supplier",
+      "addDescription": "Add a supplier for this ingredient with pricing and availability information.",
+      "editTitle": "Edit Supplier Link",
+      "editDescription": "Update pricing and availability information for this supplier.",
+      "deleteTitle": "Unlink Supplier?",
+      "deleteDescription": "Are you sure you want to unlink \"{name}\" from this ingredient? The supplier will not be deleted, only its link to this ingredient.",
+      "deleteConfirm": "Unlink",
+      "cancel": "Cancel",
+      "saving": "Saving...",
+      "add": "Add",
+      "save": "Save",
+      "fields": {
+        "supplier": "Supplier",
+        "supplierPlaceholder": "Select supplier",
+        "costPerUnit": "Cost per {unit} (€)",
+        "packageSize": "Package size",
+        "packageUnit": "Package type",
+        "packageUnitPlaceholder": "Select type",
+        "packageCost": "Package cost (€)",
+        "supplierSku": "Supplier SKU",
+        "supplierSkuPlaceholder": "Product code",
+        "supplierProductName": "Product name",
+        "supplierProductNamePlaceholder": "Supplier's name for this product",
+        "leadTimeDays": "Lead time (days)",
+        "minimumOrderQuantity": "Minimum order",
+        "isAvailable": "Currently available",
+        "notes": "Notes",
+        "notesPlaceholder": "Additional notes about this supplier"
+      }
+    }
+  },
+  "quickStockAdd": {
+    "title": "Adjust Stock",
+    "description": "Record a delivery, waste or a stock count",
+    "ingredient": "Ingredient",
+    "currentStock": "Current Stock",
+    "adjustmentType": "Adjustment Type",
+    "quantity": "Quantity to Add",
+    "newStock": "New Stock",
+    "notes": "Notes (optional)",
+    "notesPlaceholder": "E.g.: Supplier delivery, restocking...",
+    "cancel": "Cancel",
+    "saving": "Saving...",
+    "addStock": "Add Stock",
+    "unitCost": "Purchase price per {unit} (€)",
+    "unitCostHint": "Optional. Updates the average cost of the ingredient and its recipes.",
+    "quantityWaste": "Quantity wasted",
+    "quantityCounted": "Quantity counted",
+    "stockCount": "Stock count",
+    "countHint": "Enter what is on the shelf now. The difference is saved as a correction.",
+    "wasteTooLarge": "Only {stock} {unit} in stock.",
+    "save": "Save"
+  },
+  "reports": {
+    "pageTitle": "Inventory Reports",
+    "pageDescription": "Analyze inventory performance with detailed charts and reports",
+    "noRestaurant": "Select a restaurant to view reports",
+    "exportCSV": "Export CSV",
+    "dateRange": {
+      "title": "Analysis Period",
+      "week": "Week",
+      "month": "Month"
+    },
+    "metrics": {
+      "totalValue": "Total Inventory Value",
+      "ingredients": "ingredients",
+      "avgPourCost": "Average Pour Cost",
+      "itemsWithRecipes": "items with recipes",
+      "lowMarginItems": "Low Margin Items",
+      "belowThreshold": "Below {threshold}% margin",
+      "wasteCost": "Waste Cost",
+      "incidents": "incidents"
+    },
+    "pourCost": {
+      "title": "Pour Cost Analysis",
+      "description": "Menu items ranked by pour cost percentage",
+      "noData": "No recipe data available",
+      "pourCostLabel": "Pour Cost",
+      "marginLabel": "Margin"
+    },
+    "valuation": {
+      "title": "Stock Valuation by Category",
+      "description": "Inventory value distribution across categories",
+      "noData": "No inventory data available",
+      "value": "Value"
+    },
+    "costTrend": {
+      "title": "Cost Trends",
+      "description": "Average ingredient cost changes over time",
+      "noData": "No cost history available",
+      "avgCost": "Avg. Cost"
+    },
+    "waste": {
+      "title": "Waste Report",
+      "description": "Waste costs by ingredient in the selected period",
+      "noData": "No waste data recorded",
+      "costLabel": "Cost",
+      "incidentsLabel": "Incidents"
+    },
+    "lowMargin": {
+      "title": "Low Margin Items",
+      "description": "Menu items with margin below {threshold}%",
+      "noItems": "No low margin items",
+      "noItemsDescription": "All menu items meet the {threshold}% margin threshold",
+      "table": {
+        "item": "Item",
+        "category": "Category",
+        "price": "Price",
+        "cost": "Cost",
+        "margin": "Margin",
+        "marginPercent": "Margin %"
+      }
+    },
+    "csv": {
+      "title": "Inventory Reports Export",
+      "generated": "Generated: {date}",
+      "period": "Period: {start} - {end}",
+      "valuation": "INVENTORY VALUATION",
+      "totalValue": "Total Value",
+      "totalIngredients": "Total Ingredients",
+      "category": "Category",
+      "value": "Value",
+      "percentage": "Percentage",
+      "pourCost": "POUR COST ANALYSIS",
+      "averagePourCost": "Average Pour Cost",
+      "item": "Item",
+      "price": "Price",
+      "cost": "Cost",
+      "pourCostPercent": "Pour Cost %",
+      "margin": "Margin",
+      "lowMargin": "LOW MARGIN ITEMS",
+      "marginPercent": "Margin %",
+      "notAvailable": "N/A",
+      "waste": "WASTE REPORT",
+      "totalWasteCost": "Total Waste Cost",
+      "totalIncidents": "Total Incidents",
+      "ingredient": "Ingredient",
+      "quantity": "Quantity",
+      "incidents": "Incidents"
+    }
+  }
+}

@@ -1,0 +1,209 @@
+{
+    "restaurant": {
+        "id": "sample-restaurant-1",
+        "name": "La Paella Valenciana",
+        "slug": "la-paella-valenciana",
+        "description": "Auténtica cocina mediterránea con especialidad en paellas tradicionales y mariscos frescos. Ambiente acogedor con vistas al mar.",
+        "address": "Calle del Mar, 45",
+        "city": "Valencia",
+        "phone": "+34 96 123 4567",
+        "logo_url": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGZvb2R8ZW58MHx8MHx8fDI%3D",
+        "vertical_banner": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0",
+        "is_active": true,
+        "is_public": true
+    },
+    "categories": [
+        {
+            "id": "cat-1",
+            "name": "Entrantes",
+            "description": "Deliciosos aperitivos para comenzar",
+            "is_active": true,
+            "sort_order": 1,
+            "items": [
+                {
+                    "id": "item-1",
+                    "name": "Pan con Tomate",
+                    "description": "Pan tostado con tomate rallado, aceite de oliva y sal",
+                    "price": 4.5,
+                    "image_url": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGZvb2R8ZW58MHx8MHx8fDI%3D",
+                    "is_available": true,
+                    "is_popular": true,
+                    "preparation_time": 5,
+                    "allergens": [
+                        "gluten",
+                        "sulphites",
+                        "nuts",
+                        "eggs",
+                        "crustaceans"
+                    ]
+                },
+                {
+                    "id": "item-2",
+                    "name": "Jamón Ibérico",
+                    "description": "Lonchas de jamón ibérico de bellota con pan cristal",
+                    "price": 18.0,
+                    "image_url": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGZvb2R8ZW58MHx8MHx8fDI%3D",
+                    "is_available": true,
+                    "is_popular": true,
+                    "preparation_time": 3,
+                    "allergens": [
+                        "gluten",
+                        "sulphites",
+                        "nuts",
+                        "eggs",
+                        "crustaceans"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "cat-2",
+            "name": "Paellas",
+            "description": "Nuestras especialidades de arroz",
+            "is_active": true,
+            "sort_order": 2,
+            "items": [
+                {
+                    "id": "item-3",
+                    "name": "Paella Valenciana",
+                    "description": "Arroz con pollo, conejo, judías verdes, garrofón y azafrán",
+                    "price": 22.0,
+                    "image_url": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGZvb2R8ZW58MHx8MHx8fDI%3D",
+                    "is_available": true,
+                    "is_popular": true,
+                    "preparation_time": 30,
+                    "allergens": ["gluten", "soy", "fish", "cereal", "mustard"]
+                },
+                {
+                    "id": "item-4",
+                    "name": "Paella de Mariscos",
+                    "description": "Arroz con langostinos, mejillones, almejas y calamar",
+                    "price": 26.0,
+                    "image_url": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGZvb2R8ZW58MHx8MHx8fDI%3D",
+                    "is_available": true,
+                    "preparation_time": 35,
+                    "allergens": [
+                        "crustaceans",
+                        "molluscs",
+                        "fish",
+                        "gluten",
+                        "milk"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "cat-3",
+            "name": "Postres",
+            "description": "Dulces tradicionales para terminar",
+            "is_active": true,
+            "sort_order": 3,
+            "items": [
+                {
+                    "id": "item-5",
+                    "name": "Crema Catalana",
+                    "description": "Postre tradicional con base de crema y azúcar caramelizado",
+                    "price": 6.5,
+                    "image_url": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGZvb2R8ZW58MHx8MHx8fDI%3D",
+                    "is_available": true,
+                    "preparation_time": 5,
+                    "allergens": ["milk", "eggs"]
+                }
+            ]
+        },
+        {
+            "id": "cat-4",
+            "name": "Bebidas",
+            "description": "Refrescos y bebidas alcohólicas",
+            "is_active": true,
+            "sort_order": 4,
+            "items": [
+                {
+                    "id": "item-6",
+                    "name": "Coca-Cola",
+                    "description": "Refresco clásico",
+                    "price": 2.5,
+                    "image_url": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGZvb2R8ZW58MHx8MHx8fDI%3D",
+                    "is_available": true,
+                    "preparation_time": 1,
+                    "allergens": []
+                },
+                {
+                    "id": "item-7",
+                    "name": "Agua Mineral",
+                    "description": "Agua pura y cristalina",
+                    "price": 1.5,
+                    "image_url": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGZvb2R8ZW58MHx8MHx8fDI%3D",
+                    "is_available": true,
+                    "preparation_time": 1,
+                    "allergens": []
+                }
+            ]
+        },
+        {
+            "id": "cat-5",
+            "name": "Carnes",
+            "description": "Carnes a la parrilla y guisos",
+            "is_active": true,
+            "sort_order": 5,
+            "items": [
+                {
+                    "id": "item-8",
+                    "name": "Cordero Asado",
+                    "description": "Cordero lechal asado con hierbas aromáticas",
+                    "price": 28.0,
+                    "image_url": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGZvb2R8ZW58MHx8MHx8fDI%3D",
+                    "is_available": true,
+                    "preparation_time": 45,
+                    "allergens": []
+                }
+            ]
+        },
+        {
+            "id": "cat-6",
+            "name": "Pescados",
+            "description": "Pescados frescos del mediterráneo",
+            "is_active": true,
+            "sort_order": 6,
+            "items": [
+                {
+                    "id": "item-9",
+                    "name": "Lubina a la Sal",
+                    "description": "Lubina fresca cocinada en costra de sal",
+                    "price": 24.0,
+                    "image_url": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGZvb2R8ZW58MHx8MHx8fDI%3D",
+                    "is_available": true,
+                    "preparation_time": 35,
+                    "allergens": ["fish"]
+                }
+            ]
+        },
+        {
+            "id": "cat-7",
+            "name": "Ensaladas",
+            "description": "Ensaladas frescas y saludables",
+            "is_active": true,
+            "sort_order": 7,
+            "items": [
+                {
+                    "id": "item-10",
+                    "name": "Ensalada Mediterránea",
+                    "description": "Lechuga, tomate, aceitunas, queso feta y aceite de oliva",
+                    "price": 12.0,
+                    "image_url": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGZvb2R8ZW58MHx8MHx8fDI%3D",
+                    "is_available": true,
+                    "preparation_time": 10,
+                    "allergens": ["milk"]
+                }
+            ]
+        }
+    ],
+    "dietaryOptions": [
+        { "id": "vegetarian", "label": "Vegetariano", "icon": "🌱" },
+        { "id": "vegan", "label": "Vegano", "icon": "🌿" },
+        { "id": "gluten-free", "label": "Sin Gluten", "icon": "🌾" },
+        { "id": "milk-free", "label": "Sin Lactosa", "icon": "🥛" },
+        { "id": "spicy", "label": "Picante", "icon": "🌶️" },
+        { "id": "popular", "label": "Popular", "icon": "⭐" }
+    ]
+}

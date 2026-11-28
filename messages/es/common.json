@@ -1,0 +1,103 @@
+{
+  "buttons": {
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "viewAll": "Ver Todos",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "add": "Añadir",
+    "create": "Crear",
+    "update": "Actualizar",
+    "close": "Cerrar",
+    "back": "Volver",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "confirm": "Confirmar",
+    "yes": "Sí",
+    "no": "No",
+    "reorder": "Ordenar"
+  },
+  "save": "Guardar",
+  "saving": "Guardando...",
+  "add": "Añadir",
+  "close": "Cerrar",
+  "error": "Error",
+  "people": "personas",
+  "existingSections": "Secciones Existentes",
+  "status": {
+    "pending": "Pendiente",
+    "accepted": "Aceptado",
+    "preparing": "Preparando",
+    "ready": "Listo",
+    "delivered": "Entregado",
+    "completed": "Completado",
+    "cancelled": "Cancelado",
+    "inProgress": "En Progreso",
+    "active": "Activo",
+    "inactive": "Inactivo"
+  },
+  "loading": {
+    "loading": "Cargando...",
+    "pleaseWait": "Por favor espera...",
+    "processing": "Procesando..."
+  },
+  "errors": {
+    "generic": "Ocurrió un error. Por favor intenta de nuevo.",
+    "networkError": "Error de red. Por favor verifica tu conexión.",
+    "unauthorized": "No estás autorizado para realizar esta acción.",
+    "notFound": "El recurso solicitado no fue encontrado.",
+    "validationError": "Por favor verifica tu entrada e intenta de nuevo."
+  },
+  "empty": {
+    "noData": "No hay datos disponibles",
+    "noResults": "No se encontraron resultados",
+    "noItems": "No se encontraron elementos",
+    "createFirst": "Crea tu primer elemento para comenzar"
+  },
+  "currency": {
+    "symbol": "€",
+    "format": "{amount}€"
+  },
+  "time": {
+    "justNow": "Justo ahora",
+    "min": "min",
+    "h": "h",
+    "d": "d"
+  },
+  "phonePlaceholder": "Número de teléfono",
+  "imageUpload": {
+    "dropProfile": "Arrastra una foto de perfil aquí o haz clic para seleccionar",
+    "dropImage": "Arrastra una imagen aquí o haz clic para seleccionar",
+    "invalidFile": "Por favor selecciona un archivo de imagen válido",
+    "fileTooLarge": "El archivo es demasiado grande. Máximo {max}MB",
+    "loadError": "Error al cargar la imagen para editar",
+    "processError": "Error al procesar la imagen recortada",
+    "profileAlt": "Foto de perfil",
+    "imageAlt": "Imagen subida",
+    "pendingUpload": "Pendiente de subir",
+    "loading": "Cargando...",
+    "editImage": "Editar imagen",
+    "removeImage": "Quitar imagen",
+    "editProfile": "Editar foto de perfil",
+    "cropProfile": "Recorta tu foto de perfil",
+    "cropImage": "Recorta tu imagen",
+    "editDescription": "Ajusta el recorte de la imagen y guarda los cambios",
+    "cropDescription": "Selecciona el área de la imagen que deseas usar",
+    "cropperHelp": "Usa la rueda del ratón o pellizca para ampliar. Arrastra con el ratón o el dedo, o usa las flechas del teclado, para mover la imagen dentro del área de recorte.",
+    "loadingImage": "Cargando imagen...",
+    "cancel": "Cancelar",
+    "saveChanges": "Guardar cambios",
+    "cropAndUse": "Recortar y usar",
+    "cropAndPrepare": "Recortar y preparar",
+    "selectedArea": "Área seleccionada: {size}",
+    "processing": "Procesando...",
+    "convertsToWebp": "Se convertirá a WebP",
+    "uploadsOnSave": "⚠️ La imagen se subirá cuando guardes el formulario"
+  },
+  "accountInactive": {
+    "title": "Cuenta Inactiva",
+    "message": "Tu cuenta ha sido desactivada. Por favor, contacta con el gerente o propietario del restaurante para reactivar tu cuenta.",
+    "contact": "Contactar Soporte",
+    "signOut": "Cerrar Sesión"
+  }
+}

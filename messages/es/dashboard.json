@@ -1,0 +1,127 @@
+{
+  "pageTitle": "Dashboard",
+  "pageDescription": "Vista general de tu restaurante",
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "register": "Caja",
+    "registerPOS": "TPV",
+    "closings": "Cierres",
+    "exits": "Salidas",
+    "entries": "Entradas",
+    "internalConsumption": "Consumo interno",
+    "orders": "Pedidos",
+    "menu": "Menú",
+    "products": "Productos",
+    "categories": "Categorías",
+    "menus": "Menús",
+    "tables": "Distribución",
+    "analytics": "Análisis",
+    "staff": "Personal",
+    "settings": "Configuración",
+    "restaurant": "Restaurante",
+    "payments": "Pagos",
+    "personalization": "Personalización",
+    "integrations": "Integraciones",
+    "subscription": "Suscripción",
+    "invoices": "Facturas",
+    "inventory": "Inventario",
+    "inventoryOverview": "Resumen",
+    "ingredients": "Ingredientes",
+    "stockAdjustments": "Movimientos de Stock",
+    "suppliers": "Proveedores",
+    "inventoryReports": "Informes",
+    "search": "Buscar...",
+    "searchTooltip": "Buscar (Ctrl+K)",
+    "back": "Volver",
+    "pinSidebar": "Fijar sidebar",
+    "unpinSidebar": "Hacer sidebar flotante",
+    "pinSidebarTooltip": "Fijar sidebar",
+    "unpinSidebarTooltip": "Hacer sidebar flotante",
+    "loading": "Cargando...",
+    "selectRestaurant": "Seleccionar Restaurante",
+    "noRestaurants": "No hay restaurantes",
+    "addRestaurant": "+ Añadir Restaurante",
+    "select": "Seleccionar",
+    "user": "Usuario",
+    "owner": "Propietario/a",
+    "admin": "Administrador/a",
+    "manager": "Gerente",
+    "employee": "Empleado/a",
+    "myProfile": "Mi Perfil",
+    "logout": "Cerrar Sesión"
+  },
+  "commandPalette": {
+    "searchPlaceholder": "Buscar páginas, acciones rápidas...",
+    "noResults": "No se encontraron resultados.",
+    "mainNavigation": "Navegación Principal",
+    "quickActions": "Acciones Rápidas",
+    "menu": "Menú",
+    "settings": "Configuración",
+    "addProduct": "Añadir Producto",
+    "createCategory": "Crear Categoría",
+    "addTable": "Añadir Mesa",
+    "newStaffMember": "Nuevo Miembro Staff",
+    "viewAnalytics": "Ver Analytics",
+    "myProfile": "Mi Perfil",
+    "restaurantSettings": "Configuración Restaurante",
+    "paymentSettings": "Configuración Pagos",
+    "personalization": "Personalización",
+    "integrations": "Integraciones",
+    "subscription": "Suscripción"
+  },
+  "kpis": {
+    "salesToday": "Ventas Hoy",
+    "activeOrders": "Pedidos Activos",
+    "occupiedTables": "Mesas Ocupadas"
+  },
+  "chartsTitle": "Análisis de Datos",
+  "charts": {
+    "revenue": {
+      "title": "Ingresos",
+      "description": "Ventas de los últimos 7 días"
+    },
+    "popularItems": {
+      "title": "Productos Populares",
+      "description": "Los más vendidos esta semana"
+    }
+  },
+  "timeRanges": {
+    "week": "Semana",
+    "month": "Mes",
+    "last7Days": "Últimos 7 días",
+    "lastMonth": "Último mes"
+  },
+  "recentOrders": {
+    "title": "Pedidos Recientes",
+    "description": "Últimos pedidos recibidos",
+    "viewAll": "Ver Todos",
+    "noOrders": "No hay pedidos recientes",
+    "columns": {
+      "order": "Pedido",
+      "customer": "Cliente",
+      "items": "Artículos",
+      "status": "Estado",
+      "time": "Tiempo",
+      "total": "Total"
+    }
+  },
+  "actionCards": {
+    "title": "Prepárate para empezar a recibir pedidos",
+    "loading": "Cargando acciones..."
+  },
+  "errors": {
+    "loadFailed": "Error al cargar las acciones"
+  },
+  "logoutDialog": {
+    "title": "¿Cerrar sesión?",
+    "description": "¿Estás seguro que quieres cerrar sesión? Tendrás que volver a iniciar sesión para acceder al panel.",
+    "cancel": "Cancelar",
+    "confirm": "Cerrar sesión"
+  },
+  "invoicingNotice": {
+    "text": "La facturación no está certificada (Verifactu, TicketBAI ni ningún otro sistema de factura electrónica). Eres responsable de cumplir tus obligaciones fiscales.",
+    "docs": "Lee sobre la facturación y tus responsabilidades",
+    "docsPath": "Consulta docs/self-hosting.md (Facturación) en el repositorio de Tasteo.",
+    "dismiss": "Cerrar"
+  }
+}

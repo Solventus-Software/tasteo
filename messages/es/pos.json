@@ -1,0 +1,63 @@
+{
+  "pageTitle": "POS System",
+  "pageDescription": "Gestión de pedidos en tiempo real",
+  "cashRegister": {
+    "totalDue": "A pagar",
+    "received": "Recibido",
+    "change": "Cambio",
+    "clear": "Limpiar",
+    "exact": "Exacto",
+    "bills": "Billetes",
+    "coins": "Monedas",
+    "tapToAddHoldToSubtract": "Toca para sumar, mantén pulsado para restar"
+  },
+  "noRestaurant": {
+    "title": "No hay restaurante seleccionado",
+    "description": "Selecciona un restaurante para acceder al POS"
+  },
+  "tables": {
+    "title": "Mesas del Restaurante",
+    "description": "Selecciona una mesa para gestionar pedidos",
+    "backToTables": "Volver a Mesas"
+  },
+  "tableView": {
+    "title": "Mesa",
+    "status": {
+      "available": "Disponible",
+      "occupied": "Ocupada",
+      "reserved": "Reservada",
+      "maintenance": "Mantenimiento"
+    },
+    "guests": "Comensales",
+    "orders": "Pedidos",
+    "activeOrders": "Pedidos Activos",
+    "noOrders": "No hay pedidos activos"
+  },
+  "menu": {
+    "title": "Menú",
+    "categories": "Categorías",
+    "items": "Artículos",
+    "search": "Buscar...",
+    "noResults": "No se encontraron artículos"
+  },
+  "cart": {
+    "title": "Carrito",
+    "empty": "El carrito está vacío",
+    "subtotal": "Subtotal",
+    "tax": "IVA",
+    "total": "Total",
+    "addToOrder": "Añadir al Pedido",
+    "clear": "Limpiar"
+  },
+  "actions": {
+    "back": "Volver",
+    "createOrder": "Crear Pedido",
+    "viewDetails": "Ver Detalles"
+  },
+  "success": {
+    "orderCreated": "Pedido creado exitosamente"
+  },
+  "errors": {
+    "createOrderFailed": "Error al crear pedido"
+  }
+}

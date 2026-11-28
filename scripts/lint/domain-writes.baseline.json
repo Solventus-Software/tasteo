@@ -1,0 +1,147 @@
+{
+  "convex/actionCards.ts": {
+    "delete": 2
+  },
+  "convex/categoryOptionGroups.ts": {
+    "delete": 11
+  },
+  "convex/clerkWebhook.ts": {
+    "status-write:status": 1
+  },
+  "convex/customers.ts": {
+    "insert:customers": 1
+  },
+  "convex/guestOrders.ts": {
+    "insert:orders": 1,
+    "insert:order_items": 1,
+    "insert:order_item_options": 1,
+    "insert:order_history": 1,
+    "insert:session_members": 1
+  },
+  "convex/ingredients.ts": {
+    "insert:ingredients": 1,
+    "insert:ingredient_cost_history": 1
+  },
+  "convex/items.ts": {
+    "delete": 8
+  },
+  "convex/lib/actionCardLifecycleHandlers.ts": {
+    "status-write:status": 3,
+    "delete": 2
+  },
+  "convex/lib/guestOrderMutationHandlers.ts": {
+    "status-write:payment_status": 1
+  },
+  "convex/lib/invoiceCore.ts": {
+    "insert:invoice_series": 1,
+    "insert:invoice_audit_log": 1
+  },
+  "convex/lib/invoiceHandlers.ts": {
+    "insert:invoice_audit_log": 2
+  },
+  "convex/lib/itemRecipeMutationHandlers.ts": {
+    "insert:item_recipes": 1,
+    "insert:item_recipe_items": 2,
+    "delete": 1
+  },
+  "convex/lib/menuCategoryMutationHandlers.ts": {
+    "delete": 2
+  },
+  "convex/lib/menuCourseMutationHandlers.ts": {
+    "delete": 4
+  },
+  "convex/lib/menuItemMutationHandlers.ts": {
+    "delete": 7
+  },
+  "convex/lib/menuStructuredMenuMutationHandlers.ts": {
+    "delete": 5
+  },
+  "convex/lib/menuTranslationMutationHandlers.ts": {
+    "delete": 4
+  },
+  "convex/lib/orderCore.ts": {
+    "delete": 2,
+    "insert:order_history": 1
+  },
+  "convex/lib/orderItemPaymentMutationHandlers.ts": {
+    "insert:order_items": 1,
+    "insert:order_item_options": 1,
+    "delete": 6
+  },
+  "convex/lib/orderLifecycleMutationHandlers.ts": {
+    "insert:orders": 1,
+    "insert:order_items": 1,
+    "insert:order_item_options": 1,
+    "delete": 6
+  },
+  "convex/lib/platformAdminLifecycleMutationHandlers.ts": {
+    "delete": 8,
+    "status-write:status": 1
+  },
+  "convex/lib/platformAdminModerationMutationHandlers.ts": {
+    "status-write:status": 1
+  },
+  "convex/lib/securityControls.ts": {
+    "status-write:status": 1
+  },
+  "convex/lib/sessionCheckoutHandlers.ts": {
+    "status-write:payment_status": 1
+  },
+  "convex/lib/sessionLifecycleHandlers.ts": {
+    "insert:session_members": 2
+  },
+  "convex/lib/sessionPayments.ts": {
+    "status-write:status": 1,
+    "status-write:payment_status": 1
+  },
+  "convex/lib/sessionSplitHandlers.ts": {
+    "insert:session_split_plans": 1,
+    "status-write:payment_status": 1
+  },
+  "convex/lib/sessionTableOperations.ts": {
+    "delete": 1
+  },
+  "convex/lib/staffInvitationHandlers.ts": {
+    "status-write:status": 7,
+    "delete": 2
+  },
+  "convex/lib/stripeWebhookHelpers.ts": {
+    "insert:customers": 1,
+    "status-write:status": 1
+  },
+  "convex/notifications.ts": {
+    "delete": 3
+  },
+  "convex/optionRecipes.ts": {
+    "insert:option_recipe_items": 2,
+    "delete": 1
+  },
+  "convex/platformTechnical.ts": {
+    "delete": 3
+  },
+  "convex/preparationZones.ts": {
+    "delete": 1
+  },
+  "convex/restaurantSettings.ts": {
+    "delete": 1
+  },
+  "convex/sections.ts": {
+    "delete": 1
+  },
+  "convex/storage.ts": {
+    "delete": 3
+  },
+  "convex/stripeWebhook.ts": {
+    "status-write:status": 2
+  },
+  "convex/suppliers.ts": {
+    "delete": 1
+  },
+  "convex/tables.ts": {
+    "insert:restaurant_tables": 1,
+    "delete": 1
+  },
+  "convex/users.ts": {
+    "delete": 2
+  }
+}

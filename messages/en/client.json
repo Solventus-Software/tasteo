@@ -1,0 +1,358 @@
+{
+  "landing": {
+    "viewMenu": "View Menu",
+    "leaveReview": "Leave a Google Review",
+    "poweredBy": "Powered by"
+  },
+  "itemOptions": {
+    "required": "Required",
+    "optional": "Optional",
+    "selectRange": "Select {min}-{max}",
+    "selectUpTo": "Select up to {max}",
+    "selectExactly": "Select {count}",
+    "selectAtLeast": "Select at least {min}",
+    "totalAdjustment": "Price adjustment",
+    "customizeSelection": "Customize your selection"
+  },
+  "itemModal": {
+    "quantity": "Quantity",
+    "addToOrder": "Add to order",
+    "completeRequiredOptions": "Complete required options",
+    "scanQRToOrder": "Scan QR to order",
+    "added": "Added!",
+    "popular": "Popular"
+  },
+  "publicOrders": {
+    "title": "My Orders",
+    "loading": "Loading orders...",
+    "total": "Total",
+    "orderSingle": "order",
+    "orderPlural": "orders",
+    "yourOrder": "Your order",
+    "tableNumber": "Table",
+  "orderNumber": "Order #{id}",
+  "items": "Ordered Items",
+  "breakdown": {
+    "subtotal": "Subtotal",
+    "tip": "Tip",
+    "total": "Total"
+  },
+  "pending": {
+    "pill": "Total to pay at restaurant"
+  },
+  "amountDue": {
+    "label": "PENDING TO PAY",
+    "paidFull": "PAID IN FULL"
+  },
+  "paySelected": "Pay {amount}",
+  "processing": "Processing...",
+  "paymentSuccess": {
+    "title": "Payment Successful",
+    "descriptionOne": "You've successfully paid for 1 order",
+    "descriptionMany": "You've successfully paid for {count} orders",
+    "amountPaid": "Amount Paid",
+    "close": "Close"
+  },
+  "paymentError": {
+    "title": "Payment Failed",
+    "failed": "Payment could not be processed. Please try again or use a different payment method.",
+    "close": "Close"
+  },
+  "floating": {
+    "label": "My",
+    "title": "Orders",
+    "history": "History",
+    "noOrders": "No orders"
+  },
+  "empty": {
+    "title": "No orders yet",
+    "description": "When you place your first order, it will appear here.",
+    "button": "Explore Menu"
+  },
+  "paymentStatus": {
+    "paid": "Paid",
+    "pending": "Pending",
+    "authorized": "Payment Authorized"
+  },
+  "orderStatus": {
+    "pending": "Pending",
+    "accepted": "Accepted",
+    "preparing": "Preparing",
+    "ready": "Ready",
+    "delivered": "Delivered",
+    "completed": "Completed",
+    "confirmed": "Confirmed",
+    "cancelled": "Cancelled"
+  },
+  "payment": {
+    "card": "Card",
+    "cash": "Cash",
+    "unknown": "Pending",
+    "link": "Link",
+    "paypal": "PayPal",
+    "apple_pay": "Apple Pay",
+    "google_pay": "Google Pay",
+    "revolut_pay": "Revolut Pay",
+    "klarna": "Klarna",
+    "affirm": "Affirm",
+    "afterpay_clearpay": "Afterpay",
+    "alipay": "Alipay",
+    "wechat_pay": "WeChat Pay",
+    "ideal": "iDEAL",
+    "sepa_debit": "SEPA Direct Debit",
+    "bancontact": "Bancontact",
+    "giropay": "Giropay",
+    "eps": "EPS",
+    "p24": "Przelewy24",
+    "sofort": "Sofort",
+    "cashapp": "Cash App",
+    "us_bank_account": "US Bank Account",
+    "bacs_debit": "Bacs Direct Debit",
+    "au_becs_debit": "BECS Direct Debit",
+    "acss_debit": "Pre-authorized debit",
+    "pix": "Pix",
+    "boleto": "Boleto",
+    "oxxo": "OXXO",
+    "konbini": "Konbini",
+    "paynow": "PayNow",
+    "promptpay": "PromptPay",
+    "grabpay": "GrabPay",
+    "fpx": "FPX",
+    "multibanco": "Multibanco",
+    "blik": "BLIK",
+    "mobilepay": "MobilePay",
+    "twint": "TWINT",
+    "zip": "Zip",
+    "swish": "Swish"
+  },
+  "confirmation": {
+    "title": "Order Confirmed!",
+    "subtitle": "Your order is being prepared. We'll notify you when it's ready.",
+    "details": "Order Details",
+    "backToMenu": "Back to Menu",
+    "viewOrders": "View My Orders",
+    "paymentStatus": "Payment Status:",
+    "confirmationSent": "Confirmation sent to:"
+  },
+  "dishesSelected": "dishes selected",
+  "optionsLabel": "options",
+  "selectedOptionsTitle": "Selected Options:"
+},
+  "filters": {
+    "searchPlaceholder": "Search dishes...",
+    "tabs": {
+      "popular": "POPULAR",
+      "menus": "MENUS"
+    },
+    "filterTypes": {
+      "dietary": "Dietary",
+      "allergens": "Allergens"
+    },
+    "moreInfo": "More information",
+    "clearAll": "Clear filters",
+    "searchLabel": "Search"
+  },
+  "publicCommon": {
+    "popular": "Popular",
+    "optionAvailable": "option",
+    "optionsAvailable": "options",
+    "oneOption": "1 option",
+    "multipleOptions": "{count} options",
+    "required": "Included",
+    "choose": "Pick",
+    "noOptionsAvailable": "No options available",
+    "addToCart": "Add to cart",
+    "addToOrder": "Add to order",
+    "addedToCart": "added to cart",
+    "added": "Added!",
+    "unavailable": "Unavailable",
+    "noCategoriesAvailable": "No categories available",
+    "noItemsInCategory": "No items available in this category",
+    "scanQRToOrder": "Scan QR to order",
+    "completeRequiredSelections": "Complete required selections",
+    "popularLoadError": "Error loading popular items",
+    "noPopularItems": "No popular items available"
+  },
+  "structuredMenu": {
+    "fixedMenu": "Complete menu",
+    "selectionMenu": "Your choice",
+    "specialMenu": "Special menu",
+    "dishesIncluded": "Includes",
+    "courseCount": "{count, plural, one {course} other {courses}}",
+    "allInclusive": "All inclusive",
+    "vegetarian": "Vegetarian",
+    "curated": "Curated",
+    "more": "More",
+    "noMenus": "No menus available"
+  },
+  "session": {
+    "modal": {
+      "title": "Active Tab Found",
+      "description": "Someone at this table already started an order.",
+      "linkedTable": "Joined with Table {tableNumber}",
+      "join": {
+        "title": "Join Their Order",
+        "description": "Share the bill with them by entering their session code",
+        "button": "Join Order",
+        "codeLabel": "Session Code",
+        "codePlaceholder": "Enter 4-digit code",
+        "codeRequired": "Please enter the session code",
+        "submit": "Join Now"
+      },
+      "startNew": {
+        "title": "Start Separate Tab",
+        "description": "Your own bill"
+      },
+      "processing": "Processing...",
+      "errors": {
+        "incorrectCode": "Incorrect code. Please try again.",
+        "tooManyAttempts": "Too many attempts. Please wait a moment and try again.",
+        "sessionInactive": "This session is no longer active.",
+        "joinFailed": "Failed to join session. Please try again."
+      }
+    },
+    "autoJoin": {
+      "title": "Joined table session",
+      "description": "Code: {code} · Sharing bill with your group",
+      "startNewTab": "Start new tab →",
+      "starting": "Starting...",
+      "startFailed": "Failed to start a new tab. Please try again."
+    },
+    "banner": {
+      "title": "Active session found",
+      "description": "Join your group or start a separate tab",
+      "viewOptions": "View Options"
+    },
+    "codeBanner": {
+      "label": "Table Code:"
+    }
+  },
+  "cart": {
+    "title": "Your order",
+    "orderSuccess": "Order sent successfully!",
+    "orderError": "Error creating order. Please try again.",
+    "sessionClosed": "This table's session has been closed. Orders can no longer be placed.",
+    "empty": {
+      "title": "Nothing ordered yet",
+      "description": "Add products to your cart to see them here.",
+      "button": "Explore the menu"
+    },
+    "summary": {
+      "subtotal": "Subtotal",
+      "tax": "VAT",
+      "total": "Total"
+    },
+    "buttons": {
+      "checkout": "Proceed to payment",
+      "sendOrder": "Send Order",
+      "processing": "Processing...",
+      "callWaiter": "Call waiter"
+    },
+    "floatingCart": {
+      "total": "Total",
+      "items": "Items",
+      "orders": "Orders",
+      "cartLabel": "{count, plural, =0 {Shopping cart} one {Shopping cart with # item} other {Shopping cart with # items}}",
+      "viewOrders": "View orders"
+    },
+    "cancellation": {
+      "orderSent": "Order sent!",
+      "cancelIn": "Cancel ({seconds}s)",
+      "orderCancelled": "Order cancelled",
+      "itemsRestored": "Items restored to cart",
+      "cancelFailed": "Could not cancel order"
+    }
+  },
+  "checkout": {
+    "title": "Checkout",
+    "backButton": "Back",
+    "total": "Total",
+    "item": "item",
+    "items": "items",
+    "addEmail": "Add email",
+    "addTip": "Add tip",
+    "tip": "Tip",
+    "other": "Other",
+    "emptyCart": "Your cart is empty",
+    "processing": "Processing...",
+    "placeOrder": "Place order",
+    "noPaymentMethods": "The restaurant is not taking payments right now. Please ask the staff.",
+    "orderSummary": {
+      "title": "Order summary",
+      "subtotal": "Subtotal",
+      "tax": "VAT included",
+      "total": "Total",
+      "products": "products"
+    },
+    "paymentInfo": {
+      "title": "Payment information",
+      "preparingPayment": "Preparing payment...",
+      "errorPreparingPayment": "Error preparing payment",
+      "tryAgain": "Try again"
+    },
+    "form": {
+      "paymentMethod": "Payment method",
+      "billingAddress": "Billing address (optional)",
+      "processing": "Processing payment...",
+      "payNow": "Pay now",
+      "termsNotice": "By completing your order, you accept our terms of service.",
+      "securityNotice": "Your payment information is protected with SSL encryption."
+    },
+    "buttons": {
+      "pedir": "Order",
+      "creatingOrder": "Creating order...",
+      "processing": "Processing...",
+      "pay": "Pay",
+      "close": "Close"
+    },
+    "paymentElement": {
+      "payWithCash": "Pay with cash later",
+      "cash": "Cash",
+      "withCashLater": "with Cash Later",
+      "orPayWithCard": "or pay with card",
+      "orPayWithCashLater": "or pay with cash later",
+      "cashDescription": "Pay with cash at the restaurant",
+      "cashDescriptionDetail": "You'll pay when the bill arrives. No charge now.",
+      "confirmCashOrder": "Confirm Order",
+      "orderConfirmed": "Order Confirmed!",
+      "loadingPayment": "Loading payment options...",
+      "errorCreating": "Error creating payment",
+      "confirm": "Confirm",
+      "paymentSuccessful": "Payment Successful!",
+      "redirecting": "Redirecting...",
+      "guaranteedSafe": "Guaranteed",
+      "safeSecure": "safe & secure",
+      "checkout": "checkout"
+    },
+    "security": {
+      "securePayment": "Secure payment",
+      "protectedByStripe": "Protected by Stripe",
+      "instantPayment": "Instant payment",
+      "dataProtected": "Data protected"
+    },
+    "securePayment": "Secure payment",
+    "errors": {
+      "noItems": "No products in cart",
+      "noItemsDescription": "Add some products before proceeding to checkout.",
+      "backToMenu": "Back to menu",
+      "unexpectedError": "An unexpected error occurred. Please try again.",
+      "sessionClosedTitle": "Session closed",
+      "sessionClosedDescription": "This table's session has been closed. Orders can no longer be placed.",
+      "sessionClosed": "This table's session has been closed."
+    }
+  },
+  "payment": {
+    "success": {
+      "title": "Payment Completed!",
+      "description": "Your order has been processed successfully. The restaurant staff will be notified.",
+      "sessionNumber": "Session number:",
+      "backToMenu": "Back to Menu"
+    },
+    "canceled": {
+      "title": "Payment Canceled",
+      "description": "No charge was made. You can try payment again when ready.",
+      "backToMenu": "Back to Menu"
+    }
+  }
+}
+

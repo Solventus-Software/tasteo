@@ -1,0 +1,12 @@
+{
+  "title": "Administración de Plataforma",
+  "overview": "Resumen",
+  "restaurants": "Restaurantes",
+  "users": "Usuarios",
+  "invites": "Invitaciones de clientes",
+  "admins": "Administradores",
+  "goToDashboard": "Ir al Dashboard",
+  "signOut": "Cerrar sesión",
+  "accessDenied": "No tienes acceso a esta sección.",
+  "loading": "Cargando panel de administración..."
+}

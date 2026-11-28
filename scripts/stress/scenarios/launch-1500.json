@@ -1,0 +1,95 @@
+{
+  "restaurantSlug": "REPLACE_WITH_RESTAURANT_SLUG",
+  "languageCode": "es",
+  "durationSeconds": 3600,
+  "guestArrivalRatePerSecond": 0.12,
+  "maxConcurrentGuestFlows": 150,
+  "qrTokens": [
+    "REPLACE_WITH_TABLE_QR_TOKEN_1",
+    "REPLACE_WITH_TABLE_QR_TOKEN_2",
+    "REPLACE_WITH_TABLE_QR_TOKEN_3",
+    "REPLACE_WITH_TABLE_QR_TOKEN_4",
+    "REPLACE_WITH_TABLE_QR_TOKEN_5",
+    "REPLACE_WITH_TABLE_QR_TOKEN_6",
+    "REPLACE_WITH_TABLE_QR_TOKEN_7",
+    "REPLACE_WITH_TABLE_QR_TOKEN_8",
+    "REPLACE_WITH_TABLE_QR_TOKEN_9",
+    "REPLACE_WITH_TABLE_QR_TOKEN_10"
+  ],
+  "flowMix": {
+    "orderingShare": 0.75,
+    "menuOnlyShare": 0.2,
+    "staffCreatedShare": 0.05,
+    "cardPaymentShare": 0.7,
+    "itemOptionsLookupShare": 0.5,
+    "optionalOptionSelectionShare": 0.4
+  },
+  "orderProfile": {
+    "ordersPerGuestMin": 3,
+    "ordersPerGuestMax": 9,
+    "itemsPerOrderMin": 1,
+    "itemsPerOrderMax": 3,
+    "quantityPerItemMin": 1,
+    "quantityPerItemMax": 2,
+    "tipAmountRangeCents": [
+      0,
+      350
+    ]
+  },
+  "thinkTimeMs": {
+    "betweenOrders": [
+      15000,
+      45000
+    ],
+    "betweenScreenActions": [
+      400,
+      2200
+    ]
+  },
+  "pos": {
+    "enabled": true,
+    "clients": 5,
+    "pollEveryMs": 2500,
+    "fullOrdersEveryIterations": 8,
+    "ordersLightweightLimit": 100,
+    "ordersFullLimit": 50,
+    "staffJwtEnv": "STRESS_STAFF_JWT",
+    "adminKeyEnv": "CONVEX_DEPLOY_KEY"
+  },
+  "lifecycle": {
+    "enabled": true,
+    "runForOrderShare": 0.95,
+    "paymentTiming": "after_completion",
+    "stepDelayMs": [
+      1200,
+      6500
+    ],
+    "failFlowOnError": true,
+    "allowWithAdminAuth": false
+  },
+  "cacheSimulation": {
+    "enabled": true,
+    "restaurantHitRate": 0.85,
+    "menuHitRate": 0.8,
+    "structuredMenusHitRate": 0.8,
+    "hitLatencyMs": [
+      5,
+      30
+    ]
+  },
+  "media": {
+    "imageLoad": {
+      "enabled": true,
+      "requestsPerFlowMin": 2,
+      "requestsPerFlowMax": 7,
+      "browserCacheHitRate": 0.78,
+      "fetchMethod": "GET",
+      "timeoutMs": 5000,
+      "fetchSampleRate": 1
+    }
+  },
+  "report": {
+    "outputDir": "reports/stress",
+    "includeMarkdown": true
+  }
+}

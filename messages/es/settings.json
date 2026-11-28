@@ -1,0 +1,733 @@
+{
+  "payments": {
+    "title": "Configuración de Pedidos y Pagos",
+    "description": "Gestiona cómo los clientes pueden realizar pedidos y pagos en tu restaurante",
+    "orders": {
+      "title": "Pedidos",
+      "canOrder": {
+        "label": "Permitir Pedidos",
+        "description": "Los clientes pueden hacer pedidos desde el menú público",
+        "tooltip": "Cuando está activado, los clientes pueden realizar pedidos online. El menú siempre es visible, este toggle solo controla el sistema de pedidos."
+      },
+      "skipDelivered": {
+        "label": "Saltar Confirmación de Entrega",
+        "description": "Los pedidos pasan directamente de 'Listo' a 'Completado' o al pago",
+        "tooltip": "Cuando está activado, la caja no requiere marcar como 'Entregado'. Los pedidos van de 'Listo' directamente a 'Completado' (si pagado) o al pago."
+      },
+      "autoSend": {
+        "label": "Autoenviar pedidos",
+        "description": "Los artículos añadidos se envían automáticamente sin pulsar confirmar",
+        "tooltip": "Cuando está activado, no hace falta usar el botón Confirmar. El sistema envía el pedido automáticamente tras añadir artículos."
+      },
+      "tableSessionBillMode": {
+        "label": "Vista de cuenta de sesión",
+        "description": "Elige cómo se muestra la cuenta de una sesión de mesa al cobrar o imprimir la cuenta.",
+        "tooltip": "Pedidos separados mantiene cada pedido por separado. Cuenta unificada combina todos los pedidos de la sesión en una sola cuenta.",
+        "separateOrders": "Pedidos separados",
+        "combinedBill": "Cuenta unificada"
+      }
+    },
+    "paymentMethods": {
+      "title": "Métodos de Pago",
+      "requiresOrders": "Requiere pedidos activados",
+      "disabledNotice": "Los métodos de pago solo están disponibles cuando los pedidos están activados. Activa 'Permitir Pedidos' arriba para configurar los métodos de pago.",
+      "payFromTable": {
+        "label": "Pago desde Mesa",
+        "description": "Activa pago online desde mesa",
+        "tooltip": "Permite que los clientes paguen digitalmente desde su móvil usando el código QR de la mesa."
+      },
+      "creditCard": {
+        "label": "Tarjeta de Crédito/Débito",
+        "description": "Acepta pagos online con tarjeta"
+      },
+      "cash": {
+        "label": "Pagar Después",
+        "description": "Permite que los clientes paguen en el restaurante después de comer",
+        "tooltip": "Los clientes pueden pagar después de comer usando cualquier método: efectivo, tarjeta o pago digital en el restaurante."
+      }
+    },
+    "stripe": {
+      "title": "Procesador de Pagos",
+      "description": "Stripe procesa pagos con tarjeta de forma segura. Configura tu cuenta para recibir transferencias directas.",
+      "connect": {
+        "title": "Conectar con Stripe",
+        "description": "Crea tu cuenta de Stripe para empezar a aceptar pagos online de forma segura",
+        "button": "Conectar con Stripe",
+        "connecting": "Conectando..."
+      },
+      "status": {
+        "configuration": "Configuración",
+        "acceptPayments": "Aceptar Pagos",
+        "receivePayments": "Recibir Pagos",
+        "completed": "Completada",
+        "pending": "Pendiente",
+        "active": "Activo",
+        "inactive": "Inactivo"
+      },
+      "requirements": {
+        "title": "Completar información",
+        "description": "Hay {count} campo(s) pendientes que necesitan completarse."
+      },
+      "setup": {
+        "title": "Configurar Cuenta",
+        "description": "Completa tu perfil de Stripe para activar los pagos",
+        "button": "Completar Configuración",
+        "loading": "Cargando..."
+      },
+      "complete": {
+        "title": "Todo listo",
+        "description": "Tu cuenta está configurada y puedes aceptar pagos",
+        "button": "Abrir Dashboard"
+      },
+      "loading": "Cargando información de pagos..."
+    },
+    "confirmDisable": "⚠️ Al desactivar los pedidos, también se desactivarán todos los métodos de pago.\n\n¿Estás seguro de que deseas continuar?",
+    "success": {
+      "updated": "Configuración actualizada correctamente",
+      "ordersDisabled": "Pedidos y métodos de pago desactivados"
+    },
+    "error": {
+      "update": "Error al actualizar la configuración"
+    },
+    "saving": "Guardando...",
+    "save": "Guardar Cambios"
+  },
+  "operatingHours": {
+    "title": "Horarios de Apertura",
+    "description": "Configura los horarios de apertura para cada día de la semana. Usa las plantillas rápidas para empezar.",
+    "days": {
+      "monday": "Lunes",
+      "tuesday": "Martes",
+      "wednesday": "Miércoles",
+      "thursday": "Jueves",
+      "friday": "Viernes",
+      "saturday": "Sábado",
+      "sunday": "Domingo"
+    },
+    "daysShort": {
+      "mon": "Lun",
+      "tue": "Mar",
+      "wed": "Mié",
+      "thu": "Jue",
+      "fri": "Vie",
+      "sat": "Sáb",
+      "sun": "Dom"
+    },
+    "status": {
+      "closed": "Cerrado",
+      "24hours": "24h",
+      "notConfigured": "Sin configurar"
+    },
+    "labels": {
+      "closed": "Cerrado",
+      "daySchedule": "Horarios por Día",
+      "weekdays": "Lunes a Viernes",
+      "typical": "Restaurante Típico",
+      "close": "Cerrar",
+      "quickTemplates": "Plantillas Rápidas",
+      "show": "Mostrar",
+      "hide": "Ocultar",
+      "clearAll": "Limpiar Todo",
+      "allDay": "24 Horas",
+      "openTime": "Hora de Apertura",
+      "closeTime": "Hora de Cierre"
+    },
+    "templates": {
+      "weekdays": "Lunes a Viernes",
+      "typical": {
+        "name": "Restaurante Típico",
+        "description": "12:00 - 23:00 todos los días"
+      },
+      "allDay": {
+        "description": "Abierto todo el día",
+        "name": "24 Horas"
+      },
+      "weekends": "Fines de Semana"
+    },
+    "buttons": {
+      "save": "Guardar Horarios",
+      "saving": "Guardando horarios..."
+    },
+    "success": "Horarios actualizados correctamente",
+    "noRestaurant": "No hay restaurante seleccionado"
+  },
+  "languages": {
+    "title": "Idiomas y Traducciones",
+    "description": "Configura los idiomas disponibles para tu menú",
+    "available": "Idiomas Disponibles",
+    "availableDescription": "Activa los idiomas que deseas y selecciona cuál será el predeterminado",
+    "setDefault": "Establecer",
+    "default": "Predeterminado",
+    "note": {
+      "title": "Nota:",
+      "description": "Una vez activados los idiomas, podrás añadir traducciones a tus categorías, productos y menús desde sus respectivos formularios de edición. Las traducciones son opcionales y se mostrarán automáticamente según el idioma del cliente."
+    },
+    "buttons": {
+      "save": "Guardar Idiomas",
+      "saving": "Guardando cambios de idioma..."
+    },
+    "success": "Configuración de idiomas actualizada",
+    "loading": "Cargando...",
+    "error": {
+      "load": "No se pudo cargar la información del restaurante",
+      "update": "Error al actualizar la configuración de idiomas",
+      "noRestaurant": "No hay restaurante seleccionado",
+      "cannotDisableDefault": "No puedes desactivar el idioma predeterminado",
+      "mustHaveOne": "Debe haber al menos un idioma activo"
+    }
+  },
+  "restaurant": {
+    "tabs": {
+      "info": "Información",
+      "fiscal": "Datos Fiscales",
+      "hours": "Horarios",
+      "language": "Idioma",
+      "inventory": "Inventario"
+    },
+    "info": {
+      "title": "Información del Restaurante",
+      "description": "Configura los datos básicos de tu restaurante",
+      "name": "Nombre del Restaurante",
+      "namePlaceholder": "Nombre del restaurante",
+      "nameHelper": "Este nombre aparecerá en tu menú digital y recibos",
+      "slug": "Slug del Restaurante",
+      "slugPlaceholder": "slug-del-restaurante",
+      "slugHelper": "URL única para tu menú digital: {host}/{slug}",
+      "descriptionLabel": "Descripción",
+      "descriptionPlaceholder": "Descripción del restaurante",
+      "descriptionHelper": "Breve descripción que verán tus clientes",
+      "phone": "Teléfono",
+      "phonePlaceholder": "Teléfono de contacto",
+      "phoneHelper": "Los clientes podrán contactarte en este número",
+      "email": "Email",
+      "emailPlaceholder": "Email de contacto",
+      "emailHelper": "Recibirás notificaciones en este email",
+      "website": "Sitio Web",
+      "websitePlaceholder": "Sitio web",
+      "websiteHelper": "Tu página web o redes sociales",
+      "slugExample": "tu-restaurante"
+    },
+    "address": {
+      "title": "Dirección",
+      "description": "Configura la ubicación del restaurante",
+      "label": "Dirección",
+      "placeholder": "Dirección completa",
+      "addressHelper": "La dirección se muestra a clientes para ubicar tu restaurante",
+      "city": "Ciudad",
+      "cityPlaceholder": "Ciudad",
+      "province": "Provincia",
+      "provincePlaceholder": "Provincia",
+      "postalCode": "Código Postal",
+      "postalCodePlaceholder": "Código postal",
+      "country": "País",
+      "countryPlaceholder": "Selecciona un país",
+      "countries": {
+        "ES": "España",
+        "FR": "Francia",
+        "IT": "Italia",
+        "PT": "Portugal"
+      }
+    },
+    "required": "*",
+    "buttons": {
+      "save": "Guardar Cambios",
+      "saving": "Guardando..."
+    },
+    "autoSave": "Guardando cambios...",
+    "success": "Configuración del restaurante actualizada",
+    "error": "Error al actualizar la configuración del restaurante",
+    "errorSaving": "Error guardando: {sections}",
+    "noRestaurant": {
+      "title": "No hay Restaurante Seleccionado",
+      "description": "Por favor, selecciona un Restaurante desde el dropdown en la cabecera para acceder a su configuración."
+    },
+    "notFound": {
+      "title": "Restaurante no Encontrado",
+      "description": "El Restaurante seleccionado no pudo ser cargado. Por favor, intenta seleccionar un Restaurante diferente."
+    },
+    "validation": {
+      "nameRequired": "El nombre es requerido",
+      "slugRequired": "El slug es requerido",
+      "addressRequired": "La dirección es requerida",
+      "cityRequired": "La ciudad es requerida",
+      "postalCodeRequired": "El código postal es requerido",
+      "countryRequired": "El país es requerido",
+      "emailInvalid": "Email inválido",
+      "urlInvalid": "URL inválida"
+    }
+  },
+  "page": {
+    "title": "Configuración",
+    "description": "Gestiona la configuración de {name}",
+    "noRestaurant": {
+      "title": "Ningún restaurante seleccionado",
+      "description": "Selecciona un restaurante en el menú para acceder a su configuración."
+    }
+  },
+  "personalization": {
+    "title": "Logo del Restaurante",
+    "logo": {
+      "title": "Logo del Restaurante",
+      "description": "Sube el logo de tu restaurante. Se recomienda una imagen cuadrada.",
+      "label": "Logo",
+      "placeholder": "Arrastra el logo aquí o haz clic para seleccionar"
+    },
+    "coverImage": {
+      "title": "Imagen de Portada",
+      "description": "Sube una imagen de portada para tu restaurante. Se recomienda una imagen horizontal.",
+      "label": "Imagen de Portada",
+      "placeholder": "Arrastra la imagen de portada aquí o haz clic para seleccionar"
+    },
+    "buttons": {
+      "save": "Guardar Cambios",
+      "saving": "Guardando..."
+    },
+    "pendingUploads": "{count} imagen(es) pendiente(s) de subir",
+    "pendingDeletions": "{count} imagen(es) pendiente(s) de eliminar",
+    "saving": "Guardando cambios...",
+    "success": "Configuración de personalización actualizada",
+    "error": {
+      "noRestaurant": "No hay restaurante seleccionado",
+      "update": "Error al actualizar la configuración de personalización"
+    },
+    "noRestaurant": {
+      "title": "No hay Restaurante Seleccionado",
+      "description": "Por favor, selecciona un Restaurante desde el dropdown en la cabecera para acceder a su configuración."
+    },
+    "notFound": {
+      "title": "Restaurante no Encontrado",
+      "description": "El Restaurante seleccionado no pudo ser cargado. Por favor, intenta seleccionar un Restaurante diferente."
+    },
+    "brandColor": {
+      "title": "Color de marca",
+      "description": "Lo usan la portada de tu carta y sus botones. Déjalo vacío para mantener los colores de Tasteo.",
+      "label": "Color de marca",
+      "reset": "Usar colores de Tasteo",
+      "invalid": "Escribe un color como #c8413a.",
+      "preview": "Vista previa",
+      "sampleDish": "Paella de la casa",
+      "sampleButton": "Añadir al pedido",
+      "adjusted": "Lo hemos ajustado un poco para que el texto se lea bien y quede bien en el móvil.",
+      "kept": "Tu color se usa tal cual.",
+      "none": "Tu carta usa los colores de Tasteo."
+    },
+    "menuQr": {
+      "title": "Tu carta pública",
+      "description": "Comparte este enlace o imprime el QR para las mesas, el escaparate o los flyers.",
+      "linkLabel": "Enlace de la carta",
+      "copy": "Copiar enlace",
+      "copied": "Enlace copiado",
+      "copyFailed": "No se ha podido copiar el enlace",
+      "open": "Abrir carta",
+      "download": "Descargar QR",
+      "qrAlt": "Código QR de la carta de {name}"
+    }
+  },
+  "integrations": {
+    "comingSoon": "Próximamente",
+    "importExport": {
+      "title": "Importar/Exportar",
+      "description": "Gestiona datos del restaurante",
+      "importMenu": "Importar Menú",
+      "exportData": "Exportar Datos",
+      "fullBackup": "Backup Completo",
+      "lastBackup": "Último Backup",
+      "availableSoon": "Próximamente"
+    },
+    "title": "Integraciones",
+    "description": "Conecta tu restaurante con las mejores plataformas. Estas integraciones estarán disponibles próximamente.",
+    "google": {
+      "name": "Google My Business",
+      "description": "Sincroniza reseñas y horarios"
+    },
+    "tripadvisor": {
+      "name": "TripAdvisor",
+      "description": "Gestiona reseñas y respuestas"
+    },
+    "deliveroo": {
+      "name": "Deliveroo",
+      "description": "Gestiona pedidos de delivery"
+    },
+    "thefork": {
+      "name": "TheFork",
+      "description": "Gestiona reservas y reseñas"
+    },
+    "deliveryServices": {
+      "title": "Servicios de Delivery",
+      "glovo": "Glovo",
+      "ubereats": "UberEats",
+      "justeat": "JustEat"
+    }
+  },
+  "billing": {
+    "currentPlan": {
+      "title": "Plan Actual",
+      "trial": {
+        "active": "Período de prueba gratuito activo",
+        "ends": "Tu prueba gratuita de 5 días finaliza el {date}. No se te cobrará hasta entonces.",
+        "price": "Prueba gratis",
+        "duringTrial": "durante prueba",
+        "trialEnd": "Fin de prueba"
+      },
+      "active": "Plan Actual",
+      "renews": "Se renueva el {date}",
+      "manage": "Gestionar Suscripción",
+      "perMonth": "por mes",
+      "perYear": "por año",
+      "nextBilling": "Próxima facturación",
+      "status": {
+        "active": "Activo",
+        "trialing": "Prueba",
+        "label": "Estado"
+      }
+    },
+    "invoices": {
+      "view": "Ver Facturas"
+    },
+    "plans": {
+      "title": "Planes de Suscripción",
+      "description": "Elige el plan que mejor se adapte a las necesidades de tu negocio",
+      "monthly": "Mensual",
+      "yearly": "Anual",
+      "discount": "-25%",
+      "current": "Tu Plan Actual",
+      "select": "Seleccionar Plan",
+      "upgrade": "Actualizar",
+      "downgrade": "Degradar",
+      "processing": "Procesando...",
+      "billedAnnually": "facturado anualmente",
+      "perMonth": "/ mes",
+      "perRestaurant": "Por restaurante",
+      "trialEligible": "Comenzar Prueba Gratis de 5 Días",
+      "changePlan": "Cambiar Plan",
+      "startNow": "Comenzar Ahora",
+      "noCommitment": "Sin compromiso. Cancela cuando quieras.",
+      "recommended": "Recomendado",
+      "proIncludes": "Todo lo de Basic, más:",
+      "downgradeHelper": "Mantendrás tu plan actual hasta el final del periodo",
+      "noPlansAvailable": "No hay planes de suscripción disponibles",
+      "syncing": "Sincronizando planes...",
+      "syncFromStripe": "Sincronizar desde Stripe"
+    },
+    "downgrade": {
+      "title": "No puedes cambiar de plan todavía",
+      "description": "Tu uso actual de recursos excede los límites del plan seleccionado. Por favor, reduce lo siguiente antes de cambiar:",
+      "resources": {
+        "products": "Productos",
+        "staff": "Personal",
+        "tables": "Mesas",
+        "menus": "Menús"
+      },
+      "violation": "Tienes {current}, pero el límite es {limit}. Elimina {excess} para continuar.",
+      "cancel": "Cancelar",
+      "manage": "Gestionar Recursos"
+    },
+    "features": {
+      "transactionFee": "2.0% + 0.25€ fijo por transacción",
+      "transactionFeeBasic": "2.6% + 0.30€ fijo por transacción",
+      "unlimitedProducts": "Productos ilimitados",
+      "unlimitedDigitalMenu": "Menú digital ilimitado",
+      "upTo50Products": "Hasta 50 productos por menú",
+      "customQRCodes": "Códigos QR personalizados",
+      "basicOrderManagement": "Gestión de pedidos básica",
+      "basicDashboard": "Panel de control básico",
+      "emailSupport": "Soporte por email",
+      "advancedAnalytics": "Analytics avanzados",
+      "customReports": "Reportes personalizados",
+      "tableManagement": "Gestión de mesas",
+      "staffManagement": "Gestión de personal",
+      "unlimitedIntegrations": "Integraciones ilimitadas",
+      "prioritySupport": "Soporte prioritario 24/7"
+    },
+    "success": {
+      "checkout": "Redirigiendo al checkout...",
+      "changed": "Plan cambiado correctamente"
+    },
+    "error": {
+      "checkout": "Error al procesar la suscripción. Por favor, inténtalo de nuevo.",
+      "portal": "Error al abrir el portal de facturación. Por favor, inténtalo de nuevo."
+    },
+    "faq": {
+      "title": "Preguntas Frecuentes",
+      "description": "Información sobre facturación y cambios de plan",
+      "trial": {
+        "question": "¿Qué incluye el período de prueba gratuito de 5 días?",
+        "intro": "Todas las suscripciones nuevas incluyen 5 días de prueba completamente gratuitos.",
+        "during": {
+          "title": "Durante la prueba:",
+          "items": {
+            "fullAccess": "Acceso completo a todas las funciones de tu plan elegido",
+            "noPayment": "No se requiere pago hasta que finalice la prueba",
+            "cancelAnytime": "Puedes cancelar en cualquier momento sin cargos"
+          }
+        },
+        "after": {
+          "title": "Al finalizar la prueba:",
+          "items": {
+            "autoCharge": "Si no cancelas, se cargará automáticamente el precio del plan",
+            "billingStarts": "El ciclo de facturación comienza desde el día que termina la prueba",
+            "emailReminder": "Recibirás un correo antes del fin de la prueba"
+          }
+        },
+        "example": {
+          "title": "Ejemplo:",
+          "items": {
+            "start": "1 Nov 2025: Inicias prueba de Pro Mensual (€159/mes)",
+            "trialPeriod": "1-6 Nov 2025: Periodo de prueba - 0 €",
+            "firstCharge": "6 Nov 2025: Primer cobro - €159",
+            "nextCharge": "6 Dic 2025: Siguiente cobro - €159"
+          }
+        }
+      },
+      "annualUpgrade": {
+        "question": "¿Cómo funciona el cobro si actualizo de Basic Anual a Pro Anual a mitad de año?",
+        "example": {
+          "title": "Ejemplo:",
+          "items": {
+            "start": "1 Nov 2025: Contratas Basic Anual por €659 (válido hasta 1 Nov 2026)",
+            "upgrade": "1 May 2026: Decides actualizar a Pro Anual (han pasado 6 meses)"
+          }
+        },
+        "immediateCharge": {
+          "title": "Cobro inmediato el 1 de Mayo:",
+          "proCost": "Costo de Pro para 6 meses restantes: €806.07",
+          "basicCredit": "Menos crédito de Basic no usado: -€332.21",
+          "total": "Total a pagar: €473.86"
+        },
+        "nextCharge": {
+          "title": "Siguiente cobro:",
+          "text": "1 Nov 2026: €1,599 por el siguiente año completo de Pro Anual"
+        },
+        "note": "Solo pagas la diferencia prorrateada. No se te cobra el año completo por adelantado."
+      },
+      "monthlyUpgrade": {
+        "question": "¿Cómo funciona el cobro si actualizo de Basic Mensual a Pro Mensual a mitad de mes?",
+        "example": {
+          "title": "Ejemplo:",
+          "items": {
+            "start": "1 Abr 2026: Se te cobra €69 por Basic Mensual (válido 1 Abr - 1 May)",
+            "upgrade": "8 Abr 2026: Decides actualizar a Pro Mensual (quedan 23 días del mes)"
+          }
+        },
+        "immediateCharge": {
+          "title": "Cobro inmediato el 8 de Abril:",
+          "proCost": "Costo de Pro para 23 días restantes: €137.23",
+          "basicCredit": "Menos crédito de Basic no usado: -€52.90",
+          "total": "Total a pagar: €84.33"
+        },
+        "nextCharges": {
+          "title": "Siguientes cobros:",
+          "text": "1 May 2026 y cada mes: €179 por Pro Mensual"
+        },
+        "note": "Tu ciclo de facturación se mantiene el día 1 de cada mes."
+      },
+      "downgrade": {
+        "question": "¿Qué pasa si cambio a un plan más económico?",
+        "whenDowngrading": {
+          "title": "Al bajar de plan:",
+          "items": {
+            "immediate": "El cambio se aplica inmediatamente",
+            "credit": "El tiempo no utilizado de tu plan actual se convierte en crédito",
+            "creditUsage": "Ese crédito paga tus próximas facturas del nuevo plan"
+          }
+        },
+        "example": {
+          "title": "Ejemplo:",
+          "scenario": "Si estás en Pro Anual (€1,599 pagado hasta 1 Nov 2026) y cambias a Basic Mensual (€69/mes) el 10 Dic 2025:",
+          "items": {
+            "immediate": "Cambias inmediatamente a Basic Mensual",
+            "credit": "Crédito por tiempo no usado de Pro: ~€1,436",
+            "creditMonths": "Este crédito paga aproximadamente 21 meses de Basic",
+            "noLoss": "No pierdes nada de lo que ya pagaste"
+          }
+        }
+      },
+      "cancellation": {
+        "question": "¿Qué pasa si cancelo mi suscripción?",
+        "items": {
+          "cancelAnytime": "Puedes cancelar en cualquier momento desde \"Gestionar Facturación\"",
+          "noRefunds": "No hay reembolsos: Mantendrás acceso hasta el final del periodo pagado",
+          "readOnly": "Después del periodo, tu cuenta pasará a modo solo lectura",
+          "reactivate": "Puedes reactivar tu suscripción en cualquier momento"
+        },
+        "example": {
+          "title": "Ejemplo:",
+          "scenario": "Si pagas Pro Anual el 1 Nov 2025 (€1,599) y cancelas el 1 Feb 2026:",
+          "items": {
+            "access": "Seguirás teniendo acceso completo hasta el 1 Nov 2026",
+            "readOnlyAfter": "Después del 1 Nov 2026, tu cuenta quedará en modo solo lectura",
+            "noPartialRefunds": "No se procesan reembolsos parciales"
+          }
+        }
+      },
+      "terms": {
+        "question": "Términos y condiciones de facturación",
+        "autoRenewal": {
+          "label": "Cobros automáticos:",
+          "text": "Todas las suscripciones se renuevan automáticamente al final de cada periodo."
+        },
+        "prorating": {
+          "label": "Prorrateo:",
+          "text": "Los cambios de plan se prorratean al día exacto. Solo pagas por el servicio que realmente usas."
+        },
+        "paymentMethod": {
+          "label": "Método de pago:",
+          "text": "Los cobros se realizan con el método de pago guardado en tu cuenta de Stripe."
+        },
+        "paymentFailures": {
+          "label": "Fallos de pago:",
+          "text": "Si un pago falla, se realizarán hasta 3 intentos automáticos. Si todos fallan, tu cuenta se suspenderá hasta que actualices el método de pago."
+        },
+        "priceChanges": {
+          "label": "Cambios de precio:",
+          "text": "Nos reservamos el derecho de modificar los precios con 30 días de aviso previo por correo electrónico."
+        },
+        "taxes": {
+          "label": "IVA/Impuestos:",
+          "text": "Los precios mostrados no incluyen IVA cuando sea aplicable. El IVA se calculará según tu ubicación y se añadirá al total."
+        },
+        "refunds": {
+          "label": "Reembolsos:",
+          "text": "No se procesan reembolsos por cancelaciones. Mantendrás acceso hasta el final del periodo pagado."
+        },
+        "paymentProcessing": {
+          "label": "Procesamiento de pagos:",
+          "text": "Los pagos son procesados de forma segura por Stripe. Tasteo no almacena información de tarjetas de crédito."
+        },
+        "acceptance": "Al contratar cualquier plan, aceptas estos términos de facturación. Para más información, consulta nuestros",
+        "termsLink": "Términos de Servicio",
+        "privacyLink": "Política de Privacidad",
+        "and": "y"
+      }
+    }
+  },
+  "invoices": {
+    "title": "Historial de Facturas",
+    "description": "Accede a todas tus facturas de suscripción. Puedes ver los detalles completos.",
+    "noInvoices": {
+      "title": "No hay facturas disponibles",
+      "description": "Las facturas aparecerán aquí una vez que tengas una suscripción activa."
+    },
+    "table": {
+      "number": "Número",
+      "date": "Fecha",
+      "amount": "Importe",
+      "status": "Estado",
+      "actions": "Acciones",
+      "view": "Ver"
+    },
+    "status": {
+      "paid": "Pagado",
+      "open": "Pendiente",
+      "draft": "Borrador",
+      "void": "Anulado",
+      "uncollectible": "Incobrable"
+    },
+    "mobile": {
+      "viewInvoice": "Ver Factura",
+      "creditApplied": "Crédito Aplicado"
+    },
+    "pagination": {
+      "showing": "Mostrando {start} - {end} de {total} facturas",
+      "page": "Página {current} de {total}",
+      "previous": "Anterior",
+      "next": "Siguiente"
+    }
+  },
+  "subscription": {
+    "tabs": {
+      "plans": "Planes",
+      "invoices": "Facturas"
+    }
+  },
+  "inventory": {
+    "title": "Inventario",
+    "description": "Configura las opciones de gestión de inventario para tu restaurante",
+    "enableInventory": "Activar Sistema de Inventario",
+    "enableInventoryDescription": "Habilita el seguimiento de stock e ingredientes para tu restaurante",
+    "autoDeduct": "Descuento Automático de Stock",
+    "autoDeductDescription": "Reduce automáticamente el stock de ingredientes cuando se confirman pedidos",
+    "lowStockAlerts": "Alertas de Stock Bajo",
+    "lowStockAlertsDescription": "Recibe notificaciones cuando el stock de ingredientes esté por debajo del mínimo configurado",
+    "auto86": "Disponibilidad de Artículos",
+    "auto86Description": "Marca automáticamente los artículos como no disponibles cuando se agota el stock de ingredientes, y los reactiva cuando se restaura el stock",
+    "success": "Configuración de inventario actualizada",
+    "error": {
+      "noRestaurant": "No hay restaurante seleccionado",
+      "update": "Error al actualizar la configuración de inventario"
+    }
+  },
+  "fiscal": {
+    "title": "Datos Fiscales",
+    "description": "Los datos fiscales de tu restaurante, que aparecen en las facturas cuando la facturación está activada",
+    "enableInvoicing": "Activar Sistema de Facturación",
+    "enableInvoicingDescription": "Emite facturas simplificadas y rectificativas. No está certificado para Verifactu ni TicketBAI: eres responsable de tus obligaciones fiscales.",
+    "enableWarning": "Una vez emitida la primera factura, no podrás desactivar el sistema de facturación. Los datos fiscales podrán modificarse, pero el historial de facturas es inmutable.",
+    "nif": "NIF/CIF",
+    "nifPlaceholder": "B12345678",
+    "nifHelper": "Formato: 12345678A (DNI), X1234567A (NIE) o B12345678 (CIF)",
+    "legalName": "Razón Social",
+    "legalNamePlaceholder": "Nombre oficial del negocio",
+    "fiscalAddress": "Dirección Fiscal",
+    "fiscalAddressPlaceholder": "Calle, número, piso...",
+    "fiscalCity": "Ciudad",
+    "fiscalCityPlaceholder": "Madrid",
+    "fiscalPostalCode": "Código Postal",
+    "fiscalPostalCodePlaceholder": "28001",
+    "fiscalProvince": "Provincia",
+    "fiscalProvincePlaceholder": "Madrid",
+    "defaultVatRate": "Tipo de IVA Predeterminado",
+    "businessDayStart": "Inicio de la jornada",
+    "businessDayStartDescription": "Las ventas anteriores a esta hora cuentan en las analíticas del día anterior.",
+    "selectVatRate": "Selecciona el tipo de IVA",
+    "vatRateDescription": "El tipo reducido del 10% es el habitual para hostelería en España",
+    "buttons": {
+      "save": "Guardar Datos Fiscales",
+      "saving": "Guardando..."
+    },
+    "success": "Datos fiscales actualizados correctamente",
+    "error": {
+      "noRestaurant": "No hay restaurante seleccionado",
+      "update": "Error al actualizar los datos fiscales"
+    },
+    "audit": {
+      "title": "Herramientas de Auditoría",
+      "description": "Verifica la integridad de las facturas y exporta datos para inspecciones fiscales. Solo visible para propietarios y administradores.",
+      "validation": {
+        "title": "Verificar Integridad",
+        "description": "Comprueba que la cadena de hashes de las facturas no ha sido manipulada",
+        "button": "Verificar Cadena",
+        "verifying": "Verificando...",
+        "success": "Cadena íntegra: {count} facturas verificadas",
+        "error": "Se encontraron {count} errores en la cadena",
+        "errorDetail": "Factura {number}: {error}",
+        "lastValidated": "Última verificación: {date}",
+        "neverValidated": "Nunca verificada"
+      },
+      "export": {
+        "title": "Exportar para Auditoría",
+        "description": "Genera un archivo JSON con todos los datos de facturación para inspecciones",
+        "startDate": "Fecha inicio",
+        "endDate": "Fecha fin",
+        "button": "Exportar",
+        "exporting": "Exportando...",
+        "success": "Datos exportados correctamente",
+        "error": "Error al exportar datos"
+      }
+    },
+    "vatRates": {
+      "4": "4% (Superreducido)",
+      "10": "10% (Reducido - Hostelería)",
+      "21": "21% (General)"
+    },
+    "validation": {
+      "nifRequired": "El NIF/CIF es obligatorio",
+      "nifInvalid": "NIF/CIF no válido. Revisa la letra o el dígito de control",
+      "legalNameRequired": "La razón social es obligatoria",
+      "addressRequired": "La dirección fiscal es obligatoria",
+      "cityRequired": "La ciudad es obligatoria",
+      "postalCodeRequired": "El código postal es obligatorio"
+    },
+    "installationOff": "La facturación está desactivada en esta instalación. Para emitir facturas, quien gestiona Tasteo activa INVOICING_ENABLED=true y asume la responsabilidad de cumplir sus obligaciones fiscales."
+  }
+}
